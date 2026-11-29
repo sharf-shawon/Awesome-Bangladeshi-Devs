@@ -1333,6 +1333,167 @@
     "activity_score": 18.3
   },
   {
+    "github_username": "i-rocky",
+    "name": "Rasel Rana Rocky",
+    "profile_url": "https://github.com/i-rocky",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/12933820?u=7544991cab2a70672e81e67541bbaa19efb26b9f&v=4",
+    "bio": "huh!",
+    "company": "Hydra Inc.",
+    "website_url": "",
+    "followers": 59,
+    "following": 24,
+    "public_repos": 46,
+    "total_stars": 78,
+    "top_repos": [
+      {
+        "name": "country-list-js",
+        "description": "Country list with name, continent, capital, currency, dialing code, ISO-2 code, ISO-3 code and search",
+        "url": "https://github.com/i-rocky/country-list-js",
+        "stars": 41,
+        "forks": 29,
+        "language": "JavaScript",
+        "topics": [
+          "country",
+          "currency",
+          "dialing",
+          "continent",
+          "capital"
+        ],
+        "pushed_at": "2026-11-01T04:42:45Z"
+      },
+      {
+        "name": "eloquent-dynamic-relation",
+        "description": "Adds dynamic relationship to eloquent ORM models",
+        "url": "https://github.com/i-rocky/eloquent-dynamic-relation",
+        "stars": 21,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2021-06-10T11:40:48Z"
+      },
+      {
+        "name": "just-a-moment",
+        "description": "Spinners, progress bars and progress rings as one tiny custom element \u2014 CSS, unicode and terminal-style, determinate or not, isolated in Shadow DOM. ~5.6 KB, zero config, no dependencies.",
+        "url": "https://github.com/i-rocky/just-a-moment",
+        "stars": 5,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [
+          "css-loader",
+          "custom-element",
+          "loader",
+          "progress-bar",
+          "progress-ring"
+        ],
+        "pushed_at": "2026-06-09T13:08:51Z"
+      },
+      {
+        "name": "laravel-twilio",
+        "description": "Laravel package for twilio integration for sending and receiving SMS, MMS, Fax, and calling with recording support for both inbound and outbound.",
+        "url": "https://github.com/i-rocky/laravel-twilio",
+        "stars": 4,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [
+          "twilio",
+          "twilio-api",
+          "twilio-api-wrapper",
+          "laravel-twilio",
+          "incoming-faxes"
+        ],
+        "pushed_at": "2019-11-30T08:36:37Z"
+      },
+      {
+        "name": "core",
+        "description": ":rocket: Open Source React File Manager ",
+        "url": "https://github.com/reactfilemanager/core",
+        "stars": 2,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2024-11-13T07:35:29Z"
+      },
+      {
+        "name": "github-worker",
+        "description": "gw \u2014 a CLI to manage a fleet of GitHub Actions self-hosted runners",
+        "url": "https://github.com/i-rocky/github-worker",
+        "stars": 1,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "pushed_at": "2026-09-02T11:51:37Z"
+      },
+      {
+        "name": "corvid-node",
+        "description": "Node.js bindings for corvid \u2014 typed FFI via napi-rs, zero serialization, OOP surface.",
+        "url": "https://github.com/corvid-db/corvid-node",
+        "stars": 1,
+        "forks": 0,
+        "language": "Rust",
+        "topics": [],
+        "pushed_at": "2026-09-03T14:51:03Z"
+      },
+      {
+        "name": "pylon",
+        "description": "A Pusher-compatible real-time WebSocket server (clean-room Rust)",
+        "url": "https://github.com/i-rocky/pylon",
+        "stars": 1,
+        "forks": 0,
+        "language": "Rust",
+        "topics": [],
+        "pushed_at": "2026-10-26T18:10:27Z"
+      },
+      {
+        "name": "x-zsh",
+        "description": "Animated terminal walkthroughs as an HTML custom element. Write a session in plain text; <x-zsh> renders an animated p10k-style zsh, isolated in Shadow DOM. Zero config, no build, not an emulator.",
+        "url": "https://github.com/i-rocky/x-zsh",
+        "stars": 1,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "animation",
+          "cli",
+          "console",
+          "custom-elements",
+          "documentation"
+        ],
+        "pushed_at": "2026-06-10T10:22:42Z"
+      },
+      {
+        "name": "corvid",
+        "description": "Embedded multi-modal data store for AI applications: vector + full-text + graph + geo behind one fluent Rust API, a typed C ABI, and native bindings.",
+        "url": "https://github.com/corvid-db/corvid",
+        "stars": 1,
+        "forks": 0,
+        "language": "Rust",
+        "topics": [
+          "ai",
+          "bm25",
+          "database",
+          "embedded-database",
+          "embeddings"
+        ],
+        "pushed_at": "2026-09-03T15:46:53Z"
+      }
+    ],
+    "top_language": "Rust",
+    "all_languages": [
+      "Rust",
+      "HTML",
+      "PHP",
+      "JavaScript",
+      "Go"
+    ],
+    "contributions_last_90d": 26409,
+    "prs_last_90d": 179,
+    "issues_last_90d": 55,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 1943,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 17.17
+  },
+  {
     "github_username": "hasinhayder",
     "name": "Hasin Hayder",
     "profile_url": "https://github.com/hasinhayder",
@@ -1489,167 +1650,6 @@
     "commits_last_90d": 1230,
     "enriched_at": "2026-11-28T06:09:26.402027+00:00",
     "activity_score": 17.09
-  },
-  {
-    "github_username": "i-rocky",
-    "name": "Rasel Rana Rocky",
-    "profile_url": "https://github.com/i-rocky",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/12933820?u=7544991cab2a70672e81e67541bbaa19efb26b9f&v=4",
-    "bio": "huh!",
-    "company": "Hydra Inc.",
-    "website_url": "",
-    "followers": 59,
-    "following": 24,
-    "public_repos": 46,
-    "total_stars": 78,
-    "top_repos": [
-      {
-        "name": "country-list-js",
-        "description": "Country list with name, continent, capital, currency, dialing code, ISO-2 code, ISO-3 code and search",
-        "url": "https://github.com/i-rocky/country-list-js",
-        "stars": 41,
-        "forks": 29,
-        "language": "JavaScript",
-        "topics": [
-          "country",
-          "currency",
-          "dialing",
-          "continent",
-          "capital"
-        ],
-        "pushed_at": "2026-11-01T04:42:45Z"
-      },
-      {
-        "name": "eloquent-dynamic-relation",
-        "description": "Adds dynamic relationship to eloquent ORM models",
-        "url": "https://github.com/i-rocky/eloquent-dynamic-relation",
-        "stars": 21,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2021-06-10T11:40:48Z"
-      },
-      {
-        "name": "just-a-moment",
-        "description": "Spinners, progress bars and progress rings as one tiny custom element \u2014 CSS, unicode and terminal-style, determinate or not, isolated in Shadow DOM. ~5.6 KB, zero config, no dependencies.",
-        "url": "https://github.com/i-rocky/just-a-moment",
-        "stars": 5,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [
-          "css-loader",
-          "custom-element",
-          "loader",
-          "progress-bar",
-          "progress-ring"
-        ],
-        "pushed_at": "2026-06-09T13:08:51Z"
-      },
-      {
-        "name": "laravel-twilio",
-        "description": "Laravel package for twilio integration for sending and receiving SMS, MMS, Fax, and calling with recording support for both inbound and outbound.",
-        "url": "https://github.com/i-rocky/laravel-twilio",
-        "stars": 4,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [
-          "twilio",
-          "twilio-api",
-          "twilio-api-wrapper",
-          "laravel-twilio",
-          "incoming-faxes"
-        ],
-        "pushed_at": "2019-11-30T08:36:37Z"
-      },
-      {
-        "name": "core",
-        "description": ":rocket: Open Source React File Manager ",
-        "url": "https://github.com/reactfilemanager/core",
-        "stars": 2,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2024-11-13T07:35:29Z"
-      },
-      {
-        "name": "github-worker",
-        "description": "gw \u2014 a CLI to manage a fleet of GitHub Actions self-hosted runners",
-        "url": "https://github.com/i-rocky/github-worker",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "pushed_at": "2026-09-02T11:51:37Z"
-      },
-      {
-        "name": "corvid-node",
-        "description": "Node.js bindings for corvid \u2014 typed FFI via napi-rs, zero serialization, OOP surface.",
-        "url": "https://github.com/corvid-db/corvid-node",
-        "stars": 1,
-        "forks": 0,
-        "language": "Rust",
-        "topics": [],
-        "pushed_at": "2026-09-03T14:51:03Z"
-      },
-      {
-        "name": "pylon",
-        "description": "A Pusher-compatible real-time WebSocket server (clean-room Rust)",
-        "url": "https://github.com/i-rocky/pylon",
-        "stars": 1,
-        "forks": 0,
-        "language": "Rust",
-        "topics": [],
-        "pushed_at": "2026-10-26T18:10:27Z"
-      },
-      {
-        "name": "x-zsh",
-        "description": "Animated terminal walkthroughs as an HTML custom element. Write a session in plain text; <x-zsh> renders an animated p10k-style zsh, isolated in Shadow DOM. Zero config, no build, not an emulator.",
-        "url": "https://github.com/i-rocky/x-zsh",
-        "stars": 1,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [
-          "animation",
-          "cli",
-          "console",
-          "custom-elements",
-          "documentation"
-        ],
-        "pushed_at": "2026-06-10T10:22:42Z"
-      },
-      {
-        "name": "corvid",
-        "description": "Embedded multi-modal data store for AI applications: vector + full-text + graph + geo behind one fluent Rust API, a typed C ABI, and native bindings.",
-        "url": "https://github.com/corvid-db/corvid",
-        "stars": 1,
-        "forks": 0,
-        "language": "Rust",
-        "topics": [
-          "ai",
-          "bm25",
-          "database",
-          "embedded-database",
-          "embeddings"
-        ],
-        "pushed_at": "2026-09-03T15:46:53Z"
-      }
-    ],
-    "top_language": "HTML",
-    "all_languages": [
-      "HTML",
-      "Go",
-      "JavaScript",
-      "PHP",
-      "Rust"
-    ],
-    "contributions_last_90d": 25745,
-    "prs_last_90d": 179,
-    "issues_last_90d": 55,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 1943,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 16.8
   },
   {
     "github_username": "santoshakil",
@@ -1911,20 +1911,20 @@
         "pushed_at": "2026-06-23T10:03:41Z"
       }
     ],
-    "top_language": "Java",
+    "top_language": "Vue",
     "all_languages": [
+      "Vue",
       "Java",
       "HTML",
-      "JavaScript",
-      "Vue",
-      "C#"
+      "C#",
+      "JavaScript"
     ],
     "contributions_last_90d": 9983,
     "prs_last_90d": 837,
     "issues_last_90d": 3511,
     "reviews_last_90d": 150,
     "commits_last_90d": 5235,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
     "activity_score": 16.45
   },
   {
@@ -1936,7 +1936,7 @@
     "bio": "",
     "company": "SmartIDE",
     "website_url": "",
-    "followers": 114,
+    "followers": 113,
     "following": 71,
     "public_repos": 512,
     "total_stars": 112,
@@ -1946,7 +1946,7 @@
         "description": "\u09a4\u09cb\u09ae\u09be\u09b0 \u09a8\u09bf\u099c\u09c7\u09b0 \u09aa\u09cd\u09b0\u09b8\u09c7\u09b8\u09b0 \u09ac\u09be\u09a8\u09be\u0993 - \u09b6\u09c2\u09a8\u09cd\u09af \u09a5\u09c7\u0995\u09c7 \u0986\u09b8\u09b2 \u099a\u09bf\u09aa \u09a4\u09c8\u09b0\u09bf \u09aa\u09b0\u09cd\u09af\u09a8\u09cd\u09a4!",
         "url": "https://github.com/akram02/build-your-own-processor",
         "stars": 83,
-        "forks": 32,
+        "forks": 31,
         "language": null,
         "topics": [],
         "pushed_at": "2026-06-21T05:26:15Z"
@@ -2054,13 +2054,13 @@
       "Ruby",
       "JavaScript"
     ],
-    "contributions_last_90d": 10426,
+    "contributions_last_90d": 10495,
     "prs_last_90d": 20,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 20,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 16.11
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 16.15
   },
   {
     "github_username": "Asif2BD",
@@ -2198,20 +2198,20 @@
         "pushed_at": "2023-03-06T17:22:44Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "Python",
     "all_languages": [
-      "PHP",
       "Python",
-      "Dockerfile",
-      "JavaScript"
+      "PHP",
+      "JavaScript",
+      "Dockerfile"
     ],
-    "contributions_last_90d": 15735,
+    "contributions_last_90d": 15801,
     "prs_last_90d": 200,
     "issues_last_90d": 5173,
     "reviews_last_90d": 2,
     "commits_last_90d": 599,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 15.92
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 15.96
   },
   {
     "github_username": "developerjillur",
@@ -2340,11 +2340,11 @@
         "pushed_at": "2026-11-05T03:34:51Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "Python",
     "all_languages": [
-      "PHP",
       "Python",
       "HTML",
+      "PHP",
       "JavaScript"
     ],
     "contributions_last_90d": 24102,
@@ -2352,7 +2352,7 @@
     "issues_last_90d": 9,
     "reviews_last_90d": 0,
     "commits_last_90d": 728,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
     "activity_score": 15.43
   },
   {
@@ -3064,152 +3064,6 @@
     "activity_score": 14.01
   },
   {
-    "github_username": "KnockOutEZ",
-    "name": "Towhid Khan",
-    "profile_url": "https://github.com/KnockOutEZ",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/70368615?u=531e5c76b8d49dde2850e8785e6f298c88acf320&v=4",
-    "bio": "I am a Software Developer.I enjoy using my\r\nskills to contribute to the exciting\r\ntechnological advances that happen every day.",
-    "company": "pgEdge",
-    "website_url": "",
-    "followers": 151,
-    "following": 100,
-    "public_repos": 44,
-    "total_stars": 5632,
-    "top_repos": [
-      {
-        "name": "wigolo",
-        "description": "The go-to web for your AI coding agent \u2014 local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
-        "url": "https://github.com/KnockOutEZ/wigolo",
-        "stars": 5567,
-        "forks": 464,
-        "language": "TypeScript",
-        "topics": [
-          "mcp",
-          "agent",
-          "ai",
-          "ai-agent",
-          "claude"
-        ],
-        "pushed_at": "2026-11-26T15:07:58Z"
-      },
-      {
-        "name": "diffdeck",
-        "description": "DiffDeck: \ud83d\ude80 Streamline Code Reviews and Collaboration with Smart Diffs, Security Scans, and AI-Ready Outputs!",
-        "url": "https://github.com/KnockOutEZ/diffdeck",
-        "stars": 50,
-        "forks": 1,
-        "language": "Go",
-        "topics": [
-          "ai",
-          "go",
-          "golang",
-          "llm"
-        ],
-        "pushed_at": "2024-12-30T16:06:02Z"
-      },
-      {
-        "name": "midgard",
-        "description": "A comprehensive boilerplate project combining Go backend with TypeScript/JavaScript frontend, featuring a wide range of technologies and tools.",
-        "url": "https://github.com/nexentra/midgard",
-        "stars": 11,
-        "forks": 0,
-        "language": "Go",
-        "topics": [
-          "bash-script",
-          "docker",
-          "golang",
-          "postgresql",
-          "react"
-        ],
-        "pushed_at": "2024-06-06T05:13:17Z"
-      },
-      {
-        "name": "KnockOutEZ",
-        "description": "",
-        "url": "https://github.com/KnockOutEZ/KnockOutEZ",
-        "stars": 2,
-        "forks": 1,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-11-26T16:59:26Z"
-      },
-      {
-        "name": "tracingingo",
-        "description": "",
-        "url": "https://github.com/KnockOutEZ/tracingingo",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "pushed_at": "2025-02-06T17:02:57Z"
-      },
-      {
-        "name": "devconflistener",
-        "description": "Here is the link of the logs that you might wanna check if the bot is working fine or not",
-        "url": "https://github.com/KnockOutEZ/devconflistener",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "pushed_at": "2023-05-18T23:21:25Z"
-      },
-      {
-        "name": "homebrew-wigolo",
-        "description": "Homebrew tap for wigolo",
-        "url": "https://github.com/KnockOutEZ/homebrew-wigolo",
-        "stars": 0,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-09-08T06:09:00Z"
-      },
-      {
-        "name": "pocket-tts-alignment",
-        "description": "",
-        "url": "https://github.com/KnockOutEZ/pocket-tts-alignment",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-03-29T17:16:26Z"
-      },
-      {
-        "name": "go-to-strapi",
-        "description": "A go to template for strapi. Which is easily deployable in vercel.",
-        "url": "https://github.com/KnockOutEZ/go-to-strapi",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2025-04-06T16:08:42Z"
-      },
-      {
-        "name": "pulumi-pgedge",
-        "description": "",
-        "url": "https://github.com/KnockOutEZ/pulumi-pgedge",
-        "stars": 0,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "pushed_at": "2024-09-26T07:00:01Z"
-      }
-    ],
-    "top_language": "Go",
-    "all_languages": [
-      "Go",
-      "Shell",
-      "TypeScript"
-    ],
-    "contributions_last_90d": 14378,
-    "prs_last_90d": 535,
-    "issues_last_90d": 22,
-    "reviews_last_90d": 28,
-    "commits_last_90d": 2135,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 13.28
-  },
-  {
     "github_username": "Moonomo",
     "name": "Omaar Osmaan",
     "profile_url": "https://github.com/Moonomo",
@@ -3274,19 +3128,165 @@
         "pushed_at": "2018-06-29T01:32:56Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "CSS",
     "all_languages": [
-      "PHP",
       "CSS",
+      "PHP",
       "JavaScript"
     ],
-    "contributions_last_90d": 23198,
+    "contributions_last_90d": 23619,
     "prs_last_90d": 1,
     "issues_last_90d": 0,
     "reviews_last_90d": 1,
     "commits_last_90d": 0,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 13.07
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 13.31
+  },
+  {
+    "github_username": "KnockOutEZ",
+    "name": "Towhid Khan",
+    "profile_url": "https://github.com/KnockOutEZ",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/70368615?u=531e5c76b8d49dde2850e8785e6f298c88acf320&v=4",
+    "bio": "I am a Software Developer.I enjoy using my\r\nskills to contribute to the exciting\r\ntechnological advances that happen every day.",
+    "company": "pgEdge",
+    "website_url": "",
+    "followers": 151,
+    "following": 100,
+    "public_repos": 44,
+    "total_stars": 5632,
+    "top_repos": [
+      {
+        "name": "wigolo",
+        "description": "The go-to web for your AI coding agent \u2014 local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+        "url": "https://github.com/KnockOutEZ/wigolo",
+        "stars": 5567,
+        "forks": 466,
+        "language": "TypeScript",
+        "topics": [
+          "mcp",
+          "agent",
+          "ai",
+          "ai-agent",
+          "claude"
+        ],
+        "pushed_at": "2026-11-28T14:08:56Z"
+      },
+      {
+        "name": "diffdeck",
+        "description": "DiffDeck: \ud83d\ude80 Streamline Code Reviews and Collaboration with Smart Diffs, Security Scans, and AI-Ready Outputs!",
+        "url": "https://github.com/KnockOutEZ/diffdeck",
+        "stars": 50,
+        "forks": 1,
+        "language": "Go",
+        "topics": [
+          "ai",
+          "go",
+          "golang",
+          "llm"
+        ],
+        "pushed_at": "2024-12-30T16:06:02Z"
+      },
+      {
+        "name": "midgard",
+        "description": "A comprehensive boilerplate project combining Go backend with TypeScript/JavaScript frontend, featuring a wide range of technologies and tools.",
+        "url": "https://github.com/nexentra/midgard",
+        "stars": 11,
+        "forks": 0,
+        "language": "Go",
+        "topics": [
+          "bash-script",
+          "docker",
+          "golang",
+          "postgresql",
+          "react"
+        ],
+        "pushed_at": "2024-06-06T05:13:17Z"
+      },
+      {
+        "name": "KnockOutEZ",
+        "description": "",
+        "url": "https://github.com/KnockOutEZ/KnockOutEZ",
+        "stars": 2,
+        "forks": 1,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-11-28T15:37:34Z"
+      },
+      {
+        "name": "tracingingo",
+        "description": "",
+        "url": "https://github.com/KnockOutEZ/tracingingo",
+        "stars": 1,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "pushed_at": "2025-02-06T17:02:57Z"
+      },
+      {
+        "name": "devconflistener",
+        "description": "Here is the link of the logs that you might wanna check if the bot is working fine or not",
+        "url": "https://github.com/KnockOutEZ/devconflistener",
+        "stars": 1,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "pushed_at": "2023-05-18T23:21:25Z"
+      },
+      {
+        "name": "homebrew-wigolo",
+        "description": "Homebrew tap for wigolo",
+        "url": "https://github.com/KnockOutEZ/homebrew-wigolo",
+        "stars": 0,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-09-08T06:09:00Z"
+      },
+      {
+        "name": "pocket-tts-alignment",
+        "description": "",
+        "url": "https://github.com/KnockOutEZ/pocket-tts-alignment",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-03-29T17:16:26Z"
+      },
+      {
+        "name": "go-to-strapi",
+        "description": "A go to template for strapi. Which is easily deployable in vercel.",
+        "url": "https://github.com/KnockOutEZ/go-to-strapi",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2025-04-06T16:08:42Z"
+      },
+      {
+        "name": "pulumi-pgedge",
+        "description": "",
+        "url": "https://github.com/KnockOutEZ/pulumi-pgedge",
+        "stars": 0,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "pushed_at": "2024-09-26T07:00:01Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "Shell",
+      "Go"
+    ],
+    "contributions_last_90d": 14378,
+    "prs_last_90d": 535,
+    "issues_last_90d": 22,
+    "reviews_last_90d": 28,
+    "commits_last_90d": 2135,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 13.28
   },
   {
     "github_username": "nadimtuhin",
@@ -3476,7 +3476,7 @@
     "bio": "Full Stack Developer web/mobile/devops",
     "company": "",
     "website_url": "https://jobayer.dev",
-    "followers": 63,
+    "followers": 64,
     "following": 129,
     "public_repos": 70,
     "total_stars": 48,
@@ -3588,19 +3588,19 @@
         "pushed_at": "2022-07-10T15:03:40Z"
       }
     ],
-    "top_language": "CSS",
+    "top_language": "TypeScript",
     "all_languages": [
-      "CSS",
       "TypeScript",
+      "CSS",
       "JavaScript"
     ],
-    "contributions_last_90d": 19971,
+    "contributions_last_90d": 20095,
     "prs_last_90d": 2,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 34,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 12.6
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 12.67
   },
   {
     "github_username": "creativehabib",
@@ -3728,10 +3728,10 @@
         "pushed_at": "2026-10-15T18:43:39Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "Blade",
     "all_languages": [
-      "PHP",
       "Blade",
+      "PHP",
       "JavaScript"
     ],
     "contributions_last_90d": 4795,
@@ -3739,7 +3739,7 @@
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 3582,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
     "activity_score": 12.52
   },
   {
@@ -3863,21 +3863,21 @@
         "pushed_at": "2024-09-16T18:23:38Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "TypeScript",
     "all_languages": [
+      "TypeScript",
+      "Swift",
       "HTML",
       "JavaScript",
-      "Dockerfile",
-      "TypeScript",
-      "Swift"
+      "Dockerfile"
     ],
-    "contributions_last_90d": 19031,
+    "contributions_last_90d": 19221,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 166,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 12.37
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 12.47
   },
   {
     "github_username": "sadekur",
@@ -5572,7 +5572,7 @@
         "description": "This is next js 16 boilerplate. You can start your next 16 project without any hassle of setup.",
         "url": "https://github.com/AnwarHossainSR/nextjs-16-template",
         "stars": 176,
-        "forks": 60,
+        "forks": 59,
         "language": "TypeScript",
         "topics": [
           "boilerplate",
@@ -5692,19 +5692,19 @@
         "pushed_at": "2024-02-04T14:38:22Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "TypeScript",
     "all_languages": [
-      "PHP",
-      "JavaScript",
       "TypeScript",
-      "Blade"
+      "Blade",
+      "PHP",
+      "JavaScript"
     ],
-    "contributions_last_90d": 4936,
+    "contributions_last_90d": 4937,
     "prs_last_90d": 279,
     "issues_last_90d": 9,
     "reviews_last_90d": 1,
     "commits_last_90d": 1306,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
     "activity_score": 10.28
   },
   {
@@ -5859,20 +5859,20 @@
         "pushed_at": "2026-10-28T16:29:43Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "TypeScript",
     "all_languages": [
+      "TypeScript",
       "HTML",
       "Python",
-      "JavaScript",
-      "TypeScript"
+      "JavaScript"
     ],
-    "contributions_last_90d": 13616,
+    "contributions_last_90d": 13648,
     "prs_last_90d": 103,
     "issues_last_90d": 38,
     "reviews_last_90d": 0,
-    "commits_last_90d": 5017,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 10.1
+    "commits_last_90d": 5028,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 10.12
   },
   {
     "github_username": "EQuimper",
@@ -6131,7 +6131,7 @@
         "forks": 5,
         "language": "PHP",
         "topics": [],
-        "pushed_at": "2026-11-25T23:22:42Z"
+        "pushed_at": "2026-11-28T09:04:11Z"
       },
       {
         "name": "essential-blocks-for-gutenberg",
@@ -6179,21 +6179,21 @@
         "pushed_at": "2023-08-20T06:57:46Z"
       }
     ],
-    "top_language": "Java",
+    "top_language": "TypeScript",
     "all_languages": [
-      "Java",
-      "JavaScript",
       "TypeScript",
+      "Java",
+      "CSS",
       "PHP",
-      "CSS"
+      "JavaScript"
     ],
-    "contributions_last_90d": 16250,
+    "contributions_last_90d": 16285,
     "prs_last_90d": 4,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 29,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 9.93
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 9.95
   },
   {
     "github_username": "hasan1119",
@@ -6454,7 +6454,7 @@
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 0,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
     "activity_score": 9.84
   },
   {
@@ -8106,6 +8106,149 @@
     "activity_score": 8.49
   },
   {
+    "github_username": "mirzasaikatahmmed",
+    "name": "MIRZA SAIKAT AHMMED",
+    "profile_url": "https://github.com/mirzasaikatahmmed",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/30868301?u=b0eaa2ae4fe9154bd037b9409fb61411a61cd0cc&v=4",
+    "bio": "The best way to learn something is to build something.",
+    "company": "",
+    "website_url": "https://saikat.com.bd/",
+    "followers": 41,
+    "following": 70,
+    "public_repos": 92,
+    "total_stars": 14,
+    "top_repos": [
+      {
+        "name": "E-Ticketing",
+        "description": "Welcome to the E-Ticketing System GitHub repository! A Java (Swing) project developed for Object-Oriented Programming I course at AIUB. Features include login, registration, and ticket booking for buses, ships, and flights. Explore the code and contribute to enhance the project!",
+        "url": "https://github.com/mirzasaikatahmmed/E-Ticketing",
+        "stars": 4,
+        "forks": 2,
+        "language": "Java",
+        "topics": [
+          "aiub",
+          "gui",
+          "java",
+          "oop",
+          "swing"
+        ],
+        "pushed_at": "2026-09-24T15:47:32Z"
+      },
+      {
+        "name": "Image-Search",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/Image-Search",
+        "stars": 2,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2026-09-24T15:46:48Z"
+      },
+      {
+        "name": "gitshield",
+        "description": "Pre-clone/pull malware scanner for obfuscated JavaScript in Node config files \u2014 quarantines repos and scans before npm, IDEs, or build tools can load malicious payloads.",
+        "url": "https://github.com/mirzasaikatahmmed/gitshield",
+        "stars": 1,
+        "forks": 0,
+        "language": "Go",
+        "topics": [
+          "cybersecurity",
+          "devsecops",
+          "eslint",
+          "git",
+          "golang"
+        ],
+        "pushed_at": "2026-10-03T15:58:16Z"
+      },
+      {
+        "name": "vpsm-releases",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/vpsm-releases",
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-09-24T16:01:52Z"
+      },
+      {
+        "name": "PayRello",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/PayRello",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2026-09-24T16:01:34Z"
+      },
+      {
+        "name": "LifeConnect_Backend",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/LifeConnect_Backend",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-09-24T15:54:50Z"
+      },
+      {
+        "name": "How-old-am-i",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/How-old-am-i",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-09-24T15:47:02Z"
+      },
+      {
+        "name": "XI-Class-Admission",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/XI-Class-Admission",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2026-09-24T15:46:17Z"
+      },
+      {
+        "name": "covid19",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/covid19",
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2021-10-15T09:19:09Z"
+      },
+      {
+        "name": "editor1",
+        "description": "",
+        "url": "https://github.com/mirzasaikatahmmed/editor1",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2026-09-24T15:46:09Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "Java",
+      "HTML",
+      "PHP",
+      "Go"
+    ],
+    "contributions_last_90d": 9256,
+    "prs_last_90d": 178,
+    "issues_last_90d": 32,
+    "reviews_last_90d": 1,
+    "commits_last_90d": 2079,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 8.49
+  },
+  {
     "github_username": "saifulapm",
     "name": "Saiful Islam",
     "profile_url": "https://github.com/saifulapm",
@@ -8400,149 +8543,6 @@
     "commits_last_90d": 1422,
     "enriched_at": "2026-11-28T06:09:26.402027+00:00",
     "activity_score": 8.48
-  },
-  {
-    "github_username": "mirzasaikatahmmed",
-    "name": "MIRZA SAIKAT AHMMED",
-    "profile_url": "https://github.com/mirzasaikatahmmed",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/30868301?u=b0eaa2ae4fe9154bd037b9409fb61411a61cd0cc&v=4",
-    "bio": "The best way to learn something is to build something.",
-    "company": "",
-    "website_url": "https://saikat.com.bd/",
-    "followers": 41,
-    "following": 70,
-    "public_repos": 91,
-    "total_stars": 14,
-    "top_repos": [
-      {
-        "name": "E-Ticketing",
-        "description": "Welcome to the E-Ticketing System GitHub repository! A Java (Swing) project developed for Object-Oriented Programming I course at AIUB. Features include login, registration, and ticket booking for buses, ships, and flights. Explore the code and contribute to enhance the project!",
-        "url": "https://github.com/mirzasaikatahmmed/E-Ticketing",
-        "stars": 4,
-        "forks": 2,
-        "language": "Java",
-        "topics": [
-          "aiub",
-          "gui",
-          "java",
-          "oop",
-          "swing"
-        ],
-        "pushed_at": "2026-09-24T15:47:32Z"
-      },
-      {
-        "name": "Image-Search",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/Image-Search",
-        "stars": 2,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2026-09-24T15:46:48Z"
-      },
-      {
-        "name": "gitshield",
-        "description": "Pre-clone/pull malware scanner for obfuscated JavaScript in Node config files \u2014 quarantines repos and scans before npm, IDEs, or build tools can load malicious payloads.",
-        "url": "https://github.com/mirzasaikatahmmed/gitshield",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [
-          "cybersecurity",
-          "devsecops",
-          "eslint",
-          "git",
-          "golang"
-        ],
-        "pushed_at": "2026-10-03T15:58:16Z"
-      },
-      {
-        "name": "vpsm-releases",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/vpsm-releases",
-        "stars": 1,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-09-24T16:01:52Z"
-      },
-      {
-        "name": "PayRello",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/PayRello",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2026-09-24T16:01:34Z"
-      },
-      {
-        "name": "LifeConnect_Backend",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/LifeConnect_Backend",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-09-24T15:54:50Z"
-      },
-      {
-        "name": "How-old-am-i",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/How-old-am-i",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-09-24T15:47:02Z"
-      },
-      {
-        "name": "XI-Class-Admission",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/XI-Class-Admission",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2026-09-24T15:46:17Z"
-      },
-      {
-        "name": "covid19",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/covid19",
-        "stars": 1,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2021-10-15T09:19:09Z"
-      },
-      {
-        "name": "editor1",
-        "description": "",
-        "url": "https://github.com/mirzasaikatahmmed/editor1",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2026-09-24T15:46:09Z"
-      }
-    ],
-    "top_language": "Java",
-    "all_languages": [
-      "Java",
-      "HTML",
-      "Go",
-      "TypeScript",
-      "PHP"
-    ],
-    "contributions_last_90d": 9207,
-    "prs_last_90d": 178,
-    "issues_last_90d": 32,
-    "reviews_last_90d": 1,
-    "commits_last_90d": 2073,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 8.45
   },
   {
     "github_username": "beyourahi",
@@ -16313,6 +16313,146 @@
     "activity_score": 6.13
   },
   {
+    "github_username": "nazmulpcc",
+    "name": "Nazmul Alam",
+    "profile_url": "https://github.com/nazmulpcc",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/8166346?u=761017b95d26dc8086bed7813ce2546af9223eae&v=4",
+    "bio": "Senior Software Engineer | Laravel | PHP | WordPress | VueJS | Symphony | Docker",
+    "company": "@happihub",
+    "website_url": "https://nazmul.io",
+    "followers": 74,
+    "following": 6,
+    "public_repos": 35,
+    "total_stars": 195,
+    "top_repos": [
+      {
+        "name": "talk-example",
+        "description": "This project is demo for Laravel-Talk package and its also Docker ready",
+        "url": "https://github.com/nahid/talk-example",
+        "stars": 133,
+        "forks": 76,
+        "language": "PHP",
+        "topics": [
+          "talk",
+          "php",
+          "docker",
+          "chat",
+          "messaging"
+        ],
+        "pushed_at": "2022-12-06T14:55:01Z"
+      },
+      {
+        "name": "php-webview",
+        "description": "Webview extension for PHP",
+        "url": "https://github.com/nazmulpcc/php-webview",
+        "stars": 19,
+        "forks": 1,
+        "language": "C",
+        "topics": [],
+        "pushed_at": "2024-07-15T12:50:54Z"
+      },
+      {
+        "name": "phpqt",
+        "description": "See https://github.com/nazmulpcc/ext-qt",
+        "url": "https://github.com/nazmulpcc/phpqt",
+        "stars": 18,
+        "forks": 2,
+        "language": "C++",
+        "topics": [],
+        "pushed_at": "2025-01-19T04:47:50Z"
+      },
+      {
+        "name": "Texter",
+        "description": "Texter helps to write Bangla/English text on image with PHP GD.",
+        "url": "https://github.com/nazmulpcc/Texter",
+        "stars": 12,
+        "forks": 1,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2018-01-29T16:50:07Z"
+      },
+      {
+        "name": "php-socks",
+        "description": "Socks5 proxy server written in Swoole PHP",
+        "url": "https://github.com/nazmulpcc/php-socks",
+        "stars": 4,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [
+          "php",
+          "swoole",
+          "proxy-server",
+          "socks5"
+        ],
+        "pushed_at": "2021-11-22T19:48:48Z"
+      },
+      {
+        "name": "framework-x-openai-demo",
+        "description": "",
+        "url": "https://github.com/nazmulpcc/framework-x-openai-demo",
+        "stars": 3,
+        "forks": 1,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-06-26T16:40:57Z"
+      },
+      {
+        "name": "phpqt-demo",
+        "description": "",
+        "url": "https://github.com/nazmulpcc/phpqt-demo",
+        "stars": 3,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-06-17T05:41:48Z"
+      },
+      {
+        "name": "pi-php",
+        "description": "pi.dev Ported to PHP",
+        "url": "https://github.com/nazmulpcc/pi-php",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2026-04-28T20:49:29Z"
+      },
+      {
+        "name": "hackernews-qt-demo",
+        "description": "",
+        "url": "https://github.com/nazmulpcc/hackernews-qt-demo",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2025-07-07T06:45:10Z"
+      },
+      {
+        "name": "porichoy",
+        "description": "A package to access https://porichoy.gov.bd services via their official api.",
+        "url": "https://github.com/nazmulpcc/porichoy",
+        "stars": 1,
+        "forks": 1,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-07-26T07:54:57Z"
+      }
+    ],
+    "top_language": "C",
+    "all_languages": [
+      "C",
+      "PHP",
+      "C++"
+    ],
+    "contributions_last_90d": 9281,
+    "prs_last_90d": 12,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 360,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 6.12
+  },
+  {
     "github_username": "sazid",
     "name": "Mohammed Sazid Al Rashid",
     "profile_url": "https://github.com/sazid",
@@ -19203,7 +19343,7 @@
           "10xgraph",
           "ai-backend"
         ],
-        "pushed_at": "2026-11-25T19:02:37Z"
+        "pushed_at": "2026-11-28T14:33:11Z"
       },
       {
         "name": "password_manager",
@@ -19314,24 +19454,24 @@
           "fastapi",
           "kubernetes"
         ],
-        "pushed_at": "2026-11-25T19:02:29Z"
+        "pushed_at": "2026-11-28T14:33:30Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "Python",
     "all_languages": [
-      "JavaScript",
-      "Dart",
       "Python",
       "Kotlin",
-      "Jupyter Notebook"
+      "Dart",
+      "Jupyter Notebook",
+      "JavaScript"
     ],
-    "contributions_last_90d": 3391,
-    "prs_last_90d": 186,
+    "contributions_last_90d": 3400,
+    "prs_last_90d": 188,
     "issues_last_90d": 8,
     "reviews_last_90d": 34,
-    "commits_last_90d": 1514,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 5.79
+    "commits_last_90d": 1521,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.81
   },
   {
     "github_username": "sgtlaugh",
@@ -19361,7 +19501,7 @@
           "codejam",
           "hackerrank"
         ],
-        "pushed_at": "2026-11-26T08:57:26Z"
+        "pushed_at": "2026-11-28T23:27:50Z"
       },
       {
         "name": "skills",
@@ -19427,21 +19567,170 @@
         "pushed_at": "2018-06-21T05:04:25Z"
       }
     ],
-    "top_language": "Go",
+    "top_language": "Python",
     "all_languages": [
-      "Go",
+      "Python",
+      "Shell",
       "TypeScript",
       "C++",
-      "Python",
-      "Shell"
+      "Go"
     ],
-    "contributions_last_90d": 8058,
+    "contributions_last_90d": 8120,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 1,
-    "commits_last_90d": 5276,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 5.77
+    "commits_last_90d": 5322,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.81
+  },
+  {
+    "github_username": "Emam-Bokhari",
+    "name": "Moshfiqur Rahman",
+    "profile_url": "https://github.com/Emam-Bokhari",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/134803050?u=9c75193698192c08be895e2de06d03bbad23daf9&v=4",
+    "bio": "I am a full-stack developer. My dream is to see myself as a senior full-stack engineer between 2023 to 2030. And I am always working towards that goal.",
+    "company": "",
+    "website_url": "https://moshfiqurrahman.vercel.app",
+    "followers": 14,
+    "following": 14,
+    "public_repos": 173,
+    "total_stars": 1,
+    "top_repos": [
+      {
+        "name": "University-Management-Server",
+        "description": "This repository contains a university management system application built with a modular monolithic architecture. The app facilitates efficient management of students, faculty, courses, etc.",
+        "url": "https://github.com/Emam-Bokhari/University-Management-Server",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "express-js",
+          "mongoose",
+          "moduler-pattern",
+          "typescript"
+        ],
+        "pushed_at": "2024-12-29T06:09:12Z"
+      },
+      {
+        "name": "softlligence-frontend-task",
+        "description": "Multi-Tenant SaaS Platform with Role-Based Access Control (RBAC), JWT session management, subscription tier oversight, and modern UI built with Next.js, TypeScript & Radix UI.",
+        "url": "https://github.com/Emam-Bokhari/softlligence-frontend-task",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "nextjs",
+          "react",
+          "shadcn-ui",
+          "tailwindcss",
+          "typescript"
+        ],
+        "pushed_at": "2026-11-28T15:43:57Z"
+      },
+      {
+        "name": "softlligence-backend-task",
+        "description": "Multi-tenant project & subscription management REST API built with TypeScript and MongoDB.",
+        "url": "https://github.com/Emam-Bokhari/softlligence-backend-task",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "express",
+          "mongodb",
+          "nodejs"
+        ],
+        "pushed_at": "2026-11-28T15:43:52Z"
+      },
+      {
+        "name": "urock-backend",
+        "description": "",
+        "url": "https://github.com/iamrakiburrahman/urock-backend",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-11-25T16:59:23Z"
+      },
+      {
+        "name": "pixlab-frontend",
+        "description": "High-performance browser-based image processing studio. Features background removal, image upscaling, smart compression, and precision resizing built with Next.js 14, TypeScript & Tailwind CSS.",
+        "url": "https://github.com/Emam-Bokhari/pixlab-frontend",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "background-removal",
+          "image-compressor",
+          "image-processing",
+          "image-resizer",
+          "nextjs"
+        ],
+        "pushed_at": "2026-11-28T15:43:03Z"
+      },
+      {
+        "name": "task-management-fastapi",
+        "description": "",
+        "url": "https://github.com/Emam-Bokhari/task-management-fastapi",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-11-23T21:27:30Z"
+      },
+      {
+        "name": "fastapi-basic",
+        "description": "",
+        "url": "https://github.com/Emam-Bokhari/fastapi-basic",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-11-23T21:19:47Z"
+      },
+      {
+        "name": "python-learning",
+        "description": "",
+        "url": "https://github.com/Emam-Bokhari/python-learning",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-11-23T21:24:47Z"
+      },
+      {
+        "name": "spend-locak-backend",
+        "description": "",
+        "url": "https://github.com/Emam-Bokhari/spend-locak-backend",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-11-28T15:44:02Z"
+      },
+      {
+        "name": "alygo-vehicle-dashboard",
+        "description": "",
+        "url": "https://github.com/MdJowelAhmed/alygo-vehicle-dashboard",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-11-23T21:31:02Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "Python"
+    ],
+    "contributions_last_90d": 4010,
+    "prs_last_90d": 0,
+    "issues_last_90d": 1,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 816,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.78
   },
   {
     "github_username": "masnun",
@@ -19888,145 +20177,6 @@
     "activity_score": 5.72
   },
   {
-    "github_username": "Emam-Bokhari",
-    "name": "Moshfiqur Rahman",
-    "profile_url": "https://github.com/Emam-Bokhari",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/134803050?u=9c75193698192c08be895e2de06d03bbad23daf9&v=4",
-    "bio": "I am a full-stack developer. My dream is to see myself as a senior full-stack engineer between 2023 to 2030. And I am always working towards that goal.",
-    "company": "",
-    "website_url": "https://moshfiqurrahman.vercel.app",
-    "followers": 14,
-    "following": 14,
-    "public_repos": 172,
-    "total_stars": 1,
-    "top_repos": [
-      {
-        "name": "University-Management-Server",
-        "description": "This repository contains a university management system application built with a modular monolithic architecture. The app facilitates efficient management of students, faculty, courses, etc.",
-        "url": "https://github.com/Emam-Bokhari/University-Management-Server",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "express-js",
-          "mongoose",
-          "moduler-pattern",
-          "typescript"
-        ],
-        "pushed_at": "2024-12-29T06:09:12Z"
-      },
-      {
-        "name": "softlligence-backend-task",
-        "description": "",
-        "url": "https://github.com/Emam-Bokhari/softlligence-backend-task",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-11-27T04:33:08Z"
-      },
-      {
-        "name": "urock-backend",
-        "description": "",
-        "url": "https://github.com/iamrakiburrahman/urock-backend",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-11-25T16:59:23Z"
-      },
-      {
-        "name": "pixlab-frontend",
-        "description": "High-performance browser-based image processing studio. Features background removal, image upscaling, smart compression, and precision resizing built with Next.js 14, TypeScript & Tailwind CSS.",
-        "url": "https://github.com/Emam-Bokhari/pixlab-frontend",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "background-removal",
-          "image-compressor",
-          "image-processing",
-          "image-resizer",
-          "nextjs"
-        ],
-        "pushed_at": "2026-11-24T03:34:50Z"
-      },
-      {
-        "name": "task-management-fastapi",
-        "description": "",
-        "url": "https://github.com/Emam-Bokhari/task-management-fastapi",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-11-23T21:27:30Z"
-      },
-      {
-        "name": "fastapi-basic",
-        "description": "",
-        "url": "https://github.com/Emam-Bokhari/fastapi-basic",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-11-23T21:19:47Z"
-      },
-      {
-        "name": "python-learning",
-        "description": "",
-        "url": "https://github.com/Emam-Bokhari/python-learning",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-11-23T21:24:47Z"
-      },
-      {
-        "name": "spend-locak-backend",
-        "description": "",
-        "url": "https://github.com/Emam-Bokhari/spend-locak-backend",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-11-23T18:50:41Z"
-      },
-      {
-        "name": "alygo-vehicle-dashboard",
-        "description": "",
-        "url": "https://github.com/MdJowelAhmed/alygo-vehicle-dashboard",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-11-23T21:31:02Z"
-      },
-      {
-        "name": "productos-y-service",
-        "description": "",
-        "url": "https://github.com/MdJowelAhmed/productos-y-service",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-11-23T21:31:21Z"
-      }
-    ],
-    "top_language": "Python",
-    "all_languages": [
-      "Python",
-      "TypeScript"
-    ],
-    "contributions_last_90d": 3964,
-    "prs_last_90d": 0,
-    "issues_last_90d": 1,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 589,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 5.69
-  },
-  {
     "github_username": "kmtusher97",
     "name": "Kamrul Hasan Tusher",
     "profile_url": "https://github.com/kmtusher97",
@@ -20330,7 +20480,7 @@
     "bio": "",
     "company": "Brain Station 23 Ltd.",
     "website_url": "https://jamilxt.com",
-    "followers": 429,
+    "followers": 427,
     "following": 2437,
     "public_repos": 123,
     "total_stars": 202,
@@ -20451,20 +20601,20 @@
         "pushed_at": "2025-02-24T14:13:14Z"
       }
     ],
-    "top_language": "CSS",
+    "top_language": "Java",
     "all_languages": [
-      "CSS",
       "Java",
-      "JavaScript",
-      "Swift"
+      "Swift",
+      "CSS",
+      "JavaScript"
     ],
-    "contributions_last_90d": 4264,
+    "contributions_last_90d": 4274,
     "prs_last_90d": 21,
     "issues_last_90d": 18,
     "reviews_last_90d": 0,
     "commits_last_90d": 269,
-    "enriched_at": "2026-11-27T06:34:39.651522+00:00",
-    "activity_score": 5.64
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.65
   },
   {
     "github_username": "arman-miaa",
@@ -20613,146 +20763,6 @@
     "commits_last_90d": 639,
     "enriched_at": "2026-10-23T03:15:22.713495+00:00",
     "activity_score": 5.63
-  },
-  {
-    "github_username": "nazmulpcc",
-    "name": "Nazmul Alam",
-    "profile_url": "https://github.com/nazmulpcc",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/8166346?u=761017b95d26dc8086bed7813ce2546af9223eae&v=4",
-    "bio": "Senior Software Engineer | Laravel | PHP | WordPress | VueJS | Symphony | Docker",
-    "company": "@happihub",
-    "website_url": "https://nazmul.io",
-    "followers": 73,
-    "following": 6,
-    "public_repos": 35,
-    "total_stars": 195,
-    "top_repos": [
-      {
-        "name": "talk-example",
-        "description": "This project is demo for Laravel-Talk package and its also Docker ready",
-        "url": "https://github.com/nahid/talk-example",
-        "stars": 133,
-        "forks": 76,
-        "language": "PHP",
-        "topics": [
-          "talk",
-          "php",
-          "docker",
-          "chat",
-          "messaging"
-        ],
-        "pushed_at": "2022-12-06T14:55:01Z"
-      },
-      {
-        "name": "php-webview",
-        "description": "Webview extension for PHP",
-        "url": "https://github.com/nazmulpcc/php-webview",
-        "stars": 19,
-        "forks": 1,
-        "language": "C",
-        "topics": [],
-        "pushed_at": "2024-07-15T12:50:54Z"
-      },
-      {
-        "name": "phpqt",
-        "description": "See https://github.com/nazmulpcc/ext-qt",
-        "url": "https://github.com/nazmulpcc/phpqt",
-        "stars": 18,
-        "forks": 2,
-        "language": "C++",
-        "topics": [],
-        "pushed_at": "2025-01-19T04:47:50Z"
-      },
-      {
-        "name": "Texter",
-        "description": "Texter helps to write Bangla/English text on image with PHP GD.",
-        "url": "https://github.com/nazmulpcc/Texter",
-        "stars": 12,
-        "forks": 1,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2018-01-29T16:50:07Z"
-      },
-      {
-        "name": "php-socks",
-        "description": "Socks5 proxy server written in Swoole PHP",
-        "url": "https://github.com/nazmulpcc/php-socks",
-        "stars": 4,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [
-          "php",
-          "swoole",
-          "proxy-server",
-          "socks5"
-        ],
-        "pushed_at": "2021-11-22T19:48:48Z"
-      },
-      {
-        "name": "framework-x-openai-demo",
-        "description": "",
-        "url": "https://github.com/nazmulpcc/framework-x-openai-demo",
-        "stars": 3,
-        "forks": 1,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-06-26T16:40:57Z"
-      },
-      {
-        "name": "phpqt-demo",
-        "description": "",
-        "url": "https://github.com/nazmulpcc/phpqt-demo",
-        "stars": 3,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-06-17T05:41:48Z"
-      },
-      {
-        "name": "pi-php",
-        "description": "pi.dev Ported to PHP",
-        "url": "https://github.com/nazmulpcc/pi-php",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2026-04-28T20:49:29Z"
-      },
-      {
-        "name": "hackernews-qt-demo",
-        "description": "",
-        "url": "https://github.com/nazmulpcc/hackernews-qt-demo",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2025-07-07T06:45:10Z"
-      },
-      {
-        "name": "porichoy",
-        "description": "A package to access https://porichoy.gov.bd services via their official api.",
-        "url": "https://github.com/nazmulpcc/porichoy",
-        "stars": 1,
-        "forks": 1,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-07-26T07:54:57Z"
-      }
-    ],
-    "top_language": "C",
-    "all_languages": [
-      "C",
-      "C++",
-      "PHP"
-    ],
-    "contributions_last_90d": 8399,
-    "prs_last_90d": 12,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 360,
-    "enriched_at": "2026-11-24T08:15:33.392717+00:00",
-    "activity_score": 5.62
   },
   {
     "github_username": "arctronic",
@@ -25832,6 +25842,137 @@
     "activity_score": 5.07
   },
   {
+    "github_username": "maruf010",
+    "name": "Md. Maruf Hossain",
+    "profile_url": "https://github.com/maruf010",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/96582735?u=aa7e0a4eaa8bed2c85cbda39ef6c73df6040808c&v=4",
+    "bio": "Full-Stack Web Developer | JavaScript, TypeScript, React, Next JS, Angular, Tailwind  | Express.js, Nest js | MongoDB ",
+    "company": "",
+    "website_url": "https://maruf-portfolio-010.web.app/",
+    "followers": 14,
+    "following": 17,
+    "public_repos": 92,
+    "total_stars": 0,
+    "top_repos": [
+      {
+        "name": "social_devlopment_platform",
+        "description": "",
+        "url": "https://github.com/mabdullah404/social_devlopment_platform",
+        "stars": 0,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-11-02T19:29:00Z"
+      },
+      {
+        "name": "smart-disaster-system",
+        "description": "",
+        "url": "https://github.com/maruf010/smart-disaster-system",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-11-27T10:52:46Z"
+      },
+      {
+        "name": "QLD-Physiotherapy",
+        "description": "",
+        "url": "https://github.com/maruf010/QLD-Physiotherapy",
+        "stars": 0,
+        "forks": 0,
+        "language": "SCSS",
+        "topics": [],
+        "pushed_at": "2026-09-30T12:28:56Z"
+      },
+      {
+        "name": "donantoniopizza-ADMIN",
+        "description": "",
+        "url": "https://github.com/maruf010/donantoniopizza-ADMIN",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-05-14T04:55:59Z"
+      },
+      {
+        "name": "phantomphoton",
+        "description": "",
+        "url": "https://github.com/maruf010/phantomphoton",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-09-04T23:10:56Z"
+      },
+      {
+        "name": "Gourab-s-Home-Brokerage-Solution",
+        "description": "",
+        "url": "https://github.com/maruf010/Gourab-s-Home-Brokerage-Solution",
+        "stars": 0,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2026-09-04T23:11:01Z"
+      },
+      {
+        "name": "Single-page-1-Australia",
+        "description": "",
+        "url": "https://github.com/maruf010/Single-page-1-Australia",
+        "stars": 0,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2026-09-04T23:11:06Z"
+      },
+      {
+        "name": "test-store-ui",
+        "description": "",
+        "url": "https://github.com/maruf010/test-store-ui",
+        "stars": 0,
+        "forks": 0,
+        "language": "SCSS",
+        "topics": [],
+        "pushed_at": "2025-11-03T08:26:10Z"
+      },
+      {
+        "name": "angular-add-to-cart-day-10-tasks-bijoy",
+        "description": "",
+        "url": "https://github.com/maruf010/angular-add-to-cart-day-10-tasks-bijoy",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2025-10-26T12:38:09Z"
+      },
+      {
+        "name": "angular-second",
+        "description": "",
+        "url": "https://github.com/maruf010/angular-second",
+        "stars": 0,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2025-10-21T07:09:28Z"
+      }
+    ],
+    "top_language": "Python",
+    "all_languages": [
+      "Python",
+      "SCSS",
+      "TypeScript",
+      "HTML",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 5804,
+    "prs_last_90d": 0,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 54,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.06
+  },
+  {
     "github_username": "torifat",
     "name": "Rifat Nabi",
     "profile_url": "https://github.com/torifat",
@@ -26257,6 +26398,160 @@
     "commits_last_90d": 217,
     "enriched_at": "2026-11-28T06:09:26.402027+00:00",
     "activity_score": 5.04
+  },
+  {
+    "github_username": "rakibulhasanbu",
+    "name": "Rakibul Hasan",
+    "profile_url": "https://github.com/rakibulhasanbu",
+    "location": "Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/120437558?u=3e3967ee14af62ec9016a9b53724bbca01aed79a&v=4",
+    "bio": "Building scalable web apps with React, Next.js, Node.js & TypeScript. Interested in performance optimization, system design, and clean developer experience.",
+    "company": "Liilab",
+    "website_url": "https://rakibulhasan.vercel.app/",
+    "followers": 17,
+    "following": 46,
+    "public_repos": 115,
+    "total_stars": 14,
+    "top_repos": [
+      {
+        "name": "silk-ui",
+        "description": "",
+        "url": "https://github.com/Abdify/silk-ui",
+        "stars": 4,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2023-09-04T13:43:04Z"
+      },
+      {
+        "name": "forum-fixer",
+        "description": "",
+        "url": "https://github.com/Abdify/forum-fixer",
+        "stars": 2,
+        "forks": 1,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2024-01-25T16:33:45Z"
+      },
+      {
+        "name": "meetmax",
+        "description": "",
+        "url": "https://github.com/rakibulhasanbu/meetmax",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "nextjs",
+          "redux",
+          "tailwindcss",
+          "typescript"
+        ],
+        "pushed_at": "2024-08-20T15:52:44Z"
+      },
+      {
+        "name": "travelandz",
+        "description": "",
+        "url": "https://github.com/rakibulhasanbu/travelandz",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "nextjs14",
+          "tailwindcss",
+          "typescript"
+        ],
+        "pushed_at": "2024-01-23T17:23:38Z"
+      },
+      {
+        "name": "gallery-ui",
+        "description": "",
+        "url": "https://github.com/rakibulhasanbu/gallery-ui",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "dndkit",
+          "nextui",
+          "reactjs",
+          "tailwindcss"
+        ],
+        "pushed_at": "2023-11-06T16:34:23Z"
+      },
+      {
+        "name": "web-lms-server",
+        "description": "This is an learning management system website, that provides a high level security and many things",
+        "url": "https://github.com/rakibulhasanbu/web-lms-server",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "bcryptjs",
+          "expressjs",
+          "mongodb",
+          "nodejs",
+          "redis"
+        ],
+        "pushed_at": "2024-02-01T17:37:21Z"
+      },
+      {
+        "name": "hospital-app-team-project-server",
+        "description": "Front-end Repository:  https://github.com/rakibulhasan-bu/hospital-app-team-project-client",
+        "url": "https://github.com/rakibulhasanbu/hospital-app-team-project-server",
+        "stars": 1,
+        "forks": 2,
+        "language": "JavaScript",
+        "topics": [
+          "expressjs",
+          "mongodb",
+          "mongoose"
+        ],
+        "pushed_at": "2023-11-14T08:22:25Z"
+      },
+      {
+        "name": "funkycoders",
+        "description": "",
+        "url": "https://github.com/parvezislam45/funkycoders",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-07-18T23:42:36Z"
+      },
+      {
+        "name": "Architects",
+        "description": "These is Architects website.",
+        "url": "https://github.com/rakibulhasanbu/Architects",
+        "stars": 1,
+        "forks": 0,
+        "language": "CSS",
+        "topics": [],
+        "pushed_at": "2023-01-16T08:48:40Z"
+      },
+      {
+        "name": "new-year-thinks",
+        "description": "This is made By HTML and Pure CSS only",
+        "url": "https://github.com/rakibulhasanbu/new-year-thinks",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2023-01-07T17:41:58Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 4806,
+    "prs_last_90d": 3,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 343,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 5.03
   },
   {
     "github_username": "mehedishubho",
@@ -27074,291 +27369,6 @@
     "activity_score": 4.99
   },
   {
-    "github_username": "rakibulhasanbu",
-    "name": "Rakibul Hasan",
-    "profile_url": "https://github.com/rakibulhasanbu",
-    "location": "Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/120437558?u=3e3967ee14af62ec9016a9b53724bbca01aed79a&v=4",
-    "bio": "Building scalable web apps with React, Next.js, Node.js & TypeScript. Interested in performance optimization, system design, and clean developer experience.",
-    "company": "Liilab",
-    "website_url": "https://rakibulhasan.vercel.app/",
-    "followers": 17,
-    "following": 46,
-    "public_repos": 115,
-    "total_stars": 14,
-    "top_repos": [
-      {
-        "name": "silk-ui",
-        "description": "",
-        "url": "https://github.com/Abdify/silk-ui",
-        "stars": 4,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2023-09-04T13:43:04Z"
-      },
-      {
-        "name": "forum-fixer",
-        "description": "",
-        "url": "https://github.com/Abdify/forum-fixer",
-        "stars": 2,
-        "forks": 1,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2024-01-25T16:33:45Z"
-      },
-      {
-        "name": "meetmax",
-        "description": "",
-        "url": "https://github.com/rakibulhasanbu/meetmax",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "nextjs",
-          "redux",
-          "tailwindcss",
-          "typescript"
-        ],
-        "pushed_at": "2024-08-20T15:52:44Z"
-      },
-      {
-        "name": "travelandz",
-        "description": "",
-        "url": "https://github.com/rakibulhasanbu/travelandz",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "nextjs14",
-          "tailwindcss",
-          "typescript"
-        ],
-        "pushed_at": "2024-01-23T17:23:38Z"
-      },
-      {
-        "name": "gallery-ui",
-        "description": "",
-        "url": "https://github.com/rakibulhasanbu/gallery-ui",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "dndkit",
-          "nextui",
-          "reactjs",
-          "tailwindcss"
-        ],
-        "pushed_at": "2023-11-06T16:34:23Z"
-      },
-      {
-        "name": "web-lms-server",
-        "description": "This is an learning management system website, that provides a high level security and many things",
-        "url": "https://github.com/rakibulhasanbu/web-lms-server",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "bcryptjs",
-          "expressjs",
-          "mongodb",
-          "nodejs",
-          "redis"
-        ],
-        "pushed_at": "2024-02-01T17:37:21Z"
-      },
-      {
-        "name": "hospital-app-team-project-server",
-        "description": "Front-end Repository:  https://github.com/rakibulhasan-bu/hospital-app-team-project-client",
-        "url": "https://github.com/rakibulhasanbu/hospital-app-team-project-server",
-        "stars": 1,
-        "forks": 2,
-        "language": "JavaScript",
-        "topics": [
-          "expressjs",
-          "mongodb",
-          "mongoose"
-        ],
-        "pushed_at": "2023-11-14T08:22:25Z"
-      },
-      {
-        "name": "funkycoders",
-        "description": "",
-        "url": "https://github.com/parvezislam45/funkycoders",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-07-18T23:42:36Z"
-      },
-      {
-        "name": "Architects",
-        "description": "These is Architects website.",
-        "url": "https://github.com/rakibulhasanbu/Architects",
-        "stars": 1,
-        "forks": 0,
-        "language": "CSS",
-        "topics": [],
-        "pushed_at": "2023-01-16T08:48:40Z"
-      },
-      {
-        "name": "new-year-thinks",
-        "description": "This is made By HTML and Pure CSS only",
-        "url": "https://github.com/rakibulhasanbu/new-year-thinks",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2023-01-07T17:41:58Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "TypeScript",
-      "HTML",
-      "CSS"
-    ],
-    "contributions_last_90d": 4715,
-    "prs_last_90d": 3,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 342,
-    "enriched_at": "2026-11-26T06:43:11.830258+00:00",
-    "activity_score": 4.98
-  },
-  {
-    "github_username": "maruf010",
-    "name": "Md. Maruf Hossain",
-    "profile_url": "https://github.com/maruf010",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/96582735?u=aa7e0a4eaa8bed2c85cbda39ef6c73df6040808c&v=4",
-    "bio": "Full-Stack Web Developer | JavaScript, TypeScript, React, Next JS, Angular, Tailwind  | Express.js, Nest js | MongoDB ",
-    "company": "",
-    "website_url": "https://maruf-portfolio-010.web.app/",
-    "followers": 14,
-    "following": 17,
-    "public_repos": 92,
-    "total_stars": 0,
-    "top_repos": [
-      {
-        "name": "social_devlopment_platform",
-        "description": "",
-        "url": "https://github.com/mabdullah404/social_devlopment_platform",
-        "stars": 0,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-11-02T19:29:00Z"
-      },
-      {
-        "name": "smart-disaster-system",
-        "description": "",
-        "url": "https://github.com/maruf010/smart-disaster-system",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-11-24T10:15:31Z"
-      },
-      {
-        "name": "QLD-Physiotherapy",
-        "description": "",
-        "url": "https://github.com/maruf010/QLD-Physiotherapy",
-        "stars": 0,
-        "forks": 0,
-        "language": "SCSS",
-        "topics": [],
-        "pushed_at": "2026-09-30T12:28:56Z"
-      },
-      {
-        "name": "donantoniopizza-ADMIN",
-        "description": "",
-        "url": "https://github.com/maruf010/donantoniopizza-ADMIN",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-05-14T04:55:59Z"
-      },
-      {
-        "name": "phantomphoton",
-        "description": "",
-        "url": "https://github.com/maruf010/phantomphoton",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-09-04T23:10:56Z"
-      },
-      {
-        "name": "Gourab-s-Home-Brokerage-Solution",
-        "description": "",
-        "url": "https://github.com/maruf010/Gourab-s-Home-Brokerage-Solution",
-        "stars": 0,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2026-09-04T23:11:01Z"
-      },
-      {
-        "name": "Single-page-1-Australia",
-        "description": "",
-        "url": "https://github.com/maruf010/Single-page-1-Australia",
-        "stars": 0,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2026-09-04T23:11:06Z"
-      },
-      {
-        "name": "test-store-ui",
-        "description": "",
-        "url": "https://github.com/maruf010/test-store-ui",
-        "stars": 0,
-        "forks": 0,
-        "language": "SCSS",
-        "topics": [],
-        "pushed_at": "2025-11-03T08:26:10Z"
-      },
-      {
-        "name": "angular-add-to-cart-day-10-tasks-bijoy",
-        "description": "",
-        "url": "https://github.com/maruf010/angular-add-to-cart-day-10-tasks-bijoy",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2025-10-26T12:38:09Z"
-      },
-      {
-        "name": "angular-second",
-        "description": "",
-        "url": "https://github.com/maruf010/angular-second",
-        "stars": 0,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2025-10-21T07:09:28Z"
-      }
-    ],
-    "top_language": "TypeScript",
-    "all_languages": [
-      "TypeScript",
-      "Python",
-      "SCSS",
-      "JavaScript",
-      "HTML"
-    ],
-    "contributions_last_90d": 5659,
-    "prs_last_90d": 0,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 53,
-    "enriched_at": "2026-11-26T06:43:11.830258+00:00",
-    "activity_score": 4.98
-  },
-  {
     "github_username": "sharifmrahat",
     "name": "Sharif",
     "profile_url": "https://github.com/sharifmrahat",
@@ -27508,135 +27518,6 @@
     "commits_last_90d": 24,
     "enriched_at": "2026-11-26T06:43:11.830258+00:00",
     "activity_score": 4.97
-  },
-  {
-    "github_username": "amitbd599",
-    "name": "Amit Biswas",
-    "profile_url": "https://github.com/amitbd599",
-    "location": "Chittagong",
-    "avatar_url": "https://avatars.githubusercontent.com/u/67472157?u=094a49866a89627ef96e59e53095d34b7d5cf91c&v=4",
-    "bio": "Full Stack Web Developer and Web Application specializing in front-end and back-end development.",
-    "company": "Ostad",
-    "website_url": "",
-    "followers": 124,
-    "following": 197,
-    "public_repos": 223,
-    "total_stars": 12,
-    "top_repos": [
-      {
-        "name": "Cart-Project-frontEnd",
-        "description": "",
-        "url": "https://github.com/amitbd599/Cart-Project-frontEnd",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-08-24T16:43:45Z"
-      },
-      {
-        "name": "Cart-Project-Backend",
-        "description": "",
-        "url": "https://github.com/amitbd599/Cart-Project-Backend",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-08-21T17:01:45Z"
-      },
-      {
-        "name": "Portfolio_lariv_MERN",
-        "description": "",
-        "url": "https://github.com/amitbd599/Portfolio_lariv_MERN",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2025-03-05T18:21:09Z"
-      },
-      {
-        "name": "Ostad-MERN-Practice-Project-20",
-        "description": "",
-        "url": "https://github.com/amitbd599/Ostad-MERN-Practice-Project-20",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2024-12-20T18:30:55Z"
-      },
-      {
-        "name": "task-management-frontend-NextJS-react-redux",
-        "description": "",
-        "url": "https://github.com/amitbd599/task-management-frontend-NextJS-react-redux",
-        "stars": 1,
-        "forks": 1,
-        "language": "SCSS",
-        "topics": [],
-        "pushed_at": "2024-10-11T20:16:04Z"
-      },
-      {
-        "name": "wowdash-React",
-        "description": "",
-        "url": "https://github.com/amitbd599/wowdash-React",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2024-12-25T17:22:15Z"
-      },
-      {
-        "name": "DPMarket__ReactJS",
-        "description": "",
-        "url": "https://github.com/amitbd599/DPMarket__ReactJS",
-        "stars": 1,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2024-08-31T09:31:22Z"
-      },
-      {
-        "name": "admin-template-tailwindcss",
-        "description": "",
-        "url": "https://github.com/amitbd599/admin-template-tailwindcss",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2024-08-17T10:07:45Z"
-      },
-      {
-        "name": "DPMarket-NextJS",
-        "description": "Demo",
-        "url": "https://github.com/amitbd599/DPMarket-NextJS",
-        "stars": 1,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2024-08-08T18:09:23Z"
-      },
-      {
-        "name": "multer-file-upload",
-        "description": "",
-        "url": "https://github.com/amitbd599/multer-file-upload",
-        "stars": 1,
-        "forks": 2,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2024-11-12T18:59:35Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "SCSS",
-      "HTML"
-    ],
-    "contributions_last_90d": 680,
-    "prs_last_90d": 0,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 172,
-    "enriched_at": "2026-11-26T06:43:11.830258+00:00",
-    "activity_score": 4.96
   },
   {
     "github_username": "tanvirstreame",
@@ -27789,20 +27670,149 @@
         "pushed_at": "2023-05-12T22:33:32Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "TypeScript",
     "all_languages": [
-      "JavaScript",
       "TypeScript",
+      "HTML",
       "Python",
-      "HTML"
+      "JavaScript"
     ],
-    "contributions_last_90d": 4898,
+    "contributions_last_90d": 4943,
     "prs_last_90d": 19,
     "issues_last_90d": 0,
     "reviews_last_90d": 15,
     "commits_last_90d": 68,
-    "enriched_at": "2026-11-26T06:43:11.830258+00:00",
-    "activity_score": 4.94
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 4.97
+  },
+  {
+    "github_username": "amitbd599",
+    "name": "Amit Biswas",
+    "profile_url": "https://github.com/amitbd599",
+    "location": "Chittagong",
+    "avatar_url": "https://avatars.githubusercontent.com/u/67472157?u=094a49866a89627ef96e59e53095d34b7d5cf91c&v=4",
+    "bio": "Full Stack Web Developer and Web Application specializing in front-end and back-end development.",
+    "company": "Ostad",
+    "website_url": "",
+    "followers": 123,
+    "following": 197,
+    "public_repos": 223,
+    "total_stars": 12,
+    "top_repos": [
+      {
+        "name": "Cart-Project-frontEnd",
+        "description": "",
+        "url": "https://github.com/amitbd599/Cart-Project-frontEnd",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-08-24T16:43:45Z"
+      },
+      {
+        "name": "Cart-Project-Backend",
+        "description": "",
+        "url": "https://github.com/amitbd599/Cart-Project-Backend",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-08-21T17:01:45Z"
+      },
+      {
+        "name": "Portfolio_lariv_MERN",
+        "description": "",
+        "url": "https://github.com/amitbd599/Portfolio_lariv_MERN",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2025-03-05T18:21:09Z"
+      },
+      {
+        "name": "Ostad-MERN-Practice-Project-20",
+        "description": "",
+        "url": "https://github.com/amitbd599/Ostad-MERN-Practice-Project-20",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2024-12-20T18:30:55Z"
+      },
+      {
+        "name": "task-management-frontend-NextJS-react-redux",
+        "description": "",
+        "url": "https://github.com/amitbd599/task-management-frontend-NextJS-react-redux",
+        "stars": 1,
+        "forks": 1,
+        "language": "SCSS",
+        "topics": [],
+        "pushed_at": "2024-10-11T20:16:04Z"
+      },
+      {
+        "name": "wowdash-React",
+        "description": "",
+        "url": "https://github.com/amitbd599/wowdash-React",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2024-12-25T17:22:15Z"
+      },
+      {
+        "name": "DPMarket__ReactJS",
+        "description": "",
+        "url": "https://github.com/amitbd599/DPMarket__ReactJS",
+        "stars": 1,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2024-08-31T09:31:22Z"
+      },
+      {
+        "name": "admin-template-tailwindcss",
+        "description": "",
+        "url": "https://github.com/amitbd599/admin-template-tailwindcss",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2024-08-17T10:07:45Z"
+      },
+      {
+        "name": "DPMarket-NextJS",
+        "description": "Demo",
+        "url": "https://github.com/amitbd599/DPMarket-NextJS",
+        "stars": 1,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2024-08-08T18:09:23Z"
+      },
+      {
+        "name": "multer-file-upload",
+        "description": "",
+        "url": "https://github.com/amitbd599/multer-file-upload",
+        "stars": 1,
+        "forks": 2,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2024-11-12T18:59:35Z"
+      }
+    ],
+    "top_language": "SCSS",
+    "all_languages": [
+      "SCSS",
+      "HTML",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 687,
+    "prs_last_90d": 0,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 172,
+    "enriched_at": "2026-11-29T05:28:38.540132+00:00",
+    "activity_score": 4.96
   },
   {
     "github_username": "monir6163",
