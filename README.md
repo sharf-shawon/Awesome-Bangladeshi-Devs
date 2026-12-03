@@ -530,7 +530,7 @@
 
 ## How to Add Yourself
 
-Please open an [Add Developer Issue](https://github.com/sharf-shawon/Awesome-Bangladeshi-Devs/issues/new?template=add_developer.yml) and fill in your GitHub username and location. The pipeline will automatically validate and add you to the list!
+Please open an [Add Developer Issue](https://github.com/sharf-shawon/Awesome-Bangladeshi-Devs/issues/new?template=add_developer.yml) and fill in your GitHub username and location. Two small things help the pipeline: use the form itself (it applies the `add-developer` label automatically, and plain issues without the label are skipped), and enter the username without a leading `@`. The pipeline validates and adds you to the list, and the site picks up new entries on the next daily enrichment.
 
 ---
 *Last updated on 2026-12-02 20:33 UTC*
