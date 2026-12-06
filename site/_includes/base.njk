@@ -34,6 +34,13 @@
     
     <!-- Tailwind v4 CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Keep Tailwind's `dark:` utilities in sync with the theme toggle,
+        // instead of letting the OS prefers-color-scheme override light mode.
+        tailwind.config = {
+            darkMode: ['selector', '[data-theme="dark"]'],
+        };
+    </script>
     
     <!-- Fuse.js -->
     <script src="https://cdn.jsdelivr.net/npm/fuse.js@7/dist/fuse.min.js"></script>
