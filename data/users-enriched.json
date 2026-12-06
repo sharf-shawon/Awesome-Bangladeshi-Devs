@@ -1663,14 +1663,14 @@
     "followers": 133,
     "following": 55,
     "public_repos": 151,
-    "total_stars": 120999,
+    "total_stars": 121077,
     "top_repos": [
       {
         "name": "immich",
         "description": "High performance self-hosted photo and video management solution.",
         "url": "https://github.com/immich-app/immich",
-        "stars": 120858,
-        "forks": 7768,
+        "stars": 120936,
+        "forks": 7783,
         "language": "TypeScript",
         "topics": [
           "backup-tool",
@@ -1679,7 +1679,7 @@
           "photos",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-04T12:51:44Z"
+        "pushed_at": "2026-12-06T03:34:05Z"
       },
       {
         "name": "ui",
@@ -1696,10 +1696,10 @@
         "description": "Sites and packages for Immich",
         "url": "https://github.com/immich-app/static-pages",
         "stars": 18,
-        "forks": 90,
+        "forks": 91,
         "language": "TypeScript",
         "topics": [],
-        "pushed_at": "2026-12-04T12:44:35Z"
+        "pushed_at": "2026-12-04T20:05:17Z"
       },
       {
         "name": "Smart-Voice-Assistant-for-Linux",
@@ -1774,21 +1774,21 @@
         "pushed_at": "2025-07-26T00:05:33Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "C++",
     "all_languages": [
-      "TypeScript",
-      "Dart",
       "C++",
       "Python",
-      "Svelte"
+      "TypeScript",
+      "Svelte",
+      "Dart"
     ],
-    "contributions_last_90d": 3950,
-    "prs_last_90d": 169,
+    "contributions_last_90d": 3968,
+    "prs_last_90d": 170,
     "issues_last_90d": 2,
-    "reviews_last_90d": 108,
+    "reviews_last_90d": 109,
     "commits_last_90d": 194,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 16.73
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 16.75
   },
   {
     "github_username": "akram02",
@@ -1911,19 +1911,19 @@
         "pushed_at": "2021-03-15T17:47:57Z"
       }
     ],
-    "top_language": "Java",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Java",
+      "JavaScript",
       "Ruby",
-      "JavaScript"
+      "Java"
     ],
-    "contributions_last_90d": 10872,
+    "contributions_last_90d": 10917,
     "prs_last_90d": 20,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 20,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 16.35
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 16.38
   },
   {
     "github_username": "tareq89",
@@ -2010,7 +2010,7 @@
         "description": "A very simple todo app using only html, javascript and css",
         "url": "https://github.com/tareq89/simple-todo",
         "stars": 1,
-        "forks": 19,
+        "forks": 20,
         "language": "JavaScript",
         "topics": [],
         "pushed_at": "2024-05-12T08:55:44Z"
@@ -2046,20 +2046,20 @@
         "pushed_at": "2026-06-23T10:03:41Z"
       }
     ],
-    "top_language": "Java",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Java",
-      "Vue",
+      "JavaScript",
       "HTML",
       "C#",
-      "JavaScript"
+      "Vue",
+      "Java"
     ],
     "contributions_last_90d": 9994,
     "prs_last_90d": 843,
     "issues_last_90d": 3511,
     "reviews_last_90d": 149,
     "commits_last_90d": 5241,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 16.31
   },
   {
@@ -2198,20 +2198,20 @@
         "pushed_at": "2023-03-06T17:22:44Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
+      "JavaScript",
       "Dockerfile",
       "Python",
-      "JavaScript"
+      "PHP"
     ],
-    "contributions_last_90d": 16118,
+    "contributions_last_90d": 16139,
     "prs_last_90d": 209,
     "issues_last_90d": 5189,
     "reviews_last_90d": 2,
     "commits_last_90d": 609,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 16.18
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 16.19
   },
   {
     "github_username": "developerjillur",
@@ -2337,23 +2337,23 @@
           "ffmpeg",
           "ffmpeg-wrapper"
         ],
-        "pushed_at": "2026-11-05T03:34:51Z"
+        "pushed_at": "2026-12-06T01:56:53Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
+      "JavaScript",
       "HTML",
       "Python",
-      "JavaScript"
+      "PHP"
     ],
-    "contributions_last_90d": 24753,
+    "contributions_last_90d": 24772,
     "prs_last_90d": 81,
     "issues_last_90d": 9,
     "reviews_last_90d": 0,
-    "commits_last_90d": 729,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 15.78
+    "commits_last_90d": 735,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 15.79
   },
   {
     "github_username": "johnefemer",
@@ -2927,7 +2927,7 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 3,
     "enriched_at": "2026-12-03T23:36:33.217178+00:00",
-    "activity_score": 14.69
+    "activity_score": 14.68
   },
   {
     "github_username": "Moonomo",
@@ -4393,8 +4393,8 @@
     "bio": "Software Engineer at Alariss Global | Shopify and E-commerce Application Developer",
     "company": "",
     "website_url": "",
-    "followers": 6675,
-    "following": 13045,
+    "followers": 6678,
+    "following": 13046,
     "public_repos": 35,
     "total_stars": 211,
     "top_repos": [
@@ -4499,21 +4499,21 @@
         "pushed_at": "2025-07-17T14:23:01Z"
       }
     ],
-    "top_language": "C++",
+    "top_language": "JavaScript",
     "all_languages": [
+      "JavaScript",
       "C++",
-      "PHP",
-      "Liquid",
       "C",
-      "JavaScript"
+      "PHP",
+      "Liquid"
     ],
-    "contributions_last_90d": 1072,
+    "contributions_last_90d": 1102,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
-    "commits_last_90d": 115,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 11.56
+    "commits_last_90d": 119,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 11.59
   },
   {
     "github_username": "MdShawonForazi",
@@ -4778,21 +4778,21 @@
         "pushed_at": "2026-11-29T15:59:58Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "JavaScript",
     "all_languages": [
-      "TypeScript",
-      "Roff",
+      "JavaScript",
       "Python",
+      "TypeScript",
       "PHP",
-      "JavaScript"
+      "Roff"
     ],
-    "contributions_last_90d": 14862,
+    "contributions_last_90d": 14930,
     "prs_last_90d": 139,
     "issues_last_90d": 136,
     "reviews_last_90d": 1,
     "commits_last_90d": 2033,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 10.93
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 10.97
   },
   {
     "github_username": "ShakilAhmedShaj",
@@ -4971,14 +4971,14 @@
     "followers": 2116,
     "following": 36,
     "public_repos": 95,
-    "total_stars": 52127,
+    "total_stars": 52153,
     "top_repos": [
       {
         "name": "spotube",
         "description": "\ud83c\udfa7 Open source music streaming app! Available for both desktop & mobile!",
         "url": "https://github.com/team-spotube/spotube",
-        "stars": 51156,
-        "forks": 2444,
+        "stars": 51182,
+        "forks": 2447,
         "language": "Kotlin",
         "topics": [
           "youtube",
@@ -4987,7 +4987,7 @@
           "music",
           "flutter"
         ],
-        "pushed_at": "2026-12-04T12:50:11Z"
+        "pushed_at": "2026-12-06T05:19:51Z"
       },
       {
         "name": "flemozi",
@@ -5116,20 +5116,20 @@
         "pushed_at": "2023-10-30T15:59:24Z"
       }
     ],
-    "top_language": "Dart",
+    "top_language": "C++",
     "all_languages": [
-      "Dart",
-      "Kotlin",
       "C++",
-      "Rust"
+      "Kotlin",
+      "Rust",
+      "Dart"
     ],
-    "contributions_last_90d": 1660,
-    "prs_last_90d": 54,
+    "contributions_last_90d": 1666,
+    "prs_last_90d": 56,
     "issues_last_90d": 4,
     "reviews_last_90d": 3,
-    "commits_last_90d": 552,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 10.76
+    "commits_last_90d": 554,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 10.78
   },
   {
     "github_username": "thesabbir",
@@ -5258,21 +5258,21 @@
         "pushed_at": "2020-07-07T04:08:43Z"
       }
     ],
-    "top_language": "Go",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Go",
-      "CSS",
+      "JavaScript",
       "Python",
+      "CSS",
       "Shell",
-      "JavaScript"
+      "Go"
     ],
-    "contributions_last_90d": 15632,
+    "contributions_last_90d": 15659,
     "prs_last_90d": 5,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 14,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 10.63
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 10.64
   },
   {
     "github_username": "Azimul-Haque",
@@ -5417,19 +5417,19 @@
         "pushed_at": "2023-04-19T19:13:58Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
-      "Dart",
+      "JavaScript",
       "Blade",
-      "JavaScript"
+      "PHP",
+      "Dart"
     ],
     "contributions_last_90d": 15053,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 4592,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 10.52
   },
   {
@@ -8179,20 +8179,20 @@
         "pushed_at": "2021-10-25T06:07:07Z"
       }
     ],
-    "top_language": "Go",
+    "top_language": "Shell",
     "all_languages": [
-      "Go",
       "Shell",
-      "C++",
-      "JavaScript"
+      "Go",
+      "JavaScript",
+      "C++"
     ],
-    "contributions_last_90d": 3928,
+    "contributions_last_90d": 3931,
     "prs_last_90d": 637,
     "issues_last_90d": 0,
     "reviews_last_90d": 288,
     "commits_last_90d": 1078,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 8.66
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 8.67
   },
   {
     "github_username": "wasi-master",
@@ -8203,16 +8203,16 @@
     "bio": "Passionate Python developer and open source contributor from Bangladesh. I also indulge in Web Development and love the Terminal",
     "company": "Student",
     "website_url": "https://wasi-master.github.io",
-    "followers": 249,
+    "followers": 250,
     "following": 17,
     "public_repos": 58,
-    "total_stars": 6486,
+    "total_stars": 6507,
     "top_repos": [
       {
         "name": "13ft",
         "description": "My own custom 12ft.io replacement",
         "url": "https://github.com/wasi-master/13ft",
-        "stars": 4771,
+        "stars": 4776,
         "forks": 262,
         "language": "Python",
         "topics": [
@@ -8228,7 +8228,7 @@
         "name": "wmkeyboard",
         "description": "A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.",
         "url": "https://github.com/wasi-master/wmkeyboard",
-        "stars": 1204,
+        "stars": 1220,
         "forks": 80,
         "language": "Kotlin",
         "topics": [
@@ -8238,13 +8238,13 @@
           "input-method",
           "jetpack-compose"
         ],
-        "pushed_at": "2026-12-04T12:29:32Z"
+        "pushed_at": "2026-12-04T13:37:59Z"
       },
       {
         "name": "fastero",
         "description": "Python timeit CLI for the 21st century! colored output, multi-line input with syntax highlighting and autocompletion and much more!",
         "url": "https://github.com/wasi-master/fastero",
-        "stars": 245,
+        "stars": 244,
         "forks": 7,
         "language": "Python",
         "topics": [
@@ -8317,7 +8317,7 @@
         "name": "wmkeyboard-addon-repository",
         "description": "Sample addon repository for WM Keyboard \u2014 themes, layouts, dictionaries, snippets, stickers, icon packs, fonts and key sounds. Fork it to make your own.",
         "url": "https://github.com/wasi-master/wmkeyboard-addon-repository",
-        "stars": 25,
+        "stars": 26,
         "forks": 6,
         "language": "Python",
         "topics": [],
@@ -8354,18 +8354,18 @@
         "pushed_at": "2026-10-22T17:58:23Z"
       }
     ],
-    "top_language": "CSS",
+    "top_language": "Python",
     "all_languages": [
-      "CSS",
+      "Python",
       "Kotlin",
-      "Python"
+      "CSS"
     ],
-    "contributions_last_90d": 8930,
+    "contributions_last_90d": 8931,
     "prs_last_90d": 7,
     "issues_last_90d": 42,
     "reviews_last_90d": 3,
-    "commits_last_90d": 8509,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "commits_last_90d": 8510,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 8.66
   },
   {
@@ -8629,17 +8629,17 @@
         "pushed_at": "2026-07-17T11:32:55Z"
       }
     ],
-    "top_language": "Kotlin",
+    "top_language": "HTML",
     "all_languages": [
-      "Kotlin",
-      "HTML"
+      "HTML",
+      "Kotlin"
     ],
     "contributions_last_90d": 13465,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 64,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 8.61
   },
   {
@@ -8929,6 +8929,150 @@
     "activity_score": 8.52
   },
   {
+    "github_username": "MdHRShohel",
+    "name": "Md. Habibur Rahman Shohel",
+    "profile_url": "https://github.com/MdHRShohel",
+    "location": "Dhaka,Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/58442165?u=d96973f6570c7d2f53750501ee2638f1740de1b8&v=4",
+    "bio": "Software Engineer @ Serviq BPO Limited | Full-Stack Software Engineer | AI & Product Engineering | Bangladesh",
+    "company": "@serviq-limited",
+    "website_url": "https://shohel.bro.bd",
+    "followers": 106,
+    "following": 54,
+    "public_repos": 90,
+    "total_stars": 89,
+    "top_repos": [
+      {
+        "name": "JS-OPP-DSA-Problems-Hacktoberfest2023",
+        "description": "Beginner-friendly JavaScript OOP and data-structures problem set for Hacktoberfest 2023 contributors.",
+        "url": "https://github.com/MdHRShohel/JS-OPP-DSA-Problems-Hacktoberfest2023",
+        "stars": 50,
+        "forks": 282,
+        "language": "JavaScript",
+        "topics": [
+          "hacktoberfest",
+          "hacktoberfest-accepted",
+          "hacktoberfest2023",
+          "hacktoberfest2023-accepted",
+          "hacktoberfest2023-approved"
+        ],
+        "pushed_at": "2025-10-07T18:06:07Z"
+      },
+      {
+        "name": "scheduling-algos-in-c-or-cpp",
+        "description": "scheduling-algos-using-programming-language",
+        "url": "https://github.com/MdHRShohel/scheduling-algos-in-c-or-cpp",
+        "stars": 15,
+        "forks": 27,
+        "language": "C++",
+        "topics": [
+          "hacktoberfest",
+          "hacktoberfest-accepted",
+          "hacktoberfest2022"
+        ],
+        "pushed_at": "2022-10-31T17:01:37Z"
+      },
+      {
+        "name": "smart_department_solution",
+        "description": "University C# desktop application (CSE 200, 2021) for smart department management.",
+        "url": "https://github.com/MdHRShohel/smart_department_solution",
+        "stars": 4,
+        "forks": 0,
+        "language": "C#",
+        "topics": [
+          "csharp",
+          "desktop-app",
+          "dotnet"
+        ],
+        "pushed_at": "2022-08-02T19:35:54Z"
+      },
+      {
+        "name": "pin-matcher-solution",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/pin-matcher-solution",
+        "stars": 3,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2022-08-20T00:33:30Z"
+      },
+      {
+        "name": "shopping-cart-solutions",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/shopping-cart-solutions",
+        "stars": 3,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2022-08-19T22:37:57Z"
+      },
+      {
+        "name": "Baap-er-Bank",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/Baap-er-Bank",
+        "stars": 3,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2022-08-16T21:47:48Z"
+      },
+      {
+        "name": "js-recap-variable-array-condition-loop-main",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/js-recap-variable-array-condition-loop-main",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-08-02T19:18:36Z"
+      },
+      {
+        "name": "js-function-main-object",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/js-function-main-object",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-08-02T19:16:46Z"
+      },
+      {
+        "name": "introduce-with-js",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/introduce-with-js",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-08-02T19:15:26Z"
+      },
+      {
+        "name": "Hero-Quizzes-React-Router-Sates",
+        "description": "",
+        "url": "https://github.com/MdHRShohel/Hero-Quizzes-React-Router-Sates",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-12-29T18:58:37Z"
+      }
+    ],
+    "top_language": "HTML",
+    "all_languages": [
+      "HTML",
+      "JavaScript",
+      "C++",
+      "C#"
+    ],
+    "contributions_last_90d": 11366,
+    "prs_last_90d": 4,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 49,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 8.29
+  },
+  {
     "github_username": "khaalidrafi",
     "name": "\u062e\u0627\u0644\u062f \u0631\u0627\u0641\u0639",
     "profile_url": "https://github.com/khaalidrafi",
@@ -9062,135 +9206,6 @@
     "commits_last_90d": 9749,
     "enriched_at": "2026-12-05T05:54:06.817135+00:00",
     "activity_score": 8.26
-  },
-  {
-    "github_username": "muj-i",
-    "name": "Mujahedul Islam",
-    "profile_url": "https://github.com/muj-i",
-    "location": "Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/99077742?u=77e9c1dd41713c45abfe50442497014c10b9019b&v=4",
-    "bio": "Senior Software Engineer | Flutter Specialist | Backend Systems \u2014 Django, NestJS & Express.js",
-    "company": "@AGAM-International-BD-Limited ",
-    "website_url": "muj-i.github.io",
-    "followers": 15,
-    "following": 12,
-    "public_repos": 59,
-    "total_stars": 12,
-    "top_repos": [
-      {
-        "name": "flutter_talk",
-        "description": "",
-        "url": "https://github.com/muj-i/flutter_talk",
-        "stars": 4,
-        "forks": 1,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2023-12-10T18:03:15Z"
-      },
-      {
-        "name": "snap_share_t3",
-        "description": "",
-        "url": "https://github.com/muj-i/snap_share_t3",
-        "stars": 2,
-        "forks": 1,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2023-12-14T15:08:52Z"
-      },
-      {
-        "name": "crafty_bay",
-        "description": "CraftyBay: An E-Commerce App",
-        "url": "https://github.com/muj-i/crafty_bay",
-        "stars": 2,
-        "forks": 1,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2024-05-01T15:03:09Z"
-      },
-      {
-        "name": "Rajdhani-Tv",
-        "description": "",
-        "url": "https://github.com/Abirul-Islam-Abir/Rajdhani-Tv",
-        "stars": 1,
-        "forks": 0,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2024-08-27T09:31:35Z"
-      },
-      {
-        "name": "ask_gemini",
-        "description": "",
-        "url": "https://github.com/muj-i/ask_gemini",
-        "stars": 1,
-        "forks": 0,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2024-06-05T01:29:58Z"
-      },
-      {
-        "name": "Snap-Share",
-        "description": "",
-        "url": "https://github.com/moniruzzaman76/Snap-Share",
-        "stars": 1,
-        "forks": 4,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2023-12-24T17:12:45Z"
-      },
-      {
-        "name": "E-Bazar",
-        "description": "",
-        "url": "https://github.com/Abirul-Islam-Abir/E-Bazar",
-        "stars": 1,
-        "forks": 3,
-        "language": "Dart",
-        "topics": [],
-        "pushed_at": "2024-02-10T05:04:10Z"
-      },
-      {
-        "name": "assets",
-        "description": "Static assets for muj-i.github.io and the muj-i profile README",
-        "url": "https://github.com/muj-i/assets",
-        "stars": 0,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-10-13T06:57:30Z"
-      },
-      {
-        "name": "claude-memory-sync",
-        "description": "",
-        "url": "https://github.com/muj-i/claude-memory-sync",
-        "stars": 0,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-07-22T13:53:56Z"
-      },
-      {
-        "name": "gitbot",
-        "description": "",
-        "url": "https://github.com/muj-i/gitbot",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-10-19T10:05:04Z"
-      }
-    ],
-    "top_language": "Dart",
-    "all_languages": [
-      "Dart",
-      "Python",
-      "Shell"
-    ],
-    "contributions_last_90d": 12680,
-    "prs_last_90d": 0,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 74,
-    "enriched_at": "2026-12-05T05:54:06.817135+00:00",
-    "activity_score": 8.25
   },
   {
     "github_username": "pronob1010",
@@ -9328,163 +9343,148 @@
         "pushed_at": "2026-08-10T05:36:50Z"
       }
     ],
-    "top_language": "CSS",
+    "top_language": "JavaScript",
     "all_languages": [
-      "CSS",
+      "JavaScript",
       "Python",
-      "JavaScript"
+      "CSS"
     ],
-    "contributions_last_90d": 11404,
+    "contributions_last_90d": 11439,
     "prs_last_90d": 73,
     "issues_last_90d": 0,
     "reviews_last_90d": 11,
     "commits_last_90d": 676,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 8.24
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 8.26
   },
   {
-    "github_username": "MdHRShohel",
-    "name": "Md. Habibur Rahman Shohel",
-    "profile_url": "https://github.com/MdHRShohel",
-    "location": "Dhaka,Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/58442165?u=d96973f6570c7d2f53750501ee2638f1740de1b8&v=4",
-    "bio": "Software Engineer @ Serviq BPO Limited | Full-Stack Software Engineer | AI & Product Engineering | Bangladesh",
-    "company": "@serviq-limited",
-    "website_url": "https://shohel.bro.bd",
-    "followers": 106,
-    "following": 54,
-    "public_repos": 90,
-    "total_stars": 89,
+    "github_username": "muj-i",
+    "name": "Mujahedul Islam",
+    "profile_url": "https://github.com/muj-i",
+    "location": "Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/99077742?u=77e9c1dd41713c45abfe50442497014c10b9019b&v=4",
+    "bio": "Senior Software Engineer | Flutter Specialist | Backend Systems \u2014 Django, NestJS & Express.js",
+    "company": "@AGAM-International-BD-Limited ",
+    "website_url": "muj-i.github.io",
+    "followers": 15,
+    "following": 12,
+    "public_repos": 59,
+    "total_stars": 12,
     "top_repos": [
       {
-        "name": "JS-OPP-DSA-Problems-Hacktoberfest2023",
-        "description": "Beginner-friendly JavaScript OOP and data-structures problem set for Hacktoberfest 2023 contributors.",
-        "url": "https://github.com/MdHRShohel/JS-OPP-DSA-Problems-Hacktoberfest2023",
-        "stars": 50,
-        "forks": 282,
-        "language": "JavaScript",
-        "topics": [
-          "hacktoberfest",
-          "hacktoberfest-accepted",
-          "hacktoberfest2023",
-          "hacktoberfest2023-accepted",
-          "hacktoberfest2023-approved"
-        ],
-        "pushed_at": "2025-10-07T18:06:07Z"
-      },
-      {
-        "name": "scheduling-algos-in-c-or-cpp",
-        "description": "scheduling-algos-using-programming-language",
-        "url": "https://github.com/MdHRShohel/scheduling-algos-in-c-or-cpp",
-        "stars": 15,
-        "forks": 27,
-        "language": "C++",
-        "topics": [
-          "hacktoberfest",
-          "hacktoberfest-accepted",
-          "hacktoberfest2022"
-        ],
-        "pushed_at": "2022-10-31T17:01:37Z"
-      },
-      {
-        "name": "smart_department_solution",
-        "description": "University C# desktop application (CSE 200, 2021) for smart department management.",
-        "url": "https://github.com/MdHRShohel/smart_department_solution",
+        "name": "flutter_talk",
+        "description": "",
+        "url": "https://github.com/muj-i/flutter_talk",
         "stars": 4,
-        "forks": 0,
-        "language": "C#",
-        "topics": [
-          "csharp",
-          "desktop-app",
-          "dotnet"
-        ],
-        "pushed_at": "2022-08-02T19:35:54Z"
-      },
-      {
-        "name": "pin-matcher-solution",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/pin-matcher-solution",
-        "stars": 3,
-        "forks": 0,
-        "language": "HTML",
+        "forks": 1,
+        "language": "Dart",
         "topics": [],
-        "pushed_at": "2022-08-20T00:33:30Z"
+        "pushed_at": "2023-12-10T18:03:15Z"
       },
       {
-        "name": "shopping-cart-solutions",
+        "name": "snap_share_t3",
         "description": "",
-        "url": "https://github.com/MdHRShohel/shopping-cart-solutions",
-        "stars": 3,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2022-08-19T22:37:57Z"
-      },
-      {
-        "name": "Baap-er-Bank",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/Baap-er-Bank",
-        "stars": 3,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2022-08-16T21:47:48Z"
-      },
-      {
-        "name": "js-recap-variable-array-condition-loop-main",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/js-recap-variable-array-condition-loop-main",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2022-08-02T19:18:36Z"
-      },
-      {
-        "name": "js-function-main-object",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/js-function-main-object",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2022-08-02T19:16:46Z"
-      },
-      {
-        "name": "introduce-with-js",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/introduce-with-js",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2022-08-02T19:15:26Z"
-      },
-      {
-        "name": "Hero-Quizzes-React-Router-Sates",
-        "description": "",
-        "url": "https://github.com/MdHRShohel/Hero-Quizzes-React-Router-Sates",
+        "url": "https://github.com/muj-i/snap_share_t3",
         "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
+        "forks": 1,
+        "language": "Dart",
         "topics": [],
-        "pushed_at": "2022-12-29T18:58:37Z"
+        "pushed_at": "2023-12-14T15:08:52Z"
+      },
+      {
+        "name": "crafty_bay",
+        "description": "CraftyBay: An E-Commerce App",
+        "url": "https://github.com/muj-i/crafty_bay",
+        "stars": 2,
+        "forks": 1,
+        "language": "Dart",
+        "topics": [],
+        "pushed_at": "2024-05-01T15:03:09Z"
+      },
+      {
+        "name": "Rajdhani-Tv",
+        "description": "",
+        "url": "https://github.com/Abirul-Islam-Abir/Rajdhani-Tv",
+        "stars": 1,
+        "forks": 0,
+        "language": "Dart",
+        "topics": [],
+        "pushed_at": "2024-08-27T09:31:35Z"
+      },
+      {
+        "name": "ask_gemini",
+        "description": "",
+        "url": "https://github.com/muj-i/ask_gemini",
+        "stars": 1,
+        "forks": 0,
+        "language": "Dart",
+        "topics": [],
+        "pushed_at": "2024-06-05T01:29:58Z"
+      },
+      {
+        "name": "Snap-Share",
+        "description": "",
+        "url": "https://github.com/moniruzzaman76/Snap-Share",
+        "stars": 1,
+        "forks": 4,
+        "language": "Dart",
+        "topics": [],
+        "pushed_at": "2023-12-24T17:12:45Z"
+      },
+      {
+        "name": "E-Bazar",
+        "description": "",
+        "url": "https://github.com/Abirul-Islam-Abir/E-Bazar",
+        "stars": 1,
+        "forks": 3,
+        "language": "Dart",
+        "topics": [],
+        "pushed_at": "2024-02-10T05:04:10Z"
+      },
+      {
+        "name": "assets",
+        "description": "Static assets for muj-i.github.io and the muj-i profile README",
+        "url": "https://github.com/muj-i/assets",
+        "stars": 0,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-10-13T06:57:30Z"
+      },
+      {
+        "name": "claude-memory-sync",
+        "description": "",
+        "url": "https://github.com/muj-i/claude-memory-sync",
+        "stars": 0,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-07-22T13:53:56Z"
+      },
+      {
+        "name": "gitbot",
+        "description": "",
+        "url": "https://github.com/muj-i/gitbot",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-10-19T10:05:04Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "Dart",
     "all_languages": [
-      "HTML",
-      "C#",
-      "C++",
-      "JavaScript"
+      "Dart",
+      "Python",
+      "Shell"
     ],
-    "contributions_last_90d": 11194,
-    "prs_last_90d": 2,
+    "contributions_last_90d": 12680,
+    "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
-    "commits_last_90d": 43,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 8.18
+    "commits_last_90d": 74,
+    "enriched_at": "2026-12-05T05:54:06.817135+00:00",
+    "activity_score": 8.25
   },
   {
     "github_username": "me-shaon",
@@ -9498,14 +9498,14 @@
     "followers": 1763,
     "following": 324,
     "public_repos": 62,
-    "total_stars": 8521,
+    "total_stars": 8522,
     "top_repos": [
       {
         "name": "GLWTPL",
         "description": "\"Good Luck With That\" Public License",
         "url": "https://github.com/me-shaon/GLWTPL",
         "stars": 5070,
-        "forks": 170,
+        "forks": 169,
         "language": null,
         "topics": [],
         "pushed_at": "2026-07-08T17:16:52Z"
@@ -9514,7 +9514,7 @@
         "name": "bangla-programming-resources",
         "description": "Bangla tutorial, reference and resource list on programming topics",
         "url": "https://github.com/me-shaon/bangla-programming-resources",
-        "stars": 2021,
+        "stars": 2020,
         "forks": 1541,
         "language": "Python",
         "topics": [
@@ -9539,7 +9539,7 @@
         "name": "devtools",
         "description": "Ultimate developers toolkit desktop app",
         "url": "https://github.com/me-shaon/devtools",
-        "stars": 376,
+        "stars": 378,
         "forks": 80,
         "language": "TypeScript",
         "topics": [
@@ -9635,20 +9635,20 @@
         "pushed_at": "2023-01-05T14:40:20Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "Python",
     "all_languages": [
-      "TypeScript",
+      "Python",
       "JavaScript",
       "PHP",
-      "Python"
+      "TypeScript"
     ],
-    "contributions_last_90d": 5475,
+    "contributions_last_90d": 5510,
     "prs_last_90d": 46,
     "issues_last_90d": 1,
     "reviews_last_90d": 1,
     "commits_last_90d": 1029,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 8.13
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 8.15
   },
   {
     "github_username": "Ekram70",
@@ -9765,18 +9765,18 @@
         "pushed_at": "2023-08-29T18:09:30Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "JavaScript",
     "all_languages": [
-      "TypeScript",
+      "JavaScript",
       "Python",
-      "JavaScript"
+      "TypeScript"
     ],
     "contributions_last_90d": 9722,
     "prs_last_90d": 4,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
     "commits_last_90d": 87,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 8.06
   },
   {
@@ -17584,138 +17584,6 @@
     "activity_score": 5.99
   },
   {
-    "github_username": "obaidullah-miazi-dev",
-    "name": "Obaidullah Miazi ",
-    "profile_url": "https://github.com/obaidullah-miazi-dev",
-    "location": "Dhaka,Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/219156601?u=e82d3d6dd25eca296ae2165096be44b33b7af698&v=4",
-    "bio": "MERN Stack Developer | Building Projects & Growing Skills Daily | React | Next.js | Tailwind Css | Express | MongoDB | Node js",
-    "company": "",
-    "website_url": "https://obaidullahmiazi.me",
-    "followers": 47,
-    "following": 16,
-    "public_repos": 67,
-    "total_stars": 13,
-    "top_repos": [
-      {
-        "name": "al-diyar",
-        "description": "Al-Diyar is a state-of-the-art, role-based real estate platform built with the modern web stack. It provides a seamless experience for buyers, sellers, and agents to interact in a secure and high-performance environment.",
-        "url": "https://github.com/amdadislam01/al-diyar",
-        "stars": 2,
-        "forks": 1,
-        "language": "TypeScript",
-        "topics": [
-          "real-estate",
-          "real-state-analysis",
-          "real-state-website"
-        ],
-        "pushed_at": "2026-06-23T09:18:34Z"
-      },
-      {
-        "name": "Recipe-Collection-web",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/Recipe-Collection-web",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2025-12-16T13:55:35Z"
-      },
-      {
-        "name": "Quotes-Maker-simple-web",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/Quotes-Maker-simple-web",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2025-09-10T01:49:10Z"
-      },
-      {
-        "name": "finance-dashboard-ui",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/finance-dashboard-ui",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-04-01T15:17:30Z"
-      },
-      {
-        "name": "agrova-landing-page",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/agrova-landing-page",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-04-26T18:04:20Z"
-      },
-      {
-        "name": "no-sleep-baby",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/no-sleep-baby",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-03-28T05:57:38Z"
-      },
-      {
-        "name": "RBAC-Dashboard",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/RBAC-Dashboard",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-03-14T18:53:00Z"
-      },
-      {
-        "name": "women-safety-backend",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/women-safety-backend",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-02-04T07:48:52Z"
-      },
-      {
-        "name": "ERP-Dashboard",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/ERP-Dashboard",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-02-15T02:21:45Z"
-      },
-      {
-        "name": "chronos-luminaire-landing-page",
-        "description": "",
-        "url": "https://github.com/obaidullah-miazi-dev/chronos-luminaire-landing-page",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-01-27T07:03:13Z"
-      }
-    ],
-    "top_language": "TypeScript",
-    "all_languages": [
-      "TypeScript",
-      "JavaScript"
-    ],
-    "contributions_last_90d": 7579,
-    "prs_last_90d": 28,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 1185,
-    "enriched_at": "2026-12-05T05:54:06.817135+00:00",
-    "activity_score": 5.98
-  },
-  {
     "github_username": "arctronic",
     "name": "Shihab Sikder",
     "profile_url": "https://github.com/arctronic",
@@ -17850,21 +17718,153 @@
         "pushed_at": "2020-08-19T17:07:22Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "C++",
     "all_languages": [
-      "TypeScript",
-      "Dart",
       "C++",
+      "JavaScript",
       "Python",
       "C",
-      "JavaScript"
+      "TypeScript",
+      "Dart"
     ],
-    "contributions_last_90d": 9774,
+    "contributions_last_90d": 9798,
     "prs_last_90d": 1,
     "issues_last_90d": 0,
     "reviews_last_90d": 1,
     "commits_last_90d": 37,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 5.99
+  },
+  {
+    "github_username": "obaidullah-miazi-dev",
+    "name": "Obaidullah Miazi ",
+    "profile_url": "https://github.com/obaidullah-miazi-dev",
+    "location": "Dhaka,Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/219156601?u=e82d3d6dd25eca296ae2165096be44b33b7af698&v=4",
+    "bio": "MERN Stack Developer | Building Projects & Growing Skills Daily | React | Next.js | Tailwind Css | Express | MongoDB | Node js",
+    "company": "",
+    "website_url": "https://obaidullahmiazi.me",
+    "followers": 47,
+    "following": 16,
+    "public_repos": 67,
+    "total_stars": 13,
+    "top_repos": [
+      {
+        "name": "al-diyar",
+        "description": "Al-Diyar is a state-of-the-art, role-based real estate platform built with the modern web stack. It provides a seamless experience for buyers, sellers, and agents to interact in a secure and high-performance environment.",
+        "url": "https://github.com/amdadislam01/al-diyar",
+        "stars": 2,
+        "forks": 1,
+        "language": "TypeScript",
+        "topics": [
+          "real-estate",
+          "real-state-analysis",
+          "real-state-website"
+        ],
+        "pushed_at": "2026-06-23T09:18:34Z"
+      },
+      {
+        "name": "Recipe-Collection-web",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/Recipe-Collection-web",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2025-12-16T13:55:35Z"
+      },
+      {
+        "name": "Quotes-Maker-simple-web",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/Quotes-Maker-simple-web",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2025-09-10T01:49:10Z"
+      },
+      {
+        "name": "finance-dashboard-ui",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/finance-dashboard-ui",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-04-01T15:17:30Z"
+      },
+      {
+        "name": "agrova-landing-page",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/agrova-landing-page",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-04-26T18:04:20Z"
+      },
+      {
+        "name": "no-sleep-baby",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/no-sleep-baby",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-03-28T05:57:38Z"
+      },
+      {
+        "name": "RBAC-Dashboard",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/RBAC-Dashboard",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-03-14T18:53:00Z"
+      },
+      {
+        "name": "women-safety-backend",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/women-safety-backend",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-02-04T07:48:52Z"
+      },
+      {
+        "name": "ERP-Dashboard",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/ERP-Dashboard",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-02-15T02:21:45Z"
+      },
+      {
+        "name": "chronos-luminaire-landing-page",
+        "description": "",
+        "url": "https://github.com/obaidullah-miazi-dev/chronos-luminaire-landing-page",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-01-27T07:03:13Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 7579,
+    "prs_last_90d": 28,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 1185,
+    "enriched_at": "2026-12-05T05:54:06.817135+00:00",
     "activity_score": 5.98
   },
   {
@@ -19386,7 +19386,7 @@
           "tailwindcss",
           "typescript"
         ],
-        "pushed_at": "2026-12-04T05:28:23Z"
+        "pushed_at": "2026-12-05T04:26:12Z"
       },
       {
         "name": "softlligence-backend-task",
@@ -19400,7 +19400,7 @@
           "mongodb",
           "nodejs"
         ],
-        "pushed_at": "2026-12-04T05:28:16Z"
+        "pushed_at": "2026-12-05T04:26:06Z"
       },
       {
         "name": "urock-backend",
@@ -19426,7 +19426,7 @@
           "image-resizer",
           "nextjs"
         ],
-        "pushed_at": "2026-12-04T05:27:27Z"
+        "pushed_at": "2026-12-05T04:25:20Z"
       },
       {
         "name": "task-management-fastapi",
@@ -19476,21 +19476,21 @@
         "forks": 0,
         "language": "TypeScript",
         "topics": [],
-        "pushed_at": "2026-12-04T05:28:29Z"
+        "pushed_at": "2026-12-05T04:26:18Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "Python",
     "all_languages": [
-      "TypeScript",
-      "Python"
+      "Python",
+      "TypeScript"
     ],
-    "contributions_last_90d": 4150,
+    "contributions_last_90d": 4166,
     "prs_last_90d": 0,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
-    "commits_last_90d": 869,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 5.87
+    "commits_last_90d": 878,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 5.88
   },
   {
     "github_username": "shahi5472",
@@ -19904,20 +19904,20 @@
         "pushed_at": "2020-07-06T23:59:56Z"
       }
     ],
-    "top_language": "Go",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Go",
       "JavaScript",
-      "PHP",
-      "Python"
+      "Python",
+      "Go",
+      "PHP"
     ],
-    "contributions_last_90d": 3430,
+    "contributions_last_90d": 3457,
     "prs_last_90d": 3,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 233,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 5.85
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 5.86
   },
   {
     "github_username": "imhayatunnabi",
@@ -20039,20 +20039,20 @@
         "pushed_at": "2022-03-03T19:15:06Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "JavaScript",
     "all_languages": [
-      "HTML",
       "JavaScript",
+      "HTML",
       "PHP",
       "CSS"
     ],
-    "contributions_last_90d": 9528,
+    "contributions_last_90d": 9551,
     "prs_last_90d": 2,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
     "commits_last_90d": 16,
-    "enriched_at": "2026-12-03T23:36:33.217178+00:00",
-    "activity_score": 5.74
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 5.75
   },
   {
     "github_username": "manjurulhoque",
@@ -20066,7 +20066,7 @@
     "followers": 690,
     "following": 1427,
     "public_repos": 214,
-    "total_stars": 1936,
+    "total_stars": 1935,
     "top_repos": [
       {
         "name": "django-job-portal",
@@ -20088,7 +20088,7 @@
         "name": "django-social-network",
         "description": "Django based social network",
         "url": "https://github.com/manjurulhoque/django-social-network",
-        "stars": 512,
+        "stars": 511,
         "forks": 140,
         "language": "Python",
         "topics": [
@@ -20214,19 +20214,19 @@
         "pushed_at": "2026-07-18T18:13:26Z"
       }
     ],
-    "top_language": "Jinja",
+    "top_language": "Python",
     "all_languages": [
-      "Jinja",
-      "PHP",
+      "Python",
       "Go",
-      "Python"
+      "PHP",
+      "Jinja"
     ],
     "contributions_last_90d": 448,
     "prs_last_90d": 6,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
     "commits_last_90d": 248,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 5.73
   },
   {
@@ -24684,7 +24684,7 @@
           "github",
           "github-resume"
         ],
-        "pushed_at": "2026-12-04T02:46:49Z"
+        "pushed_at": "2026-12-05T10:03:50Z"
       },
       {
         "name": "portfolio",
@@ -24724,21 +24724,21 @@
         "pushed_at": "2023-09-01T20:01:33Z"
       }
     ],
-    "top_language": "CSS",
+    "top_language": "JavaScript",
     "all_languages": [
-      "CSS",
-      "Blade",
-      "TypeScript",
-      "PHP",
+      "JavaScript",
       "C#",
-      "JavaScript"
+      "CSS",
+      "TypeScript",
+      "Blade",
+      "PHP"
     ],
     "contributions_last_90d": 8794,
     "prs_last_90d": 2,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
     "commits_last_90d": 18,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 5.2
   },
   {
@@ -24885,6 +24885,146 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 142,
     "enriched_at": "2026-12-05T05:54:06.817135+00:00",
+    "activity_score": 5.18
+  },
+  {
+    "github_username": "heera",
+    "name": "Sheikh Heera",
+    "profile_url": "https://github.com/heera",
+    "location": "Sylhet, Bangladesh.",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1007324?u=3c76309b7dc843bc5ba87f595c55d13f0c1b76e9&v=4",
+    "bio": "CTO @authlabio (@WPManageNinja). Heera, sometimes spelled Hira.",
+    "company": "authlab",
+    "website_url": "https://heera.it",
+    "followers": 141,
+    "following": 14,
+    "public_repos": 17,
+    "total_stars": 120,
+    "top_repos": [
+      {
+        "name": "requent",
+        "description": "A GraphQL like interface to map a request to eloquent query with data transformation for Laravel.",
+        "url": "https://github.com/heera/requent",
+        "stars": 77,
+        "forks": 6,
+        "language": "PHP",
+        "topics": [
+          "api",
+          "graphql",
+          "transform-data",
+          "data-filtering",
+          "laravel"
+        ],
+        "pushed_at": "2017-09-03T16:44:07Z"
+      },
+      {
+        "name": "GetSetGo",
+        "description": "A dynamic setter-getter library for PHP",
+        "url": "https://github.com/usmanhalalit/GetSetGo",
+        "stars": 18,
+        "forks": 4,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2013-07-10T14:22:07Z"
+      },
+      {
+        "name": "iconfig",
+        "description": "A simple and smart, dynamic configuration manager for any PHP application/website.",
+        "url": "https://github.com/heera/iconfig",
+        "stars": 15,
+        "forks": 5,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2017-06-05T22:55:22Z"
+      },
+      {
+        "name": "WP-jsFiddle",
+        "description": "A WordPress plugin for developers to insert jsFiddle in blog's post/page easily.",
+        "url": "https://github.com/heera/WP-jsFiddle",
+        "stars": 4,
+        "forks": 2,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2012-11-06T19:37:57Z"
+      },
+      {
+        "name": "agentimus",
+        "description": "Agentimus \u2014 make any WordPress site legible to AI agents and crawlers. Reference implementation of the WP_Discovery Protocol: llms.txt, full-text edition, markdown delivery, JSON-LD, content-signal robots rules, and /.well-known/discovery.json.",
+        "url": "https://github.com/heera/agentimus",
+        "stars": 2,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "answer-engine-optimization",
+          "generative-engine-optimization",
+          "json-ld"
+        ],
+        "pushed_at": "2026-12-04T07:10:20Z"
+      },
+      {
+        "name": "essential-blocks-for-gutenberg",
+        "description": "Ultimate Gutenberg Blocks for WordPress Gutenberg Editor",
+        "url": "https://github.com/heera/essential-blocks-for-gutenberg",
+        "stars": 1,
+        "forks": 4,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2018-11-24T17:59:28Z"
+      },
+      {
+        "name": "stdObject",
+        "description": "Php stdObject to add dynamic properties and methods",
+        "url": "https://github.com/heera/stdObject",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2013-07-14T09:23:07Z"
+      },
+      {
+        "name": "jquery_smart_horizontal_menu",
+        "description": "A jquery horizontal menu with unlimited sub menus",
+        "url": "https://github.com/heera/jquery_smart_horizontal_menu",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2012-11-06T20:20:39Z"
+      },
+      {
+        "name": "HALAL-IT-UPLIFT-JQUERY-PLUGIN",
+        "description": "",
+        "url": "https://github.com/heera/HALAL-IT-UPLIFT-JQUERY-PLUGIN",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2011-08-26T20:21:42Z"
+      },
+      {
+        "name": "navigator-locks",
+        "description": "A fluent, immutable wrapper for the Web Locks API. Native only: no polyfill, no fallback, no invented locking.",
+        "url": "https://github.com/heera/navigator-locks",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-10-16T10:05:00Z"
+      }
+    ],
+    "top_language": "JavaScript",
+    "all_languages": [
+      "JavaScript",
+      "PHP"
+    ],
+    "contributions_last_90d": 7499,
+    "prs_last_90d": 26,
+    "issues_last_90d": 2,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 1625,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 5.18
   },
   {
@@ -25247,6 +25387,162 @@
     "commits_last_90d": 0,
     "enriched_at": "2026-12-05T05:54:06.817135+00:00",
     "activity_score": 5.17
+  },
+  {
+    "github_username": "MS-Jahan",
+    "name": "Md. Sarwar Jahan Sabit",
+    "profile_url": "https://github.com/MS-Jahan",
+    "location": "Palash, Narsingdi, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/27774290?u=8418a1b8af679e0deb23d21e46f537f7caca5bfd&v=4",
+    "bio": "Software Engineer | Python \u00b7 TypeScript \u00b7 Flutter | AI integration, automation & full-stack SaaS | @ Vendy Ltd",
+    "company": "Vendy Ltd",
+    "website_url": "sabit.dev",
+    "followers": 52,
+    "following": 60,
+    "public_repos": 97,
+    "total_stars": 56,
+    "top_repos": [
+      {
+        "name": "Messenger-Message-Logger",
+        "description": "Logs Messenger messages, so you can check messages even after deleted \ud83d\ude09 . Logs them on local storage and sends a copy via Telegram bot!",
+        "url": "https://github.com/MS-Jahan/Messenger-Message-Logger",
+        "stars": 19,
+        "forks": 3,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2023-06-01T19:56:10Z"
+      },
+      {
+        "name": "fb-auto-reply-py",
+        "description": "Auto reply to messages when anyone messages you on Facebook Messenger.",
+        "url": "https://github.com/MS-Jahan/fb-auto-reply-py",
+        "stars": 12,
+        "forks": 9,
+        "language": "Python",
+        "topics": [
+          "facebook",
+          "messenger",
+          "messenger-bot",
+          "fbchat",
+          "bot"
+        ],
+        "pushed_at": "2021-07-30T17:01:45Z"
+      },
+      {
+        "name": "job-apply-kit",
+        "description": "Claude Code / OpenCode skill kit for tailored resumes/CVs and staged (never auto-submitted) job applications",
+        "url": "https://github.com/MS-Jahan/job-apply-kit",
+        "stars": 11,
+        "forks": 2,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-10-08T09:16:30Z"
+      },
+      {
+        "name": "GreenX",
+        "description": "GreenX is a project motivated to create social awareness against deforestation & climate change.",
+        "url": "https://github.com/MS-Jahan/GreenX",
+        "stars": 3,
+        "forks": 2,
+        "language": "Python",
+        "topics": [
+          "climate-change",
+          "deforestation",
+          "tree-plantation",
+          "weather",
+          "kivy"
+        ],
+        "pushed_at": "2023-09-13T15:26:42Z"
+      },
+      {
+        "name": "DowsTAR",
+        "description": "Control PC via Telegram",
+        "url": "https://github.com/MS-Jahan/DowsTAR",
+        "stars": 3,
+        "forks": 2,
+        "language": "Python",
+        "topics": [
+          "rat",
+          "telegram",
+          "telegram-bot"
+        ],
+        "pushed_at": "2021-05-26T12:53:24Z"
+      },
+      {
+        "name": "bug-hunt-2024-account-takeover-report-and-poc",
+        "description": "",
+        "url": "https://github.com/MS-Jahan/bug-hunt-2024-account-takeover-report-and-poc",
+        "stars": 2,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2024-11-17T13:49:22Z"
+      },
+      {
+        "name": "Bangla-AI-Voice-Assistant",
+        "description": "",
+        "url": "https://github.com/MS-Jahan/Bangla-AI-Voice-Assistant",
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2023-09-03T20:23:27Z"
+      },
+      {
+        "name": "Messenger-Bulk-Message-Sender",
+        "description": "",
+        "url": "https://github.com/MS-Jahan/Messenger-Bulk-Message-Sender",
+        "stars": 2,
+        "forks": 2,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2020-07-17T13:52:08Z"
+      },
+      {
+        "name": "newspaper-bot-tg",
+        "description": "Scrapes Bangladeshi newspapers & NU notices and posts Instant-View links to Telegram. Python + GitHub Actions / Cloudflare Workers.",
+        "url": "https://github.com/MS-Jahan/newspaper-bot-tg",
+        "stars": 1,
+        "forks": 1,
+        "language": "Python",
+        "topics": [
+          "automation",
+          "cloudflare-workers",
+          "github-actions",
+          "python",
+          "telegram-bot"
+        ],
+        "pushed_at": "2026-07-18T23:38:48Z"
+      },
+      {
+        "name": "Digital-Broadcasting-Display",
+        "description": "Flask digital signage system: multimedia playlists, live video, token counters, remote device management. Docker-ready.",
+        "url": "https://github.com/MS-Jahan/Digital-Broadcasting-Display",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [
+          "digital-signage",
+          "docker",
+          "flask",
+          "fullstack",
+          "python"
+        ],
+        "pushed_at": "2026-07-18T23:38:41Z"
+      }
+    ],
+    "top_language": "Python",
+    "all_languages": [
+      "Python",
+      "HTML"
+    ],
+    "contributions_last_90d": 5243,
+    "prs_last_90d": 17,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 2,
+    "commits_last_90d": 840,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "activity_score": 5.16
   },
   {
     "github_username": "Iftu119",
@@ -25623,7 +25919,7 @@
         "forks": 0,
         "language": null,
         "topics": [],
-        "pushed_at": "2026-12-04T00:08:50Z"
+        "pushed_at": "2026-12-05T06:32:54Z"
       },
       {
         "name": "mystical-ride",
@@ -25672,316 +25968,20 @@
         "pushed_at": "2026-08-17T11:54:44Z"
       }
     ],
-    "top_language": "Astro",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Astro",
-      "PHP",
+      "JavaScript",
       "Blade",
-      "JavaScript"
+      "PHP",
+      "Astro"
     ],
     "contributions_last_90d": 4187,
     "prs_last_90d": 2,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
     "commits_last_90d": 3504,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 5.14
-  },
-  {
-    "github_username": "heera",
-    "name": "Sheikh Heera",
-    "profile_url": "https://github.com/heera",
-    "location": "Sylhet, Bangladesh.",
-    "avatar_url": "https://avatars.githubusercontent.com/u/1007324?u=3c76309b7dc843bc5ba87f595c55d13f0c1b76e9&v=4",
-    "bio": "CTO @authlabio (@WPManageNinja). Heera, sometimes spelled Hira.",
-    "company": "authlab",
-    "website_url": "https://heera.it",
-    "followers": 141,
-    "following": 14,
-    "public_repos": 17,
-    "total_stars": 120,
-    "top_repos": [
-      {
-        "name": "requent",
-        "description": "A GraphQL like interface to map a request to eloquent query with data transformation for Laravel.",
-        "url": "https://github.com/heera/requent",
-        "stars": 77,
-        "forks": 6,
-        "language": "PHP",
-        "topics": [
-          "api",
-          "graphql",
-          "transform-data",
-          "data-filtering",
-          "laravel"
-        ],
-        "pushed_at": "2017-09-03T16:44:07Z"
-      },
-      {
-        "name": "GetSetGo",
-        "description": "A dynamic setter-getter library for PHP",
-        "url": "https://github.com/usmanhalalit/GetSetGo",
-        "stars": 18,
-        "forks": 4,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2013-07-10T14:22:07Z"
-      },
-      {
-        "name": "iconfig",
-        "description": "A simple and smart, dynamic configuration manager for any PHP application/website.",
-        "url": "https://github.com/heera/iconfig",
-        "stars": 15,
-        "forks": 5,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2017-06-05T22:55:22Z"
-      },
-      {
-        "name": "WP-jsFiddle",
-        "description": "A WordPress plugin for developers to insert jsFiddle in blog's post/page easily.",
-        "url": "https://github.com/heera/WP-jsFiddle",
-        "stars": 4,
-        "forks": 2,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2012-11-06T19:37:57Z"
-      },
-      {
-        "name": "agentimus",
-        "description": "Agentimus \u2014 make any WordPress site legible to AI agents and crawlers. Reference implementation of the WP_Discovery Protocol: llms.txt, full-text edition, markdown delivery, JSON-LD, content-signal robots rules, and /.well-known/discovery.json.",
-        "url": "https://github.com/heera/agentimus",
-        "stars": 2,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [
-          "ai",
-          "ai-agents",
-          "answer-engine-optimization",
-          "generative-engine-optimization",
-          "json-ld"
-        ],
-        "pushed_at": "2026-12-04T07:10:20Z"
-      },
-      {
-        "name": "essential-blocks-for-gutenberg",
-        "description": "Ultimate Gutenberg Blocks for WordPress Gutenberg Editor",
-        "url": "https://github.com/heera/essential-blocks-for-gutenberg",
-        "stars": 1,
-        "forks": 4,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2018-11-24T17:59:28Z"
-      },
-      {
-        "name": "stdObject",
-        "description": "Php stdObject to add dynamic properties and methods",
-        "url": "https://github.com/heera/stdObject",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2013-07-14T09:23:07Z"
-      },
-      {
-        "name": "jquery_smart_horizontal_menu",
-        "description": "A jquery horizontal menu with unlimited sub menus",
-        "url": "https://github.com/heera/jquery_smart_horizontal_menu",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2012-11-06T20:20:39Z"
-      },
-      {
-        "name": "HALAL-IT-UPLIFT-JQUERY-PLUGIN",
-        "description": "",
-        "url": "https://github.com/heera/HALAL-IT-UPLIFT-JQUERY-PLUGIN",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2011-08-26T20:21:42Z"
-      },
-      {
-        "name": "navigator-locks",
-        "description": "A fluent, immutable wrapper for the Web Locks API. Native only: no polyfill, no fallback, no invented locking.",
-        "url": "https://github.com/heera/navigator-locks",
-        "stars": 0,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-10-16T10:05:00Z"
-      }
-    ],
-    "top_language": "PHP",
-    "all_languages": [
-      "PHP",
-      "JavaScript"
-    ],
-    "contributions_last_90d": 7428,
-    "prs_last_90d": 26,
-    "issues_last_90d": 1,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 1625,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 5.14
-  },
-  {
-    "github_username": "MS-Jahan",
-    "name": "Md. Sarwar Jahan Sabit",
-    "profile_url": "https://github.com/MS-Jahan",
-    "location": "Palash, Narsingdi, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/27774290?u=8418a1b8af679e0deb23d21e46f537f7caca5bfd&v=4",
-    "bio": "Software Engineer | Python \u00b7 TypeScript \u00b7 Flutter | AI integration, automation & full-stack SaaS | @ Vendy Ltd",
-    "company": "Vendy Ltd",
-    "website_url": "sabit.dev",
-    "followers": 52,
-    "following": 60,
-    "public_repos": 97,
-    "total_stars": 56,
-    "top_repos": [
-      {
-        "name": "Messenger-Message-Logger",
-        "description": "Logs Messenger messages, so you can check messages even after deleted \ud83d\ude09 . Logs them on local storage and sends a copy via Telegram bot!",
-        "url": "https://github.com/MS-Jahan/Messenger-Message-Logger",
-        "stars": 19,
-        "forks": 3,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2023-06-01T19:56:10Z"
-      },
-      {
-        "name": "fb-auto-reply-py",
-        "description": "Auto reply to messages when anyone messages you on Facebook Messenger.",
-        "url": "https://github.com/MS-Jahan/fb-auto-reply-py",
-        "stars": 12,
-        "forks": 9,
-        "language": "Python",
-        "topics": [
-          "facebook",
-          "messenger",
-          "messenger-bot",
-          "fbchat",
-          "bot"
-        ],
-        "pushed_at": "2021-07-30T17:01:45Z"
-      },
-      {
-        "name": "job-apply-kit",
-        "description": "Claude Code / OpenCode skill kit for tailored resumes/CVs and staged (never auto-submitted) job applications",
-        "url": "https://github.com/MS-Jahan/job-apply-kit",
-        "stars": 11,
-        "forks": 2,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-10-08T09:16:30Z"
-      },
-      {
-        "name": "GreenX",
-        "description": "GreenX is a project motivated to create social awareness against deforestation & climate change.",
-        "url": "https://github.com/MS-Jahan/GreenX",
-        "stars": 3,
-        "forks": 2,
-        "language": "Python",
-        "topics": [
-          "climate-change",
-          "deforestation",
-          "tree-plantation",
-          "weather",
-          "kivy"
-        ],
-        "pushed_at": "2023-09-13T15:26:42Z"
-      },
-      {
-        "name": "DowsTAR",
-        "description": "Control PC via Telegram",
-        "url": "https://github.com/MS-Jahan/DowsTAR",
-        "stars": 3,
-        "forks": 2,
-        "language": "Python",
-        "topics": [
-          "rat",
-          "telegram",
-          "telegram-bot"
-        ],
-        "pushed_at": "2021-05-26T12:53:24Z"
-      },
-      {
-        "name": "bug-hunt-2024-account-takeover-report-and-poc",
-        "description": "",
-        "url": "https://github.com/MS-Jahan/bug-hunt-2024-account-takeover-report-and-poc",
-        "stars": 2,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2024-11-17T13:49:22Z"
-      },
-      {
-        "name": "Bangla-AI-Voice-Assistant",
-        "description": "",
-        "url": "https://github.com/MS-Jahan/Bangla-AI-Voice-Assistant",
-        "stars": 2,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2023-09-03T20:23:27Z"
-      },
-      {
-        "name": "Messenger-Bulk-Message-Sender",
-        "description": "",
-        "url": "https://github.com/MS-Jahan/Messenger-Bulk-Message-Sender",
-        "stars": 2,
-        "forks": 2,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2020-07-17T13:52:08Z"
-      },
-      {
-        "name": "newspaper-bot-tg",
-        "description": "Scrapes Bangladeshi newspapers & NU notices and posts Instant-View links to Telegram. Python + GitHub Actions / Cloudflare Workers.",
-        "url": "https://github.com/MS-Jahan/newspaper-bot-tg",
-        "stars": 1,
-        "forks": 1,
-        "language": "Python",
-        "topics": [
-          "automation",
-          "cloudflare-workers",
-          "github-actions",
-          "python",
-          "telegram-bot"
-        ],
-        "pushed_at": "2026-07-18T23:38:48Z"
-      },
-      {
-        "name": "Digital-Broadcasting-Display",
-        "description": "Flask digital signage system: multimedia playlists, live video, token counters, remote device management. Docker-ready.",
-        "url": "https://github.com/MS-Jahan/Digital-Broadcasting-Display",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [
-          "digital-signage",
-          "docker",
-          "flask",
-          "fullstack",
-          "python"
-        ],
-        "pushed_at": "2026-07-18T23:38:41Z"
-      }
-    ],
-    "top_language": "HTML",
-    "all_languages": [
-      "HTML",
-      "Python"
-    ],
-    "contributions_last_90d": 5198,
-    "prs_last_90d": 17,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 2,
-    "commits_last_90d": 840,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
-    "activity_score": 5.13
   },
   {
     "github_username": "shiuly-28",
@@ -26355,7 +26355,7 @@
         "forks": 1,
         "language": null,
         "topics": [],
-        "pushed_at": "2026-12-04T12:28:56Z"
+        "pushed_at": "2026-12-06T04:37:55Z"
       },
       {
         "name": "rescenic-movies.netlify.app",
@@ -26388,22 +26388,22 @@
         "pushed_at": "2023-02-09T23:13:19Z"
       }
     ],
-    "top_language": "PowerShell",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PowerShell",
-      "CSS",
-      "Go",
-      "Batchfile",
-      "Dart",
+      "JavaScript",
       "VBScript",
-      "JavaScript"
+      "Batchfile",
+      "CSS",
+      "PowerShell",
+      "Dart",
+      "Go"
     ],
-    "contributions_last_90d": 2105,
+    "contributions_last_90d": 2109,
     "prs_last_90d": 5,
     "issues_last_90d": 52,
     "reviews_last_90d": 0,
-    "commits_last_90d": 784,
-    "enriched_at": "2026-12-04T12:51:13.044557+00:00",
+    "commits_last_90d": 787,
+    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
     "activity_score": 5.09
   },
   {
