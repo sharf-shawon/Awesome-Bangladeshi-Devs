@@ -69,6 +69,7 @@ def main():
     
     if 'add-developer' in labels:
         username = parsed_body.get('github_username', '').strip()
+        username = username.lstrip('@').strip().strip('{}').strip()
         location = parsed_body.get('location', '').lower()
         
         if not username:
@@ -118,6 +119,7 @@ def main():
     elif 'remove-developer' in labels:
         # ...
         username = parsed_body.get('github_username', '').strip()
+        username = username.lstrip('@').strip().strip('{}').strip()
         self_removal_raw = parsed_body.get('self_removal')
         if isinstance(self_removal_raw, dict):
             self_removal = any(self_removal_raw.values())

@@ -57,7 +57,7 @@ jobs:
 
   process:
     needs: test
-    if: github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'add-developer') || contains(github.event.issue.labels.*.name, 'remove-developer'))
+    if: github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'add-developer') || contains(github.event.issue.labels.*.name, 'remove-developer') || startsWith(github.event.issue.title, '[ADD]') || startsWith(github.event.issue.title, '[REMOVE]'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -113,7 +113,8 @@ jobs:
                   issue_number: context.issue.number,
                   owner: context.repo.owner,
                   repo: context.repo.repo,
-                  state: 'closed'
+                  state: 'closed',
+                  state_reason: ["PROFILE_NOT_FOUND", "INVALID_LOCATION", "BLOCKED"].includes(result) ? "not_planned" : "completed"
                 });
               }
             }
