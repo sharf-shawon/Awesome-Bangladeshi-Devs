@@ -76,7 +76,7 @@ def main():
             sys.exit(0)
             
         # Check if blocked
-        if any(u.get('github_username', '').lower() == username.lower() for u in removed_users):
+        if any(u.get('github_username', '').lower() == username.lower() for u in (removed_users.values() if isinstance(removed_users, dict) else removed_users)):
             print("BLOCKED")
             sys.exit(0)
             
