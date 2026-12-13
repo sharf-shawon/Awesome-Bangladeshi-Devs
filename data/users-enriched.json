@@ -1207,7 +1207,7 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 20,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 23.01
+    "activity_score": 23.0
   },
   {
     "github_username": "i-rocky",
@@ -1501,6 +1501,141 @@
     "activity_score": 18.55
   },
   {
+    "github_username": "akram02",
+    "name": "Akram Khan",
+    "profile_url": "https://github.com/akram02",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/18002761?u=fdb8ecf9ec1eb4dcebee14dbc0d8068bf3d97dc8&v=4",
+    "bio": "",
+    "company": "SmartIDE",
+    "website_url": "",
+    "followers": 114,
+    "following": 71,
+    "public_repos": 512,
+    "total_stars": 112,
+    "top_repos": [
+      {
+        "name": "build-your-own-processor",
+        "description": "\u09a4\u09cb\u09ae\u09be\u09b0 \u09a8\u09bf\u099c\u09c7\u09b0 \u09aa\u09cd\u09b0\u09b8\u09c7\u09b8\u09b0 \u09ac\u09be\u09a8\u09be\u0993 - \u09b6\u09c2\u09a8\u09cd\u09af \u09a5\u09c7\u0995\u09c7 \u0986\u09b8\u09b2 \u099a\u09bf\u09aa \u09a4\u09c8\u09b0\u09bf \u09aa\u09b0\u09cd\u09af\u09a8\u09cd\u09a4!",
+        "url": "https://github.com/akram02/build-your-own-processor",
+        "stars": 83,
+        "forks": 31,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-06-21T05:26:15Z"
+      },
+      {
+        "name": "your-first-lab-cb-gh-000",
+        "description": "",
+        "url": "https://github.com/learn-co-students/your-first-lab-cb-gh-000",
+        "stars": 9,
+        "forks": 2260,
+        "language": "Ruby",
+        "topics": [],
+        "pushed_at": "2021-05-20T08:13:06Z"
+      },
+      {
+        "name": "hello-world-ruby-cb-gh-000",
+        "description": "",
+        "url": "https://github.com/learn-co-students/hello-world-ruby-cb-gh-000",
+        "stars": 5,
+        "forks": 1275,
+        "language": "Ruby",
+        "topics": [],
+        "pushed_at": "2023-05-30T19:02:39Z"
+      },
+      {
+        "name": "AloFlashLight",
+        "description": "\u09a8\u09a4\u09c1\u09a8\u09a6\u09c7\u09b0 \u099c\u09a8\u09cd\u09af Android FlashLight",
+        "url": "https://github.com/akram02/AloFlashLight",
+        "stars": 3,
+        "forks": 2,
+        "language": "Java",
+        "topics": [],
+        "pushed_at": "2016-03-22T09:14:34Z"
+      },
+      {
+        "name": "gRPC-Test-Server",
+        "description": "",
+        "url": "https://github.com/akram02/gRPC-Test-Server",
+        "stars": 2,
+        "forks": 0,
+        "language": "Java",
+        "topics": [],
+        "pushed_at": "2021-11-02T10:32:06Z"
+      },
+      {
+        "name": "ChatBot",
+        "description": "",
+        "url": "https://github.com/akram02/ChatBot",
+        "stars": 2,
+        "forks": 0,
+        "language": "Java",
+        "topics": [],
+        "pushed_at": "2023-01-07T18:50:39Z"
+      },
+      {
+        "name": "rent-a-car",
+        "description": "A microservice application using Spring Boot, Angular, and many more latest trending technologies.",
+        "url": "https://github.com/akram02/rent-a-car",
+        "stars": 2,
+        "forks": 1,
+        "language": "Java",
+        "topics": [
+          "spring-boot",
+          "spring-security",
+          "spring-cloud",
+          "angular6",
+          "typescript"
+        ],
+        "pushed_at": "2018-09-02T14:59:45Z"
+      },
+      {
+        "name": "javascript-objects-cb-gh-000",
+        "description": "",
+        "url": "https://github.com/learn-co-students/javascript-objects-cb-gh-000",
+        "stars": 2,
+        "forks": 58,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2021-06-11T11:03:01Z"
+      },
+      {
+        "name": "html-album-cover-cb-gh-000",
+        "description": "",
+        "url": "https://github.com/learn-co-students/html-album-cover-cb-gh-000",
+        "stars": 2,
+        "forks": 204,
+        "language": "Ruby",
+        "topics": [],
+        "pushed_at": "2021-03-08T06:38:37Z"
+      },
+      {
+        "name": "ruby-object-attributes-lab-cb-gh-000",
+        "description": "",
+        "url": "https://github.com/learn-co-students/ruby-object-attributes-lab-cb-gh-000",
+        "stars": 2,
+        "forks": 189,
+        "language": "Ruby",
+        "topics": [],
+        "pushed_at": "2021-03-15T17:47:57Z"
+      }
+    ],
+    "top_language": "Ruby",
+    "all_languages": [
+      "Ruby",
+      "Java",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 12425,
+    "prs_last_90d": 20,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 20,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 17.22
+  },
+  {
     "github_username": "hasinhayder",
     "name": "Hasin Hayder",
     "profile_url": "https://github.com/hasinhayder",
@@ -1667,17 +1802,17 @@
     "bio": "Senior Flutter + Rust Engineer | FFI Specialist | Building High-Performance Cross-Platform Apps",
     "company": "@Santo-Shakil  ",
     "website_url": "https://www.linkedin.com/in/santoshakil",
-    "followers": 133,
+    "followers": 134,
     "following": 55,
     "public_repos": 151,
-    "total_stars": 121077,
+    "total_stars": 121460,
     "top_repos": [
       {
         "name": "immich",
         "description": "High performance self-hosted photo and video management solution.",
         "url": "https://github.com/immich-app/immich",
-        "stars": 120936,
-        "forks": 7783,
+        "stars": 121319,
+        "forks": 7852,
         "language": "TypeScript",
         "topics": [
           "backup-tool",
@@ -1686,7 +1821,7 @@
           "photos",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-06T03:34:05Z"
+        "pushed_at": "2026-12-13T09:14:30Z"
       },
       {
         "name": "ui",
@@ -1703,10 +1838,10 @@
         "description": "Sites and packages for Immich",
         "url": "https://github.com/immich-app/static-pages",
         "stars": 18,
-        "forks": 91,
+        "forks": 93,
         "language": "TypeScript",
         "topics": [],
-        "pushed_at": "2026-12-04T20:05:17Z"
+        "pushed_at": "2026-12-12T15:44:53Z"
       },
       {
         "name": "Smart-Voice-Assistant-for-Linux",
@@ -1781,156 +1916,172 @@
         "pushed_at": "2025-07-26T00:05:33Z"
       }
     ],
-    "top_language": "C++",
+    "top_language": "Svelte",
     "all_languages": [
-      "C++",
-      "Python",
-      "TypeScript",
       "Svelte",
-      "Dart"
+      "Dart",
+      "TypeScript",
+      "Python",
+      "C++"
     ],
-    "contributions_last_90d": 3968,
-    "prs_last_90d": 170,
+    "contributions_last_90d": 3925,
+    "prs_last_90d": 173,
     "issues_last_90d": 2,
-    "reviews_last_90d": 109,
-    "commits_last_90d": 194,
-    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
+    "reviews_last_90d": 111,
+    "commits_last_90d": 197,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
     "activity_score": 16.73
   },
   {
-    "github_username": "akram02",
-    "name": "Akram Khan",
-    "profile_url": "https://github.com/akram02",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/18002761?u=fdb8ecf9ec1eb4dcebee14dbc0d8068bf3d97dc8&v=4",
-    "bio": "",
-    "company": "SmartIDE",
-    "website_url": "",
-    "followers": 113,
-    "following": 71,
-    "public_repos": 512,
-    "total_stars": 112,
+    "github_username": "Asif2BD",
+    "name": "M Asif Rahman",
+    "profile_url": "https://github.com/Asif2BD",
+    "location": "WordPress",
+    "avatar_url": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
+    "bio": "Founder, WPDeveloper & xCloud. Chairman, Startise. Building xSpeed Cache and exploring AI agents. Always curious. Always building.",
+    "company": "@WPDevelopers",
+    "website_url": "https://ar.bd",
+    "followers": 98,
+    "following": 3,
+    "public_repos": 35,
+    "total_stars": 426,
     "top_repos": [
       {
-        "name": "build-your-own-processor",
-        "description": "\u09a4\u09cb\u09ae\u09be\u09b0 \u09a8\u09bf\u099c\u09c7\u09b0 \u09aa\u09cd\u09b0\u09b8\u09c7\u09b8\u09b0 \u09ac\u09be\u09a8\u09be\u0993 - \u09b6\u09c2\u09a8\u09cd\u09af \u09a5\u09c7\u0995\u09c7 \u0986\u09b8\u09b2 \u099a\u09bf\u09aa \u09a4\u09c8\u09b0\u09bf \u09aa\u09b0\u09cd\u09af\u09a8\u09cd\u09a4!",
-        "url": "https://github.com/akram02/build-your-own-processor",
-        "stars": 83,
-        "forks": 31,
-        "language": null,
+        "name": "disable-comments",
+        "description": "Disable Comments plugin for WordPress (development version - see wordpress.org for the latest stable)",
+        "url": "https://github.com/WPDevelopers/disable-comments",
+        "stars": 132,
+        "forks": 33,
+        "language": "PHP",
         "topics": [],
-        "pushed_at": "2026-06-21T05:26:15Z"
+        "pushed_at": "2026-12-09T12:05:20Z"
       },
       {
-        "name": "your-first-lab-cb-gh-000",
-        "description": "",
-        "url": "https://github.com/learn-co-students/your-first-lab-cb-gh-000",
-        "stars": 9,
-        "forks": 2261,
-        "language": "Ruby",
+        "name": "disable-comments-mu",
+        "description": "Must-Use version of the Disable Comments plugin for WordPress",
+        "url": "https://github.com/WPDevelopers/disable-comments-mu",
+        "stars": 65,
+        "forks": 10,
+        "language": "PHP",
         "topics": [],
-        "pushed_at": "2021-05-20T08:13:06Z"
+        "pushed_at": "2024-05-15T07:54:11Z"
       },
       {
-        "name": "hello-world-ruby-cb-gh-000",
-        "description": "",
-        "url": "https://github.com/learn-co-students/hello-world-ruby-cb-gh-000",
-        "stars": 5,
-        "forks": 1275,
-        "language": "Ruby",
-        "topics": [],
-        "pushed_at": "2023-05-30T19:02:39Z"
-      },
-      {
-        "name": "AloFlashLight",
-        "description": "\u09a8\u09a4\u09c1\u09a8\u09a6\u09c7\u09b0 \u099c\u09a8\u09cd\u09af Android FlashLight",
-        "url": "https://github.com/akram02/AloFlashLight",
-        "stars": 3,
-        "forks": 2,
-        "language": "Java",
-        "topics": [],
-        "pushed_at": "2016-03-22T09:14:34Z"
-      },
-      {
-        "name": "gRPC-Test-Server",
-        "description": "",
-        "url": "https://github.com/akram02/gRPC-Test-Server",
-        "stars": 2,
-        "forks": 0,
-        "language": "Java",
-        "topics": [],
-        "pushed_at": "2021-11-02T10:32:06Z"
-      },
-      {
-        "name": "ChatBot",
-        "description": "",
-        "url": "https://github.com/akram02/ChatBot",
-        "stars": 2,
-        "forks": 0,
-        "language": "Java",
-        "topics": [],
-        "pushed_at": "2023-01-07T18:50:39Z"
-      },
-      {
-        "name": "rent-a-car",
-        "description": "A microservice application using Spring Boot, Angular, and many more latest trending technologies.",
-        "url": "https://github.com/akram02/rent-a-car",
-        "stars": 2,
-        "forks": 1,
-        "language": "Java",
+        "name": "essential-addons-for-elementor-lite",
+        "description": "Essential Addons for Elementor. Ultimate elements library for Elementor.",
+        "url": "https://github.com/WPDevelopers/essential-addons-for-elementor-lite",
+        "stars": 54,
+        "forks": 48,
+        "language": "PHP",
         "topics": [
-          "spring-boot",
-          "spring-security",
-          "spring-cloud",
-          "angular6",
-          "typescript"
+          "wordpress",
+          "wordpress-plugin",
+          "wordpress-development"
         ],
-        "pushed_at": "2018-09-02T14:59:45Z"
+        "pushed_at": "2026-12-13T08:02:12Z"
       },
       {
-        "name": "javascript-objects-cb-gh-000",
+        "name": "JARVIS-Mission-Control-OpenClaw",
         "description": "",
-        "url": "https://github.com/learn-co-students/javascript-objects-cb-gh-000",
-        "stars": 2,
-        "forks": 58,
+        "url": "https://github.com/Asif2BD/JARVIS-Mission-Control-OpenClaw",
+        "stars": 44,
+        "forks": 30,
         "language": "JavaScript",
         "topics": [],
-        "pushed_at": "2021-06-11T11:03:01Z"
+        "pushed_at": "2026-11-11T08:16:12Z"
       },
       {
-        "name": "html-album-cover-cb-gh-000",
-        "description": "",
-        "url": "https://github.com/learn-co-students/html-album-cover-cb-gh-000",
-        "stars": 2,
-        "forks": 204,
-        "language": "Ruby",
+        "name": "WordPress-Publishing-Skill-For-Claude",
+        "description": "WordPress Publishing Skill For Claude",
+        "url": "https://github.com/Asif2BD/WordPress-Publishing-Skill-For-Claude",
+        "stars": 41,
+        "forks": 4,
+        "language": "Python",
         "topics": [],
-        "pushed_at": "2021-03-08T06:38:37Z"
+        "pushed_at": "2026-02-22T22:06:42Z"
       },
       {
-        "name": "ruby-object-attributes-lab-cb-gh-000",
-        "description": "",
-        "url": "https://github.com/learn-co-students/ruby-object-attributes-lab-cb-gh-000",
-        "stars": 2,
-        "forks": 189,
-        "language": "Ruby",
+        "name": "Alo",
+        "description": "Alo - Server Probe. A Light-weight PHP-Based Server Probe. Shows details of the hosting server.",
+        "url": "https://github.com/Asif2BD/Alo",
+        "stars": 30,
+        "forks": 7,
+        "language": "PHP",
+        "topics": [
+          "alo",
+          "server-php",
+          "server-probe",
+          "server",
+          "probe"
+        ],
+        "pushed_at": "2026-09-09T23:26:56Z"
+      },
+      {
+        "name": "notificationx",
+        "description": "Fomo notification for WordPress",
+        "url": "https://github.com/WPDevelopers/notificationx",
+        "stars": 19,
+        "forks": 11,
+        "language": "PHP",
         "topics": [],
-        "pushed_at": "2021-03-15T17:47:57Z"
+        "pushed_at": "2026-12-13T10:55:26Z"
+      },
+      {
+        "name": "xCloud-Docker-Deploy-Skill",
+        "description": "xCloud Docker Deployment Skill",
+        "url": "https://github.com/Asif2BD/xCloud-Docker-Deploy-Skill",
+        "stars": 18,
+        "forks": 0,
+        "language": "Dockerfile",
+        "topics": [
+          "skill-md",
+          "skillsmp",
+          "xcloud",
+          "agent-skills-",
+          "claude-code"
+        ],
+        "pushed_at": "2026-06-23T10:47:42Z"
+      },
+      {
+        "name": "flexia",
+        "description": "A modern lightweight and versatile theme for WordPress with the endless customization options through Customizer.",
+        "url": "https://github.com/rupok/flexia",
+        "stars": 12,
+        "forks": 6,
+        "language": "PHP",
+        "topics": [
+          "wordpress",
+          "wordpress-theme",
+          "wordpress-development",
+          "wordpress-plugin"
+        ],
+        "pushed_at": "2026-11-19T08:34:01Z"
+      },
+      {
+        "name": "disable-feeds",
+        "description": "Disable Feeds plugin for WordPress (development version - see wordpress.org for the latest stable)",
+        "url": "https://github.com/WPDevelopers/disable-feeds",
+        "stars": 11,
+        "forks": 4,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-03-06T17:22:44Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "Ruby",
-      "Java"
+      "PHP",
+      "Python",
+      "Dockerfile",
+      "JavaScript"
     ],
-    "contributions_last_90d": 10917,
-    "prs_last_90d": 20,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 20,
-    "enriched_at": "2026-12-06T05:41:25.600385+00:00",
-    "activity_score": 16.38
+    "contributions_last_90d": 16391,
+    "prs_last_90d": 209,
+    "issues_last_90d": 5189,
+    "reviews_last_90d": 2,
+    "commits_last_90d": 609,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 16.31
   },
   {
     "github_username": "tareq89",
@@ -2053,172 +2204,21 @@
         "pushed_at": "2026-06-23T10:03:41Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "Vue",
     "all_languages": [
-      "JavaScript",
-      "C#",
-      "HTML",
       "Vue",
+      "JavaScript",
+      "HTML",
+      "C#",
       "Java"
     ],
-    "contributions_last_90d": 10006,
-    "prs_last_90d": 845,
+    "contributions_last_90d": 10011,
+    "prs_last_90d": 848,
     "issues_last_90d": 3514,
     "reviews_last_90d": 149,
-    "commits_last_90d": 5249,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 16.24
-  },
-  {
-    "github_username": "Asif2BD",
-    "name": "M Asif Rahman",
-    "profile_url": "https://github.com/Asif2BD",
-    "location": "WordPress",
-    "avatar_url": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
-    "bio": "Founder, WPDeveloper & xCloud. Chairman, Startise. Building xSpeed Cache and exploring AI agents. Always curious. Always building.",
-    "company": "@WPDevelopers",
-    "website_url": "https://ar.bd",
-    "followers": 97,
-    "following": 3,
-    "public_repos": 35,
-    "total_stars": 426,
-    "top_repos": [
-      {
-        "name": "disable-comments",
-        "description": "Disable Comments plugin for WordPress (development version - see wordpress.org for the latest stable)",
-        "url": "https://github.com/WPDevelopers/disable-comments",
-        "stars": 132,
-        "forks": 33,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2026-11-19T12:32:54Z"
-      },
-      {
-        "name": "disable-comments-mu",
-        "description": "Must-Use version of the Disable Comments plugin for WordPress",
-        "url": "https://github.com/WPDevelopers/disable-comments-mu",
-        "stars": 65,
-        "forks": 10,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2024-05-15T07:54:11Z"
-      },
-      {
-        "name": "essential-addons-for-elementor-lite",
-        "description": "Essential Addons for Elementor. Ultimate elements library for Elementor.",
-        "url": "https://github.com/WPDevelopers/essential-addons-for-elementor-lite",
-        "stars": 54,
-        "forks": 48,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "wordpress-plugin",
-          "wordpress-development"
-        ],
-        "pushed_at": "2026-12-09T07:00:59Z"
-      },
-      {
-        "name": "JARVIS-Mission-Control-OpenClaw",
-        "description": "",
-        "url": "https://github.com/Asif2BD/JARVIS-Mission-Control-OpenClaw",
-        "stars": 44,
-        "forks": 30,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-11-11T08:16:12Z"
-      },
-      {
-        "name": "WordPress-Publishing-Skill-For-Claude",
-        "description": "WordPress Publishing Skill For Claude",
-        "url": "https://github.com/Asif2BD/WordPress-Publishing-Skill-For-Claude",
-        "stars": 41,
-        "forks": 4,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-02-22T22:06:42Z"
-      },
-      {
-        "name": "Alo",
-        "description": "Alo - Server Probe. A Light-weight PHP-Based Server Probe. Shows details of the hosting server.",
-        "url": "https://github.com/Asif2BD/Alo",
-        "stars": 30,
-        "forks": 7,
-        "language": "PHP",
-        "topics": [
-          "alo",
-          "server-php",
-          "server-probe",
-          "server",
-          "probe"
-        ],
-        "pushed_at": "2026-09-09T23:26:56Z"
-      },
-      {
-        "name": "notificationx",
-        "description": "Fomo notification for WordPress",
-        "url": "https://github.com/WPDevelopers/notificationx",
-        "stars": 19,
-        "forks": 11,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2026-12-08T09:22:42Z"
-      },
-      {
-        "name": "xCloud-Docker-Deploy-Skill",
-        "description": "xCloud Docker Deployment Skill",
-        "url": "https://github.com/Asif2BD/xCloud-Docker-Deploy-Skill",
-        "stars": 18,
-        "forks": 0,
-        "language": "Dockerfile",
-        "topics": [
-          "skill-md",
-          "skillsmp",
-          "xcloud",
-          "agent-skills-",
-          "claude-code"
-        ],
-        "pushed_at": "2026-06-23T10:47:42Z"
-      },
-      {
-        "name": "flexia",
-        "description": "A modern lightweight and versatile theme for WordPress with the endless customization options through Customizer.",
-        "url": "https://github.com/rupok/flexia",
-        "stars": 12,
-        "forks": 6,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "wordpress-theme",
-          "wordpress-development",
-          "wordpress-plugin"
-        ],
-        "pushed_at": "2026-11-19T08:34:01Z"
-      },
-      {
-        "name": "disable-feeds",
-        "description": "Disable Feeds plugin for WordPress (development version - see wordpress.org for the latest stable)",
-        "url": "https://github.com/WPDevelopers/disable-feeds",
-        "stars": 11,
-        "forks": 4,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-03-06T17:22:44Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "Dockerfile",
-      "PHP",
-      "Python"
-    ],
-    "contributions_last_90d": 16253,
-    "prs_last_90d": 209,
-    "issues_last_90d": 5189,
-    "reviews_last_90d": 2,
-    "commits_last_90d": 609,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 16.23
+    "commits_last_90d": 5251,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 16.26
   },
   {
     "github_username": "developerjillur",
@@ -2229,7 +2229,7 @@
     "bio": "Web Design & Development is my passion, I give full time in development. I love to do this, it\u2019s my life everything. I learn new things every day. ",
     "company": "DevsSquad",
     "website_url": "www.developerjillur.me",
-    "followers": 192,
+    "followers": 194,
     "following": 85,
     "public_repos": 56,
     "total_stars": 19,
@@ -2347,20 +2347,20 @@
         "pushed_at": "2026-12-06T01:56:53Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "HTML",
       "PHP",
-      "Python"
+      "Python",
+      "JavaScript",
+      "HTML"
     ],
-    "contributions_last_90d": 25177,
+    "contributions_last_90d": 25239,
     "prs_last_90d": 81,
     "issues_last_90d": 9,
     "reviews_last_90d": 0,
-    "commits_last_90d": 906,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 16.04
+    "commits_last_90d": 913,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 16.08
   },
   {
     "github_username": "johnefemer",
@@ -2723,7 +2723,7 @@
     "reviews_last_90d": 1546,
     "commits_last_90d": 1051,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 15.02
+    "activity_score": 15.01
   },
   {
     "github_username": "mdrifat05",
@@ -3013,7 +3013,7 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 4,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 14.69
+    "activity_score": 14.68
   },
   {
     "github_username": "KnockOutEZ",
@@ -4438,7 +4438,7 @@
     "reviews_last_90d": 6,
     "commits_last_90d": 837,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 12.53
+    "activity_score": 12.52
   },
   {
     "github_username": "creativehabib",
@@ -5135,7 +5135,7 @@
     "reviews_last_90d": 4,
     "commits_last_90d": 588,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 10.89
+    "activity_score": 10.87
   },
   {
     "github_username": "thesabbir",
@@ -5612,7 +5612,7 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 194,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 10.48
+    "activity_score": 10.47
   },
   {
     "github_username": "hasan1119",
@@ -5912,6 +5912,422 @@
     "activity_score": 10.33
   },
   {
+    "github_username": "mprince2k18",
+    "name": "Mohammad Prince",
+    "profile_url": "https://github.com/mprince2k18",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/43857625?u=91e349d5590ea2b21cb3bceace36cc0e28b1488a&v=4",
+    "bio": "Hi there \ud83d\udc4b\r\nI'm Prince, Author of @TheCodeStudioxyz  and Senior Software Engineer @Adventureinc\r\n\r\ncheckout this: https://codecanyon.net/user/thecodestudio",
+    "company": "The Code Studio",
+    "website_url": "https://thecodestudio.xyz",
+    "followers": 66,
+    "following": 98,
+    "public_repos": 117,
+    "total_stars": 16,
+    "top_repos": [
+      {
+        "name": "laravel-pointable",
+        "description": "Point Transaction system for Laravel 8.*",
+        "url": "https://github.com/mprince2k18/laravel-pointable",
+        "stars": 3,
+        "forks": 3,
+        "language": "PHP",
+        "topics": [
+          "laravel",
+          "laravel-package",
+          "laravel8",
+          "point",
+          "php"
+        ],
+        "pushed_at": "2021-03-04T07:36:02Z"
+      },
+      {
+        "name": "laratour",
+        "description": "Laravel bootstrap application tour",
+        "url": "https://github.com/mprince2k18/laratour",
+        "stars": 2,
+        "forks": 0,
+        "language": "Blade",
+        "topics": [],
+        "pushed_at": "2021-11-01T12:36:24Z"
+      },
+      {
+        "name": "laravel-shopping-cart",
+        "description": "",
+        "url": "https://github.com/mprince2k18/laravel-shopping-cart",
+        "stars": 2,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2022-04-21T18:43:51Z"
+      },
+      {
+        "name": "laravel-config-writer",
+        "description": "",
+        "url": "https://github.com/mprince2k18/laravel-config-writer",
+        "stars": 2,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2022-05-06T19:38:17Z"
+      },
+      {
+        "name": "crmDash",
+        "description": "",
+        "url": "https://github.com/mprince2k18/crmDash",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-12-10T15:31:25Z"
+      },
+      {
+        "name": "route-priority",
+        "description": "",
+        "url": "https://github.com/mprince2k18/route-priority",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-03-22T13:04:21Z"
+      },
+      {
+        "name": "laravel-passport-multi-auth",
+        "description": "",
+        "url": "https://github.com/mprince2k18/laravel-passport-multi-auth",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2022-11-15T12:44:06Z"
+      },
+      {
+        "name": "envato-license-verification",
+        "description": "",
+        "url": "https://github.com/mprince2k18/envato-license-verification",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2023-10-09T13:12:37Z"
+      },
+      {
+        "name": "teleman-doc",
+        "description": "",
+        "url": "https://github.com/TheCodeStudioxyz/teleman-doc",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2025-06-15T10:01:58Z"
+      },
+      {
+        "name": "bangla-typing-project",
+        "description": "",
+        "url": "https://github.com/mprince2k18/bangla-typing-project",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2022-09-06T00:54:52Z"
+      }
+    ],
+    "top_language": "PHP",
+    "all_languages": [
+      "PHP",
+      "JavaScript",
+      "Blade"
+    ],
+    "contributions_last_90d": 14264,
+    "prs_last_90d": 0,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 4,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 10.33
+  },
+  {
+    "github_username": "mrx-arafat",
+    "name": "Easin Arafat",
+    "profile_url": "https://github.com/mrx-arafat",
+    "location": "Dhaka",
+    "avatar_url": "https://avatars.githubusercontent.com/u/71003115?u=50c7860d094b1a79f664cb3635361f523ab21080&v=4",
+    "bio": "Building the intelligent systems others depend on \ud83c\udfb3",
+    "company": "Application Security Engineer at Startise",
+    "website_url": "https://www.arafatops.com",
+    "followers": 45,
+    "following": 14,
+    "public_repos": 111,
+    "total_stars": 56,
+    "top_repos": [
+      {
+        "name": "CVE-2026-49975-POC",
+        "description": "HTTP/2 Bomb PoC \u2014 CVE-2026-49975 (HPACK indexed reference bomb + flow-control stall)",
+        "url": "https://github.com/mrx-arafat/CVE-2026-49975-POC",
+        "stars": 32,
+        "forks": 9,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-06-04T06:23:03Z"
+      },
+      {
+        "name": "Realtime-Comment-System",
+        "description": "",
+        "url": "https://github.com/mrx-arafat/Realtime-Comment-System",
+        "stars": 7,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2022-01-02T21:13:13Z"
+      },
+      {
+        "name": "essential-addons-demopage-test-automation",
+        "description": "Testing the Essential Addons For Elementor Demo Pages Using Playwright",
+        "url": "https://github.com/ObayedMamur/essential-addons-demopage-test-automation",
+        "stars": 4,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-05-30T05:36:03Z"
+      },
+      {
+        "name": "CEHv13-Practical",
+        "description": "CEHv13 Notes",
+        "url": "https://github.com/mrx-arafat/CEHv13-Practical",
+        "stars": 3,
+        "forks": 0,
+        "language": "SCSS",
+        "topics": [],
+        "pushed_at": "2026-07-10T23:36:07Z"
+      },
+      {
+        "name": "BDS_Automation",
+        "description": "",
+        "url": "https://github.com/ShahrearMSf/BDS_Automation",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2025-05-30T21:23:10Z"
+      },
+      {
+        "name": "wt-cli",
+        "description": "wt: a tiny shell command to manage git worktrees by number (list, add, go, rm, clear) - bash + zsh",
+        "url": "https://github.com/mrx-arafat/wt-cli",
+        "stars": 2,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-09-23T13:24:20Z"
+      },
+      {
+        "name": "mars-mission-header",
+        "description": "An eye-catching header  using HTML CSS",
+        "url": "https://github.com/mrx-arafat/mars-mission-header",
+        "stars": 2,
+        "forks": 0,
+        "language": "CSS",
+        "topics": [],
+        "pushed_at": "2021-07-09T08:45:28Z"
+      },
+      {
+        "name": "herdr-setup",
+        "description": "One command sets up herdr with one-key AI agent launchers and a fleet command to run several agents at once.",
+        "url": "https://github.com/mrx-arafat/herdr-setup",
+        "stars": 1,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "herdr"
+        ],
+        "pushed_at": "2026-10-14T08:42:50Z"
+      },
+      {
+        "name": "DeepRead",
+        "description": "Your private reading library, powered by AI, natural offline voices, instant explanations, precise bookmarks, and shared libraries. Bring your own Claude Code, Codex, or API key.",
+        "url": "https://github.com/mrx-arafat/DeepRead",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "ai-tutor",
+          "ebook-reader",
+          "pdf-reader",
+          "pdfjs",
+          "react"
+        ],
+        "pushed_at": "2026-12-08T13:31:00Z"
+      },
+      {
+        "name": "supabase-showcase",
+        "description": "",
+        "url": "https://github.com/mrx-arafat/supabase-showcase",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2025-12-11T10:29:11Z"
+      }
+    ],
+    "top_language": "SCSS",
+    "all_languages": [
+      "SCSS",
+      "JavaScript",
+      "Shell",
+      "HTML",
+      "TypeScript",
+      "Python",
+      "CSS"
+    ],
+    "contributions_last_90d": 13515,
+    "prs_last_90d": 39,
+    "issues_last_90d": 137,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 1022,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 10.3
+  },
+  {
+    "github_username": "MishukAdhikari",
+    "name": "Mishuk Adhikari",
+    "profile_url": "https://github.com/MishukAdhikari",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/23618865?u=379053eb6c46749dea55c3f3e56a0afebcd44b12&v=4",
+    "bio": "Lead Engineer at @xCloudDev ",
+    "company": "@WPDevelopers",
+    "website_url": "https://mishuk.me",
+    "followers": 46,
+    "following": 113,
+    "public_repos": 25,
+    "total_stars": 43,
+    "top_repos": [
+      {
+        "name": "xCloud-Pulse",
+        "description": "",
+        "url": "https://github.com/xCloudDev/xCloud-Pulse",
+        "stars": 22,
+        "forks": 2,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-09-11T07:36:10Z"
+      },
+      {
+        "name": "xcloud-agent-skills",
+        "description": "Portable skills for xCloud agent workflows. Works with Claude Code, OpenCode, and any agent that reads markdown prompts.",
+        "url": "https://github.com/xCloudDev/xcloud-agent-skills",
+        "stars": 8,
+        "forks": 3,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-12-13T11:30:08Z"
+      },
+      {
+        "name": "next-term",
+        "description": "A native macOS terminal for the AI era: tabs that show which agents are working, done or waiting for you, plus an IDE-style project sidebar.",
+        "url": "https://github.com/MishukAdhikari/next-term",
+        "stars": 6,
+        "forks": 0,
+        "language": "Swift",
+        "topics": [
+          "ai-agents",
+          "appkit",
+          "claude-code",
+          "code-editor",
+          "codex"
+        ],
+        "pushed_at": "2026-12-07T14:49:06Z"
+      },
+      {
+        "name": "www-skill",
+        "description": "Agent skill: What / Where / Why + future impact analysis",
+        "url": "https://github.com/MishukAdhikari/www-skill",
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-11-12T07:30:09Z"
+      },
+      {
+        "name": "xCloud-cli",
+        "description": "Agent-ready CLI for xCloud Public and Enterprise APIs",
+        "url": "https://github.com/xCloudDev/xCloud-cli",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2026-06-01T09:15:24Z"
+      },
+      {
+        "name": "tombstone",
+        "description": "tombstone",
+        "url": "https://github.com/MishukAdhikari/tombstone",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2022-10-18T13:06:55Z"
+      },
+      {
+        "name": "wp-dev-assignment",
+        "description": "WP Developer Interface Assignment",
+        "url": "https://github.com/MishukAdhikari/wp-dev-assignment",
+        "stars": 1,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2021-09-11T20:36:30Z"
+      },
+      {
+        "name": "cv-generator",
+        "description": "cvgenerator",
+        "url": "https://github.com/Sabir001/cv-generator",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2021-10-31T10:31:28Z"
+      },
+      {
+        "name": "messmanagement",
+        "description": "Web app for running a shared mess: members, meals, bazaar entries and monthly cost splitting (2019).",
+        "url": "https://github.com/MishukAdhikari/messmanagement",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2019-05-19T17:50:34Z"
+      },
+      {
+        "name": "nova-menu-builder",
+        "description": "Drag-and-drop menu builder for Laravel Nova (2018).",
+        "url": "https://github.com/MishukAdhikari/nova-menu-builder",
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2018-11-12T06:18:58Z"
+      }
+    ],
+    "top_language": "PHP",
+    "all_languages": [
+      "PHP",
+      "Shell",
+      "Swift",
+      "JavaScript"
+    ],
+    "contributions_last_90d": 14084,
+    "prs_last_90d": 236,
+    "issues_last_90d": 2,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 2957,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 10.29
+  },
+  {
     "github_username": "rupok",
     "name": "Nazmul H. Rupok",
     "profile_url": "https://github.com/rupok",
@@ -6055,277 +6471,6 @@
     "commits_last_90d": 29,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
     "activity_score": 10.22
-  },
-  {
-    "github_username": "mprince2k18",
-    "name": "Mohammad Prince",
-    "profile_url": "https://github.com/mprince2k18",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/43857625?u=91e349d5590ea2b21cb3bceace36cc0e28b1488a&v=4",
-    "bio": "Hi there \ud83d\udc4b\r\nI'm Prince, Author of @TheCodeStudioxyz  and Senior Software Engineer @Adventureinc\r\n\r\ncheckout this: https://codecanyon.net/user/thecodestudio",
-    "company": "The Code Studio",
-    "website_url": "https://thecodestudio.xyz",
-    "followers": 67,
-    "following": 98,
-    "public_repos": 117,
-    "total_stars": 16,
-    "top_repos": [
-      {
-        "name": "laravel-pointable",
-        "description": "Point Transaction system for Laravel 8.*",
-        "url": "https://github.com/mprince2k18/laravel-pointable",
-        "stars": 3,
-        "forks": 3,
-        "language": "PHP",
-        "topics": [
-          "laravel",
-          "laravel-package",
-          "laravel8",
-          "point",
-          "php"
-        ],
-        "pushed_at": "2021-03-04T07:36:02Z"
-      },
-      {
-        "name": "laratour",
-        "description": "Laravel bootstrap application tour",
-        "url": "https://github.com/mprince2k18/laratour",
-        "stars": 2,
-        "forks": 0,
-        "language": "Blade",
-        "topics": [],
-        "pushed_at": "2021-11-01T12:36:24Z"
-      },
-      {
-        "name": "laravel-shopping-cart",
-        "description": "",
-        "url": "https://github.com/mprince2k18/laravel-shopping-cart",
-        "stars": 2,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2022-04-21T18:43:51Z"
-      },
-      {
-        "name": "laravel-config-writer",
-        "description": "",
-        "url": "https://github.com/mprince2k18/laravel-config-writer",
-        "stars": 2,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2022-05-06T19:38:17Z"
-      },
-      {
-        "name": "crmDash",
-        "description": "",
-        "url": "https://github.com/mprince2k18/crmDash",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2022-12-10T15:31:25Z"
-      },
-      {
-        "name": "route-priority",
-        "description": "",
-        "url": "https://github.com/mprince2k18/route-priority",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-03-22T13:04:21Z"
-      },
-      {
-        "name": "laravel-passport-multi-auth",
-        "description": "",
-        "url": "https://github.com/mprince2k18/laravel-passport-multi-auth",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2022-11-15T12:44:06Z"
-      },
-      {
-        "name": "envato-license-verification",
-        "description": "",
-        "url": "https://github.com/mprince2k18/envato-license-verification",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2023-10-09T13:12:37Z"
-      },
-      {
-        "name": "teleman-doc",
-        "description": "",
-        "url": "https://github.com/TheCodeStudioxyz/teleman-doc",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2025-06-15T10:01:58Z"
-      },
-      {
-        "name": "bangla-typing-project",
-        "description": "",
-        "url": "https://github.com/mprince2k18/bangla-typing-project",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2022-09-06T00:54:52Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "PHP",
-      "Blade"
-    ],
-    "contributions_last_90d": 13934,
-    "prs_last_90d": 0,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 4,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 10.14
-  },
-  {
-    "github_username": "MishukAdhikari",
-    "name": "Mishuk Adhikari",
-    "profile_url": "https://github.com/MishukAdhikari",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/23618865?u=379053eb6c46749dea55c3f3e56a0afebcd44b12&v=4",
-    "bio": "Lead Engineer at @xCloudDev ",
-    "company": "@WPDevelopers",
-    "website_url": "https://mishuk.me",
-    "followers": 46,
-    "following": 113,
-    "public_repos": 25,
-    "total_stars": 43,
-    "top_repos": [
-      {
-        "name": "xCloud-Pulse",
-        "description": "",
-        "url": "https://github.com/xCloudDev/xCloud-Pulse",
-        "stars": 22,
-        "forks": 2,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-09-11T07:36:10Z"
-      },
-      {
-        "name": "xcloud-agent-skills",
-        "description": "Portable skills for xCloud agent workflows. Works with Claude Code, OpenCode, and any agent that reads markdown prompts.",
-        "url": "https://github.com/xCloudDev/xcloud-agent-skills",
-        "stars": 8,
-        "forks": 3,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-11-25T17:13:28Z"
-      },
-      {
-        "name": "next-term",
-        "description": "A native macOS terminal for the AI era: tabs that show which agents are working, done or waiting for you, plus an IDE-style project sidebar.",
-        "url": "https://github.com/MishukAdhikari/next-term",
-        "stars": 6,
-        "forks": 0,
-        "language": "Swift",
-        "topics": [
-          "ai-agents",
-          "appkit",
-          "claude-code",
-          "code-editor",
-          "codex"
-        ],
-        "pushed_at": "2026-12-07T14:49:06Z"
-      },
-      {
-        "name": "www-skill",
-        "description": "Agent skill: What / Where / Why + future impact analysis",
-        "url": "https://github.com/MishukAdhikari/www-skill",
-        "stars": 1,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-11-12T07:30:09Z"
-      },
-      {
-        "name": "xCloud-cli",
-        "description": "Agent-ready CLI for xCloud Public and Enterprise APIs",
-        "url": "https://github.com/xCloudDev/xCloud-cli",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-06-01T09:15:24Z"
-      },
-      {
-        "name": "tombstone",
-        "description": "tombstone",
-        "url": "https://github.com/MishukAdhikari/tombstone",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2022-10-18T13:06:55Z"
-      },
-      {
-        "name": "wp-dev-assignment",
-        "description": "WP Developer Interface Assignment",
-        "url": "https://github.com/MishukAdhikari/wp-dev-assignment",
-        "stars": 1,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2021-09-11T20:36:30Z"
-      },
-      {
-        "name": "cv-generator",
-        "description": "cvgenerator",
-        "url": "https://github.com/Sabir001/cv-generator",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2021-10-31T10:31:28Z"
-      },
-      {
-        "name": "messmanagement",
-        "description": "Web app for running a shared mess: members, meals, bazaar entries and monthly cost splitting (2019).",
-        "url": "https://github.com/MishukAdhikari/messmanagement",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2019-05-19T17:50:34Z"
-      },
-      {
-        "name": "nova-menu-builder",
-        "description": "Drag-and-drop menu builder for Laravel Nova (2018).",
-        "url": "https://github.com/MishukAdhikari/nova-menu-builder",
-        "stars": 1,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2018-11-12T06:18:58Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "Shell",
-      "PHP",
-      "Swift"
-    ],
-    "contributions_last_90d": 13796,
-    "prs_last_90d": 236,
-    "issues_last_90d": 2,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 2957,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 10.13
   },
   {
     "github_username": "Tahsin005",
@@ -6474,151 +6619,6 @@
     "activity_score": 10.13
   },
   {
-    "github_username": "mrx-arafat",
-    "name": "Easin Arafat",
-    "profile_url": "https://github.com/mrx-arafat",
-    "location": "Dhaka",
-    "avatar_url": "https://avatars.githubusercontent.com/u/71003115?u=50c7860d094b1a79f664cb3635361f523ab21080&v=4",
-    "bio": "I build the intelligent systems others depend on \ud83c\udfb3",
-    "company": "Application Security Engineer at Startise",
-    "website_url": "https://www.arafatops.com",
-    "followers": 45,
-    "following": 14,
-    "public_repos": 111,
-    "total_stars": 55,
-    "top_repos": [
-      {
-        "name": "CVE-2026-49975-POC",
-        "description": "HTTP/2 Bomb PoC \u2014 CVE-2026-49975 (HPACK indexed reference bomb + flow-control stall)",
-        "url": "https://github.com/mrx-arafat/CVE-2026-49975-POC",
-        "stars": 31,
-        "forks": 9,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-06-04T06:23:03Z"
-      },
-      {
-        "name": "Realtime-Comment-System",
-        "description": "",
-        "url": "https://github.com/mrx-arafat/Realtime-Comment-System",
-        "stars": 7,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2022-01-02T21:13:13Z"
-      },
-      {
-        "name": "essential-addons-demopage-test-automation",
-        "description": "Testing the Essential Addons For Elementor Demo Pages Using Playwright",
-        "url": "https://github.com/ObayedMamur/essential-addons-demopage-test-automation",
-        "stars": 4,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2026-05-30T05:36:03Z"
-      },
-      {
-        "name": "CEHv13-Practical",
-        "description": "CEHv13 Notes",
-        "url": "https://github.com/mrx-arafat/CEHv13-Practical",
-        "stars": 3,
-        "forks": 0,
-        "language": "SCSS",
-        "topics": [],
-        "pushed_at": "2026-07-10T23:36:07Z"
-      },
-      {
-        "name": "BDS_Automation",
-        "description": "",
-        "url": "https://github.com/ShahrearMSf/BDS_Automation",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2025-05-30T21:23:10Z"
-      },
-      {
-        "name": "wt-cli",
-        "description": "wt: a tiny shell command to manage git worktrees by number (list, add, go, rm, clear) - bash + zsh",
-        "url": "https://github.com/mrx-arafat/wt-cli",
-        "stars": 2,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-09-23T13:24:20Z"
-      },
-      {
-        "name": "mars-mission-header",
-        "description": "An eye-catching header  using HTML CSS",
-        "url": "https://github.com/mrx-arafat/mars-mission-header",
-        "stars": 2,
-        "forks": 0,
-        "language": "CSS",
-        "topics": [],
-        "pushed_at": "2021-07-09T08:45:28Z"
-      },
-      {
-        "name": "herdr-setup",
-        "description": "One command sets up herdr with one-key AI agent launchers and a fleet command to run several agents at once.",
-        "url": "https://github.com/mrx-arafat/herdr-setup",
-        "stars": 1,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [
-          "ai-agents",
-          "claude-code",
-          "codex",
-          "developer-tools",
-          "herdr"
-        ],
-        "pushed_at": "2026-10-14T08:42:50Z"
-      },
-      {
-        "name": "DeepRead",
-        "description": "Your private reading library, powered by AI, natural offline voices, instant explanations, precise bookmarks, and shared libraries. Bring your own Claude Code, Codex, or API key.",
-        "url": "https://github.com/mrx-arafat/DeepRead",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "ai-tutor",
-          "ebook-reader",
-          "pdf-reader",
-          "pdfjs",
-          "react"
-        ],
-        "pushed_at": "2026-12-08T13:31:00Z"
-      },
-      {
-        "name": "supabase-showcase",
-        "description": "",
-        "url": "https://github.com/mrx-arafat/supabase-showcase",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2025-12-11T10:29:11Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "SCSS",
-      "TypeScript",
-      "HTML",
-      "Python",
-      "Shell",
-      "CSS"
-    ],
-    "contributions_last_90d": 13145,
-    "prs_last_90d": 39,
-    "issues_last_90d": 137,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 1021,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 10.1
-  },
-  {
     "github_username": "AnwarHossainSR",
     "name": "Anwar Hossain",
     "profile_url": "https://github.com/AnwarHossainSR",
@@ -6757,20 +6757,20 @@
         "pushed_at": "2024-02-04T14:38:22Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "TypeScript",
       "PHP",
+      "TypeScript",
+      "JavaScript",
       "Blade"
     ],
-    "contributions_last_90d": 4784,
+    "contributions_last_90d": 4816,
     "prs_last_90d": 263,
     "issues_last_90d": 9,
     "reviews_last_90d": 1,
     "commits_last_90d": 1248,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
-    "activity_score": 10.01
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 10.03
   },
   {
     "github_username": "cyantarek",
@@ -6893,17 +6893,17 @@
         "pushed_at": "2021-07-31T06:32:43Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "Ruby",
     "all_languages": [
-      "JavaScript",
-      "Ruby"
+      "Ruby",
+      "JavaScript"
     ],
     "contributions_last_90d": 0,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 0,
-    "enriched_at": "2026-12-09T09:28:59.428235+00:00",
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
     "activity_score": 9.84
   },
   {
@@ -8538,7 +8538,7 @@
     "reviews_last_90d": 3,
     "commits_last_90d": 8590,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 8.75
+    "activity_score": 8.74
   },
   {
     "github_username": "Ekram70",
@@ -9375,7 +9375,7 @@
     "reviews_last_90d": 1,
     "commits_last_90d": 1059,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 8.5
+    "activity_score": 8.49
   },
   {
     "github_username": "khaalidrafi",
@@ -11463,7 +11463,7 @@
     "reviews_last_90d": 55,
     "commits_last_90d": 649,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 7.73
+    "activity_score": 7.71
   },
   {
     "github_username": "sajib689",
@@ -21153,158 +21153,6 @@
     "activity_score": 5.8
   },
   {
-    "github_username": "kuasha420",
-    "name": "Arafat Zahan",
-    "profile_url": "https://github.com/kuasha420",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/6187401?u=669d7e1bbad0545f73d0c1c4d28c7db0677ba79f&v=4",
-    "bio": "Principal Systems Architect & AI Engineer @purrfectsoft",
-    "company": "@purrfectsoft",
-    "website_url": "kuasha.xyz",
-    "followers": 37,
-    "following": 34,
-    "public_repos": 51,
-    "total_stars": 104,
-    "top_repos": [
-      {
-        "name": "react-native-paper-toast",
-        "description": "A toast implementation for React Native Paper",
-        "url": "https://github.com/kuasha420/react-native-paper-toast",
-        "stars": 27,
-        "forks": 8,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2024-11-08T06:24:22Z"
-      },
-      {
-        "name": "react-native-paper-alerts",
-        "description": "Cross Platform Material Alert and Prompt Dialogs for React Native. Imperative API, Android, IOS, Web",
-        "url": "https://github.com/kuasha420/react-native-paper-alerts",
-        "stars": 19,
-        "forks": 4,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-12-01T11:40:47Z"
-      },
-      {
-        "name": "mst-persistent-store",
-        "description": "Mobx State Tree Persistent Store Provider Component and Consumer Hook written in TypeScript for React and React Native ",
-        "url": "https://github.com/kuasha420/mst-persistent-store",
-        "stars": 17,
-        "forks": 4,
-        "language": "TypeScript",
-        "topics": [
-          "react-native",
-          "hooks",
-          "react-hooks",
-          "mobx",
-          "react"
-        ],
-        "pushed_at": "2026-12-10T10:44:08Z"
-      },
-      {
-        "name": "react-native-paper-phone-number-input",
-        "description": "A performant phone number input component for react-native-paper with country picker",
-        "url": "https://github.com/kuasha420/react-native-paper-phone-number-input",
-        "stars": 11,
-        "forks": 3,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2024-07-29T20:26:25Z"
-      },
-      {
-        "name": "react-native-template-ts-plus",
-        "description": "A React Native TypeScript Template with Superpowers",
-        "url": "https://github.com/kuasha420/react-native-template-ts-plus",
-        "stars": 8,
-        "forks": 3,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-12-01T11:39:49Z"
-      },
-      {
-        "name": "agyis-harness",
-        "description": "The enterprise plugin combining harness extensions, skills and developer/agentic CLI for Google Antigravity\u2122.",
-        "url": "https://github.com/kuasha420/agyis-harness",
-        "stars": 7,
-        "forks": 0,
-        "language": "Python",
-        "topics": [
-          "agent-harness",
-          "antigravity",
-          "gemini",
-          "immune-system",
-          "python"
-        ],
-        "pushed_at": "2026-12-09T15:10:27Z"
-      },
-      {
-        "name": "Jasper",
-        "description": "A Discord music bot powered by slash commands and YouTube search, themed after a big black Persian cat.",
-        "url": "https://github.com/sakibtamim/Jasper",
-        "stars": 5,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [
-          "discord",
-          "foss",
-          "music-bot",
-          "psl",
-          "typescript"
-        ],
-        "pushed_at": "2026-12-10T18:00:15Z"
-      },
-      {
-        "name": "oc-z490-ud-hackintosh",
-        "description": "Comet Lake Hackintosh on Gigabyte Z490 UD using OpenCore.",
-        "url": "https://github.com/kuasha420/oc-z490-ud-hackintosh",
-        "stars": 5,
-        "forks": 1,
-        "language": null,
-        "topics": [
-          "hackintosh",
-          "opencore",
-          "efi",
-          "framebuffer",
-          "z490-ud"
-        ],
-        "pushed_at": "2021-06-08T08:09:03Z"
-      },
-      {
-        "name": "purr",
-        "description": "\ud83d\udc3e Purr Universal App Engine \u2014 Smart Multi-Source Discovery & Priority Installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP)",
-        "url": "https://github.com/kuasha420/purr",
-        "stars": 3,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-12-01T11:41:04Z"
-      },
-      {
-        "name": "purrmission",
-        "description": "Discord-based multi-user approval gate with HTTP API for external services",
-        "url": "https://github.com/kuasha420/purrmission",
-        "stars": 2,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-12-01T11:39:47Z"
-      }
-    ],
-    "top_language": "Python",
-    "all_languages": [
-      "Python",
-      "TypeScript"
-    ],
-    "contributions_last_90d": 4768,
-    "prs_last_90d": 234,
-    "issues_last_90d": 360,
-    "reviews_last_90d": 4,
-    "commits_last_90d": 1898,
-    "enriched_at": "2026-12-11T13:33:02.928492+00:00",
-    "activity_score": 5.76
-  },
-  {
     "github_username": "KhanShaheb34",
     "name": "Shakirul Hasan Khan",
     "profile_url": "https://github.com/KhanShaheb34",
@@ -21470,21 +21318,173 @@
         "pushed_at": "2020-08-18T16:54:28Z"
       }
     ],
-    "top_language": "Shell",
+    "top_language": "MDX",
     "all_languages": [
+      "MDX",
       "Shell",
       "HTML",
       "Jupyter Notebook",
-      "MDX",
-      "C++",
-      "Python"
+      "Python",
+      "C++"
     ],
-    "contributions_last_90d": 4417,
-    "prs_last_90d": 120,
+    "contributions_last_90d": 4430,
+    "prs_last_90d": 124,
     "issues_last_90d": 0,
     "reviews_last_90d": 1,
-    "commits_last_90d": 1300,
-    "enriched_at": "2026-12-11T13:33:02.928492+00:00",
+    "commits_last_90d": 1302,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 5.79
+  },
+  {
+    "github_username": "kuasha420",
+    "name": "Arafat Zahan",
+    "profile_url": "https://github.com/kuasha420",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/6187401?u=669d7e1bbad0545f73d0c1c4d28c7db0677ba79f&v=4",
+    "bio": "Principal Systems Architect & AI Engineer @purrfectsoft",
+    "company": "@purrfectsoft",
+    "website_url": "kuasha.xyz",
+    "followers": 37,
+    "following": 34,
+    "public_repos": 51,
+    "total_stars": 104,
+    "top_repos": [
+      {
+        "name": "react-native-paper-toast",
+        "description": "A toast implementation for React Native Paper",
+        "url": "https://github.com/kuasha420/react-native-paper-toast",
+        "stars": 27,
+        "forks": 8,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2024-11-08T06:24:22Z"
+      },
+      {
+        "name": "react-native-paper-alerts",
+        "description": "Cross Platform Material Alert and Prompt Dialogs for React Native. Imperative API, Android, IOS, Web",
+        "url": "https://github.com/kuasha420/react-native-paper-alerts",
+        "stars": 19,
+        "forks": 4,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-12-01T11:40:47Z"
+      },
+      {
+        "name": "mst-persistent-store",
+        "description": "Mobx State Tree Persistent Store Provider Component and Consumer Hook written in TypeScript for React and React Native ",
+        "url": "https://github.com/kuasha420/mst-persistent-store",
+        "stars": 17,
+        "forks": 4,
+        "language": "TypeScript",
+        "topics": [
+          "react-native",
+          "hooks",
+          "react-hooks",
+          "mobx",
+          "react"
+        ],
+        "pushed_at": "2026-12-10T10:44:08Z"
+      },
+      {
+        "name": "react-native-paper-phone-number-input",
+        "description": "A performant phone number input component for react-native-paper with country picker",
+        "url": "https://github.com/kuasha420/react-native-paper-phone-number-input",
+        "stars": 11,
+        "forks": 3,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2024-07-29T20:26:25Z"
+      },
+      {
+        "name": "react-native-template-ts-plus",
+        "description": "A React Native TypeScript Template with Superpowers",
+        "url": "https://github.com/kuasha420/react-native-template-ts-plus",
+        "stars": 8,
+        "forks": 3,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-12-01T11:39:49Z"
+      },
+      {
+        "name": "agyis-harness",
+        "description": "The enterprise plugin combining harness extensions, skills and developer/agentic CLI for Google Antigravity\u2122.",
+        "url": "https://github.com/kuasha420/agyis-harness",
+        "stars": 7,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-harness",
+          "antigravity",
+          "gemini",
+          "immune-system",
+          "python"
+        ],
+        "pushed_at": "2026-12-12T11:33:55Z"
+      },
+      {
+        "name": "Jasper",
+        "description": "A Discord music bot powered by slash commands and YouTube search, themed after a big black Persian cat.",
+        "url": "https://github.com/sakibtamim/Jasper",
+        "stars": 5,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "discord",
+          "foss",
+          "music-bot",
+          "psl",
+          "typescript"
+        ],
+        "pushed_at": "2026-12-10T18:00:15Z"
+      },
+      {
+        "name": "oc-z490-ud-hackintosh",
+        "description": "Comet Lake Hackintosh on Gigabyte Z490 UD using OpenCore.",
+        "url": "https://github.com/kuasha420/oc-z490-ud-hackintosh",
+        "stars": 5,
+        "forks": 1,
+        "language": null,
+        "topics": [
+          "hackintosh",
+          "opencore",
+          "efi",
+          "framebuffer",
+          "z490-ud"
+        ],
+        "pushed_at": "2021-06-08T08:09:03Z"
+      },
+      {
+        "name": "purr",
+        "description": "\ud83d\udc3e Purr Universal App Engine \u2014 Smart Multi-Source Discovery & Priority Installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP)",
+        "url": "https://github.com/kuasha420/purr",
+        "stars": 3,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-12-01T11:41:04Z"
+      },
+      {
+        "name": "purrmission",
+        "description": "Discord-based multi-user approval gate with HTTP API for external services",
+        "url": "https://github.com/kuasha420/purrmission",
+        "stars": 2,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-12-01T11:39:47Z"
+      }
+    ],
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "Python"
+    ],
+    "contributions_last_90d": 4768,
+    "prs_last_90d": 234,
+    "issues_last_90d": 360,
+    "reviews_last_90d": 4,
+    "commits_last_90d": 1898,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
     "activity_score": 5.76
   },
   {
@@ -21496,17 +21496,17 @@
     "bio": "\r\nJust a guy trying to be a dev",
     "company": "Impel IT Solutions",
     "website_url": "https://www.linkedin.com/in/manjurul-hoque-rumi/",
-    "followers": 692,
+    "followers": 693,
     "following": 1427,
     "public_repos": 214,
-    "total_stars": 1934,
+    "total_stars": 1935,
     "top_repos": [
       {
         "name": "django-job-portal",
         "description": "Job portal application using Django",
         "url": "https://github.com/manjurulhoque/django-job-portal",
-        "stars": 622,
-        "forks": 277,
+        "stars": 623,
+        "forks": 278,
         "language": "Python",
         "topics": [
           "django",
@@ -21515,7 +21515,7 @@
           "django-job-portal",
           "hacktoberfest"
         ],
-        "pushed_at": "2026-12-03T09:20:35Z"
+        "pushed_at": "2026-12-13T06:33:26Z"
       },
       {
         "name": "django-social-network",
@@ -21647,20 +21647,20 @@
         "pushed_at": "2026-07-18T18:13:26Z"
       }
     ],
-    "top_language": "Python",
+    "top_language": "PHP",
     "all_languages": [
-      "Python",
-      "Go",
       "PHP",
-      "Jinja"
+      "Jinja",
+      "Go",
+      "Python"
     ],
-    "contributions_last_90d": 440,
-    "prs_last_90d": 6,
+    "contributions_last_90d": 446,
+    "prs_last_90d": 7,
     "issues_last_90d": 1,
     "reviews_last_90d": 0,
-    "commits_last_90d": 248,
-    "enriched_at": "2026-12-10T12:51:01.818996+00:00",
-    "activity_score": 5.72
+    "commits_last_90d": 252,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 5.74
   },
   {
     "github_username": "milon",
@@ -21674,13 +21674,13 @@
     "followers": 689,
     "following": 7,
     "public_repos": 53,
-    "total_stars": 1759,
+    "total_stars": 1760,
     "top_repos": [
       {
         "name": "barcode",
         "description": "Barcode Generator for PHP and Laravel",
         "url": "https://github.com/milon/barcode",
-        "stars": 1480,
+        "stars": 1481,
         "forks": 324,
         "language": "PHP",
         "topics": [
@@ -21791,19 +21791,19 @@
         "pushed_at": "2026-09-17T23:25:55Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "C++",
     "all_languages": [
+      "C++",
       "PHP",
-      "JavaScript",
-      "C++"
+      "JavaScript"
     ],
-    "contributions_last_90d": 5737,
+    "contributions_last_90d": 5764,
     "prs_last_90d": 3,
     "issues_last_90d": 2,
     "reviews_last_90d": 10,
-    "commits_last_90d": 1263,
-    "enriched_at": "2026-12-11T13:33:02.928492+00:00",
-    "activity_score": 5.71
+    "commits_last_90d": 1268,
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 5.72
   },
   {
     "github_username": "ShahrearMSf",
@@ -21929,17 +21929,17 @@
     "top_language": "PHP",
     "all_languages": [
       "PHP",
-      "JavaScript",
       "Shell",
-      "TypeScript"
+      "TypeScript",
+      "JavaScript"
     ],
-    "contributions_last_90d": 7089,
+    "contributions_last_90d": 7119,
     "prs_last_90d": 150,
     "issues_last_90d": 6,
     "reviews_last_90d": 24,
     "commits_last_90d": 808,
-    "enriched_at": "2026-12-10T12:51:01.818996+00:00",
-    "activity_score": 5.66
+    "enriched_at": "2026-12-13T11:31:52.160449+00:00",
+    "activity_score": 5.68
   },
   {
     "github_username": "mdrijoanmaruf",
@@ -26663,6 +26663,135 @@
     "activity_score": 5.16
   },
   {
+    "github_username": "iamromandev",
+    "name": "Roman",
+    "profile_url": "https://github.com/iamromandev",
+    "location": "Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1397880?u=8b9b7c06172013cddad5950f68413ccaf4b7b5db&v=4",
+    "bio": "AI & Backend Engineer \u00b7 Python \u00b7 Java \u00b7 Kotlin \u00b7 FastAPI \u00b7 LangChain \u00b7 PydanticAI",
+    "company": "",
+    "website_url": "",
+    "followers": 137,
+    "following": 73,
+    "public_repos": 26,
+    "total_stars": 3,
+    "top_repos": [
+      {
+        "name": "conf",
+        "description": "Claude Code subagents, skills and a CLAUDE.md section for a scope, spec, plan, build, review workflow",
+        "url": "https://github.com/iamromandev/conf",
+        "stars": 2,
+        "forks": 0,
+        "language": "Shell",
+        "topics": [],
+        "pushed_at": "2026-11-29T16:48:26Z"
+      },
+      {
+        "name": "anydm",
+        "description": "",
+        "url": "https://github.com/iamromandev/anydm",
+        "stars": 1,
+        "forks": 0,
+        "language": "Kotlin",
+        "topics": [],
+        "pushed_at": "2026-11-25T16:37:58Z"
+      },
+      {
+        "name": "dock",
+        "description": "",
+        "url": "https://github.com/iamromandev/dock",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-12-12T03:30:55Z"
+      },
+      {
+        "name": "agent",
+        "description": "",
+        "url": "https://github.com/iamromandev/agent",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-12-12T03:30:48Z"
+      },
+      {
+        "name": "pot",
+        "description": "",
+        "url": "https://github.com/iamromandev/pot",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-10-08T08:12:29Z"
+      },
+      {
+        "name": "trade",
+        "description": "",
+        "url": "https://github.com/iamromandev/trade",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-10-03T07:15:25Z"
+      },
+      {
+        "name": "erp",
+        "description": "",
+        "url": "https://github.com/iamromandev/erp",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-07-01T16:20:14Z"
+      },
+      {
+        "name": "template",
+        "description": "",
+        "url": "https://github.com/iamromandev/template",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-08-06T15:11:05Z"
+      },
+      {
+        "name": "tinyrag",
+        "description": "",
+        "url": "https://github.com/iamromandev/tinyrag",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-06-24T10:17:10Z"
+      },
+      {
+        "name": "tinymcp",
+        "description": "",
+        "url": "https://github.com/iamromandev/tinymcp",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-04-01T03:29:00Z"
+      }
+    ],
+    "top_language": "Kotlin",
+    "all_languages": [
+      "Kotlin",
+      "Python",
+      "Shell"
+    ],
+    "contributions_last_90d": 2422,
+    "prs_last_90d": 512,
+    "issues_last_90d": 45,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 557,
+    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
+    "activity_score": 5.15
+  },
+  {
     "github_username": "Iftu119",
     "name": "Mohammad Iftekher (Iftu) Ebne Jalal",
     "profile_url": "https://github.com/Iftu119",
@@ -26805,136 +26934,7 @@
     "reviews_last_90d": 0,
     "commits_last_90d": 33,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 5.15
-  },
-  {
-    "github_username": "iamromandev",
-    "name": "Roman",
-    "profile_url": "https://github.com/iamromandev",
-    "location": "Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/1397880?u=8b9b7c06172013cddad5950f68413ccaf4b7b5db&v=4",
-    "bio": "AI & Backend Engineer \u00b7 Python \u00b7 Java \u00b7 Kotlin \u00b7 FastAPI \u00b7 LangChain \u00b7 PydanticAI",
-    "company": "",
-    "website_url": "",
-    "followers": 137,
-    "following": 73,
-    "public_repos": 26,
-    "total_stars": 3,
-    "top_repos": [
-      {
-        "name": "conf",
-        "description": "Claude Code subagents, skills and a CLAUDE.md section for a scope, spec, plan, build, review workflow",
-        "url": "https://github.com/iamromandev/conf",
-        "stars": 2,
-        "forks": 0,
-        "language": "Shell",
-        "topics": [],
-        "pushed_at": "2026-11-29T16:48:26Z"
-      },
-      {
-        "name": "anydm",
-        "description": "",
-        "url": "https://github.com/iamromandev/anydm",
-        "stars": 1,
-        "forks": 0,
-        "language": "Kotlin",
-        "topics": [],
-        "pushed_at": "2026-11-25T16:37:58Z"
-      },
-      {
-        "name": "dock",
-        "description": "",
-        "url": "https://github.com/iamromandev/dock",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-12-12T03:30:55Z"
-      },
-      {
-        "name": "agent",
-        "description": "",
-        "url": "https://github.com/iamromandev/agent",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-12-12T03:30:48Z"
-      },
-      {
-        "name": "pot",
-        "description": "",
-        "url": "https://github.com/iamromandev/pot",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-10-08T08:12:29Z"
-      },
-      {
-        "name": "trade",
-        "description": "",
-        "url": "https://github.com/iamromandev/trade",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-10-03T07:15:25Z"
-      },
-      {
-        "name": "erp",
-        "description": "",
-        "url": "https://github.com/iamromandev/erp",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-07-01T16:20:14Z"
-      },
-      {
-        "name": "template",
-        "description": "",
-        "url": "https://github.com/iamromandev/template",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-08-06T15:11:05Z"
-      },
-      {
-        "name": "tinyrag",
-        "description": "",
-        "url": "https://github.com/iamromandev/tinyrag",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-06-24T10:17:10Z"
-      },
-      {
-        "name": "tinymcp",
-        "description": "",
-        "url": "https://github.com/iamromandev/tinymcp",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-04-01T03:29:00Z"
-      }
-    ],
-    "top_language": "Kotlin",
-    "all_languages": [
-      "Kotlin",
-      "Python",
-      "Shell"
-    ],
-    "contributions_last_90d": 2422,
-    "prs_last_90d": 512,
-    "issues_last_90d": 45,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 557,
-    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 5.15
+    "activity_score": 5.14
   },
   {
     "github_username": "codewithashim",
@@ -49494,7 +49494,7 @@
     "reviews_last_90d": 1,
     "commits_last_90d": 150,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 3.78
+    "activity_score": 3.77
   },
   {
     "github_username": "developernaimul",
@@ -83181,134 +83181,6 @@
     "activity_score": 2.76
   },
   {
-    "github_username": "adityackr",
-    "name": "Aditya Chakraborty",
-    "profile_url": "https://github.com/adityackr",
-    "location": "Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/78040114?u=7e17c007f2e9412941edabfa8e3232eabbe118f9&v=4",
-    "bio": "Frontend Developer",
-    "company": "",
-    "website_url": "",
-    "followers": 140,
-    "following": 4,
-    "public_repos": 114,
-    "total_stars": 663,
-    "top_repos": [
-      {
-        "name": "full-stack-army",
-        "description": "",
-        "url": "https://github.com/mrhm-dev/full-stack-army",
-        "stars": 652,
-        "forks": 354,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2024-11-27T15:12:50Z"
-      },
-      {
-        "name": "flowky",
-        "description": "",
-        "url": "https://github.com/adityackr/flowky",
-        "stars": 2,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-03-17T04:12:21Z"
-      },
-      {
-        "name": "discrete-mathematics",
-        "description": "",
-        "url": "https://github.com/adityackr/discrete-mathematics",
-        "stars": 2,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2022-07-28T08:50:56Z"
-      },
-      {
-        "name": "focusy",
-        "description": "**Focusy \u2014 YouTube, turned into a calm classroom.** Paste a video to split it into timestamped lessons, or import a playlist to watch like a course: custom player, progress tracking, favorites, no Shorts, comments, or recommendations. No account, no tracking \u2014 everything stays in your browser. Built with Next.js, React, TypeScript & Tailwind.",
-        "url": "https://github.com/adityackr/focusy",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-12-07T09:39:24Z"
-      },
-      {
-        "name": "kettlestitch",
-        "description": "",
-        "url": "https://github.com/adityackr/kettlestitch",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-10-02T03:54:32Z"
-      },
-      {
-        "name": "chapterly",
-        "description": "Paste a YouTube link. Chapterly splits the video by its timestamps into bite-size lessons with a course-style sidebar, trimmed playback, progress tracking, and resume \u2014 all in the browser, with no backend.",
-        "url": "https://github.com/adityackr/chapterly",
-        "stars": 1,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2026-10-15T17:32:13Z"
-      },
-      {
-        "name": "react-window-practice",
-        "description": "",
-        "url": "https://github.com/adityackr/react-window-practice",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-03-04T05:24:34Z"
-      },
-      {
-        "name": "redux-playground",
-        "description": "",
-        "url": "https://github.com/adityackr/redux-playground",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-02-23T05:29:16Z"
-      },
-      {
-        "name": "react-native-practice",
-        "description": "",
-        "url": "https://github.com/adityackr/react-native-practice",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-02-22T06:47:14Z"
-      },
-      {
-        "name": "react-reducer",
-        "description": "",
-        "url": "https://github.com/adityackr/react-reducer",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2023-02-21T15:32:39Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "TypeScript"
-    ],
-    "contributions_last_90d": 255,
-    "prs_last_90d": 14,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 204,
-    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 2.76
-  },
-  {
     "github_username": "Md-Merazul-Islam",
     "name": "Md Merazul Islam",
     "profile_url": "https://github.com/Md-Merazul-Islam",
@@ -83437,6 +83309,134 @@
     "commits_last_90d": 80,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
     "activity_score": 2.76
+  },
+  {
+    "github_username": "adityackr",
+    "name": "Aditya Chakraborty",
+    "profile_url": "https://github.com/adityackr",
+    "location": "Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/78040114?u=7e17c007f2e9412941edabfa8e3232eabbe118f9&v=4",
+    "bio": "Frontend Developer",
+    "company": "",
+    "website_url": "",
+    "followers": 140,
+    "following": 4,
+    "public_repos": 114,
+    "total_stars": 663,
+    "top_repos": [
+      {
+        "name": "full-stack-army",
+        "description": "",
+        "url": "https://github.com/mrhm-dev/full-stack-army",
+        "stars": 652,
+        "forks": 354,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2024-11-27T15:12:50Z"
+      },
+      {
+        "name": "flowky",
+        "description": "",
+        "url": "https://github.com/adityackr/flowky",
+        "stars": 2,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-03-17T04:12:21Z"
+      },
+      {
+        "name": "discrete-mathematics",
+        "description": "",
+        "url": "https://github.com/adityackr/discrete-mathematics",
+        "stars": 2,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2022-07-28T08:50:56Z"
+      },
+      {
+        "name": "focusy",
+        "description": "**Focusy \u2014 YouTube, turned into a calm classroom.** Paste a video to split it into timestamped lessons, or import a playlist to watch like a course: custom player, progress tracking, favorites, no Shorts, comments, or recommendations. No account, no tracking \u2014 everything stays in your browser. Built with Next.js, React, TypeScript & Tailwind.",
+        "url": "https://github.com/adityackr/focusy",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-12-07T09:39:24Z"
+      },
+      {
+        "name": "kettlestitch",
+        "description": "",
+        "url": "https://github.com/adityackr/kettlestitch",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-10-02T03:54:32Z"
+      },
+      {
+        "name": "chapterly",
+        "description": "Paste a YouTube link. Chapterly splits the video by its timestamps into bite-size lessons with a course-style sidebar, trimmed playback, progress tracking, and resume \u2014 all in the browser, with no backend.",
+        "url": "https://github.com/adityackr/chapterly",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2026-10-15T17:32:13Z"
+      },
+      {
+        "name": "react-window-practice",
+        "description": "",
+        "url": "https://github.com/adityackr/react-window-practice",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-03-04T05:24:34Z"
+      },
+      {
+        "name": "redux-playground",
+        "description": "",
+        "url": "https://github.com/adityackr/redux-playground",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-02-23T05:29:16Z"
+      },
+      {
+        "name": "react-native-practice",
+        "description": "",
+        "url": "https://github.com/adityackr/react-native-practice",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-02-22T06:47:14Z"
+      },
+      {
+        "name": "react-reducer",
+        "description": "",
+        "url": "https://github.com/adityackr/react-reducer",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2023-02-21T15:32:39Z"
+      }
+    ],
+    "top_language": "JavaScript",
+    "all_languages": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "contributions_last_90d": 255,
+    "prs_last_90d": 14,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 204,
+    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
+    "activity_score": 2.75
   },
   {
     "github_username": "bipulhstu",
@@ -203751,155 +203751,6 @@
     "activity_score": 1.43
   },
   {
-    "github_username": "obiPlabon",
-    "name": "Md Obidullah",
-    "profile_url": "https://github.com/obiPlabon",
-    "location": "Rangpur, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/10244644?u=4abb83bc8689f109a9e476969a59f112735e50e2&v=4",
-    "bio": "A WordPress Poet",
-    "company": "",
-    "website_url": "https://obiPlabon.com",
-    "followers": 357,
-    "following": 159,
-    "public_repos": 42,
-    "total_stars": 194,
-    "top_repos": [
-      {
-        "name": "paddle-woocommerce-3",
-        "description": "Integration of Paddle payment processor with WooCommerce 3. Original work was done by Paddle. Improvements are being done by ThemeBucket",
-        "url": "https://github.com/hasinhayder/paddle-woocommerce-3",
-        "stars": 44,
-        "forks": 22,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "woocommerce",
-          "paddle",
-          "woocommerce-payment",
-          "ecommerce"
-        ],
-        "pushed_at": "2026-01-18T06:45:19Z"
-      },
-      {
-        "name": "color-switcher",
-        "description": "Color switcher for web template demo",
-        "url": "https://github.com/obiPlabon/color-switcher",
-        "stars": 40,
-        "forks": 17,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2016-09-30T06:54:32Z"
-      },
-      {
-        "name": "reactadminator",
-        "description": "ReactAdminator is a easy to use and well design admin dashboard template for reactjs apps",
-        "url": "https://github.com/SaroarShahan/reactadminator",
-        "stars": 19,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [
-          "admin-dashboard",
-          "reactjs",
-          "javascript"
-        ],
-        "pushed_at": "2019-05-18T18:41:44Z"
-      },
-      {
-        "name": "wp-template-preview",
-        "description": "WordPress custom template preview for any post type",
-        "url": "https://github.com/obiPlabon/wp-template-preview",
-        "stars": 19,
-        "forks": 4,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "wordpress-plugin",
-          "ux"
-        ],
-        "pushed_at": "2018-04-02T15:37:18Z"
-      },
-      {
-        "name": "wp-instant-featured-image",
-        "description": "Easily add and delete post and page featured image from post or page list screen with very intuative interface",
-        "url": "https://github.com/obiPlabon/wp-instant-featured-image",
-        "stars": 17,
-        "forks": 1,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "wordpress-plugin"
-        ],
-        "pushed_at": "2018-01-24T07:20:14Z"
-      },
-      {
-        "name": "my-learning-resource",
-        "description": "",
-        "url": "https://github.com/obiPlabon/my-learning-resource",
-        "stars": 14,
-        "forks": 1,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2025-01-15T04:10:57Z"
-      },
-      {
-        "name": "wp-nonstop-smushit",
-        "description": "Disable Bulk Smush Limit of WP Smushit",
-        "url": "https://github.com/obiPlabon/wp-nonstop-smushit",
-        "stars": 12,
-        "forks": 6,
-        "language": "PHP",
-        "topics": [
-          "wordpress",
-          "wordpress-plugin"
-        ],
-        "pushed_at": "2025-10-27T12:15:27Z"
-      },
-      {
-        "name": "wc-product-template",
-        "description": "WooCommerce custom product template",
-        "url": "https://github.com/obiPlabon/wc-product-template",
-        "stars": 12,
-        "forks": 1,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2017-09-20T07:07:13Z"
-      },
-      {
-        "name": "elementor-widget-mentor",
-        "description": "Learn Elementor widget development by Elementor widget!",
-        "url": "https://github.com/obiPlabon/elementor-widget-mentor",
-        "stars": 11,
-        "forks": 8,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2019-04-26T18:20:58Z"
-      },
-      {
-        "name": "wp-lever",
-        "description": "WordPress plugin to show the open jobs listed on Lever.co",
-        "url": "https://github.com/obiPlabon/wp-lever",
-        "stars": 6,
-        "forks": 4,
-        "language": "PHP",
-        "topics": [],
-        "pushed_at": "2020-06-15T21:34:41Z"
-      }
-    ],
-    "top_language": "HTML",
-    "all_languages": [
-      "HTML",
-      "JavaScript",
-      "PHP"
-    ],
-    "contributions_last_90d": 50,
-    "prs_last_90d": 2,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 15,
-    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 1.43
-  },
-  {
     "github_username": "ATM-Sakayet-Hossain",
     "name": "ATM SAKAYET HOSSAIN",
     "profile_url": "https://github.com/ATM-Sakayet-Hossain",
@@ -204598,6 +204449,155 @@
     "commits_last_90d": 1,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
     "activity_score": 1.43
+  },
+  {
+    "github_username": "obiPlabon",
+    "name": "Md Obidullah",
+    "profile_url": "https://github.com/obiPlabon",
+    "location": "Rangpur, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/10244644?u=4abb83bc8689f109a9e476969a59f112735e50e2&v=4",
+    "bio": "A WordPress Poet",
+    "company": "",
+    "website_url": "https://obiPlabon.com",
+    "followers": 357,
+    "following": 159,
+    "public_repos": 42,
+    "total_stars": 194,
+    "top_repos": [
+      {
+        "name": "paddle-woocommerce-3",
+        "description": "Integration of Paddle payment processor with WooCommerce 3. Original work was done by Paddle. Improvements are being done by ThemeBucket",
+        "url": "https://github.com/hasinhayder/paddle-woocommerce-3",
+        "stars": 44,
+        "forks": 22,
+        "language": "PHP",
+        "topics": [
+          "wordpress",
+          "woocommerce",
+          "paddle",
+          "woocommerce-payment",
+          "ecommerce"
+        ],
+        "pushed_at": "2026-01-18T06:45:19Z"
+      },
+      {
+        "name": "color-switcher",
+        "description": "Color switcher for web template demo",
+        "url": "https://github.com/obiPlabon/color-switcher",
+        "stars": 40,
+        "forks": 17,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2016-09-30T06:54:32Z"
+      },
+      {
+        "name": "reactadminator",
+        "description": "ReactAdminator is a easy to use and well design admin dashboard template for reactjs apps",
+        "url": "https://github.com/SaroarShahan/reactadminator",
+        "stars": 19,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "admin-dashboard",
+          "reactjs",
+          "javascript"
+        ],
+        "pushed_at": "2019-05-18T18:41:44Z"
+      },
+      {
+        "name": "wp-template-preview",
+        "description": "WordPress custom template preview for any post type",
+        "url": "https://github.com/obiPlabon/wp-template-preview",
+        "stars": 19,
+        "forks": 4,
+        "language": "PHP",
+        "topics": [
+          "wordpress",
+          "wordpress-plugin",
+          "ux"
+        ],
+        "pushed_at": "2018-04-02T15:37:18Z"
+      },
+      {
+        "name": "wp-instant-featured-image",
+        "description": "Easily add and delete post and page featured image from post or page list screen with very intuative interface",
+        "url": "https://github.com/obiPlabon/wp-instant-featured-image",
+        "stars": 17,
+        "forks": 1,
+        "language": "PHP",
+        "topics": [
+          "wordpress",
+          "wordpress-plugin"
+        ],
+        "pushed_at": "2018-01-24T07:20:14Z"
+      },
+      {
+        "name": "my-learning-resource",
+        "description": "",
+        "url": "https://github.com/obiPlabon/my-learning-resource",
+        "stars": 14,
+        "forks": 1,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2025-01-15T04:10:57Z"
+      },
+      {
+        "name": "wp-nonstop-smushit",
+        "description": "Disable Bulk Smush Limit of WP Smushit",
+        "url": "https://github.com/obiPlabon/wp-nonstop-smushit",
+        "stars": 12,
+        "forks": 6,
+        "language": "PHP",
+        "topics": [
+          "wordpress",
+          "wordpress-plugin"
+        ],
+        "pushed_at": "2025-10-27T12:15:27Z"
+      },
+      {
+        "name": "wc-product-template",
+        "description": "WooCommerce custom product template",
+        "url": "https://github.com/obiPlabon/wc-product-template",
+        "stars": 12,
+        "forks": 1,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2017-09-20T07:07:13Z"
+      },
+      {
+        "name": "elementor-widget-mentor",
+        "description": "Learn Elementor widget development by Elementor widget!",
+        "url": "https://github.com/obiPlabon/elementor-widget-mentor",
+        "stars": 11,
+        "forks": 8,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2019-04-26T18:20:58Z"
+      },
+      {
+        "name": "wp-lever",
+        "description": "WordPress plugin to show the open jobs listed on Lever.co",
+        "url": "https://github.com/obiPlabon/wp-lever",
+        "stars": 6,
+        "forks": 4,
+        "language": "PHP",
+        "topics": [],
+        "pushed_at": "2020-06-15T21:34:41Z"
+      }
+    ],
+    "top_language": "HTML",
+    "all_languages": [
+      "HTML",
+      "JavaScript",
+      "PHP"
+    ],
+    "contributions_last_90d": 50,
+    "prs_last_90d": 2,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 15,
+    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
+    "activity_score": 1.42
   },
   {
     "github_username": "mostafizzfuad",
@@ -212936,170 +212936,6 @@
     "activity_score": 1.37
   },
   {
-    "github_username": "ImaginativeShohag",
-    "name": "Md. Mahmudul Hasan Shohag",
-    "profile_url": "https://github.com/ImaginativeShohag",
-    "location": "Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/1952630?v=4",
-    "bio": "Learner, Programmer, Blogger.",
-    "company": "@softzino",
-    "website_url": "https://imaginativeworld.org",
-    "followers": 191,
-    "following": 22,
-    "public_repos": 25,
-    "total_stars": 1548,
-    "top_repos": [
-      {
-        "name": "Why-Not-Compose",
-        "description": "A collection of animations, compositions, UIs using Jetpack Compose. You can say Jetpack Compose cookbook, showcase or play-ground if you want!",
-        "url": "https://github.com/ImaginativeShohag/Why-Not-Compose",
-        "stars": 737,
-        "forks": 46,
-        "language": "Kotlin",
-        "topics": [
-          "jetpack-compose",
-          "android-cookbook",
-          "android",
-          "kotlin",
-          "kotlin-android"
-        ],
-        "pushed_at": "2026-07-23T08:56:21Z"
-      },
-      {
-        "name": "Why-Not-Image-Carousel",
-        "description": "Why Not use Image Carousel if you have lots of images to show!",
-        "url": "https://github.com/ImaginativeShohag/Why-Not-Image-Carousel",
-        "stars": 484,
-        "forks": 66,
-        "language": "Kotlin",
-        "topics": [
-          "android",
-          "image-carousel",
-          "carousel-view",
-          "android-carousel",
-          "carousel"
-        ],
-        "pushed_at": "2026-12-01T10:56:21Z"
-      },
-      {
-        "name": "Oops-No-Internet",
-        "description": "Oops! No Internet! No internet dialog and snackbar for the rescue!",
-        "url": "https://github.com/ImaginativeShohag/Oops-No-Internet",
-        "stars": 204,
-        "forks": 36,
-        "language": "Kotlin",
-        "topics": [
-          "android",
-          "kotlin",
-          "nointernet",
-          "dialog",
-          "snackbar"
-        ],
-        "pushed_at": "2026-12-03T09:33:35Z"
-      },
-      {
-        "name": "Simple-MVVM",
-        "description": "A simple Android MVVM pattern example",
-        "url": "https://github.com/ImaginativeShohag/Simple-MVVM",
-        "stars": 72,
-        "forks": 13,
-        "language": "Kotlin",
-        "topics": [
-          "kotlin-android",
-          "room-persistence-library",
-          "navigation-architecture-component",
-          "retorfit",
-          "kotlin-coroutines"
-        ],
-        "pushed_at": "2024-08-21T23:33:41Z"
-      },
-      {
-        "name": "Why-Not-SwiftUI",
-        "description": "A collection of Swift, SwiftUI and iOS goodies.",
-        "url": "https://github.com/ImaginativeShohag/Why-Not-SwiftUI",
-        "stars": 39,
-        "forks": 4,
-        "language": "Swift",
-        "topics": [
-          "ios",
-          "swift",
-          "swiftui",
-          "ios-app",
-          "swiftui-demo"
-        ],
-        "pushed_at": "2026-09-26T00:23:46Z"
-      },
-      {
-        "name": "ZeroDevCleaner",
-        "description": "A native macOS app to reclaim disk space by cleaning build artifacts and developer caches.",
-        "url": "https://github.com/ImaginativeShohag/ZeroDevCleaner",
-        "stars": 5,
-        "forks": 0,
-        "language": "Swift",
-        "topics": [
-          "cleaner-app",
-          "swiftui",
-          "xcode"
-        ],
-        "pushed_at": "2025-11-28T02:23:28Z"
-      },
-      {
-        "name": "My-Portfolio",
-        "description": "Portfolio of \u2015 Md. Mahmudul Hasan Shohag",
-        "url": "https://github.com/ImaginativeShohag/My-Portfolio",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2021-07-09T21:41:38Z"
-      },
-      {
-        "name": "Oops-No-Internet-Sample",
-        "description": "Oops! No Internet! Sample (Moved to https://github.com/ImaginativeShohag/Oops-No-Internet/tree/master/sample)",
-        "url": "https://github.com/ImaginativeShohag/Oops-No-Internet-Sample",
-        "stars": 2,
-        "forks": 0,
-        "language": "Kotlin",
-        "topics": [],
-        "pushed_at": "2020-03-01T21:12:54Z"
-      },
-      {
-        "name": "NFPlus",
-        "description": "",
-        "url": "https://github.com/rakib10rr3/NFPlus",
-        "stars": 2,
-        "forks": 0,
-        "language": "Java",
-        "topics": [],
-        "pushed_at": "2019-09-16T18:19:22Z"
-      },
-      {
-        "name": "PlanZen",
-        "description": "",
-        "url": "https://github.com/Fahim-046/PlanZen",
-        "stars": 1,
-        "forks": 0,
-        "language": "Kotlin",
-        "topics": [],
-        "pushed_at": "2023-07-18T17:22:24Z"
-      }
-    ],
-    "top_language": "JavaScript",
-    "all_languages": [
-      "JavaScript",
-      "Kotlin",
-      "Java",
-      "Swift"
-    ],
-    "contributions_last_90d": 745,
-    "prs_last_90d": 4,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 105,
-    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 1.37
-  },
-  {
     "github_username": "siam397",
     "name": "Siam Ahmed",
     "profile_url": "https://github.com/siam397",
@@ -213499,6 +213335,170 @@
     "commits_last_90d": 6,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
     "activity_score": 1.37
+  },
+  {
+    "github_username": "ImaginativeShohag",
+    "name": "Md. Mahmudul Hasan Shohag",
+    "profile_url": "https://github.com/ImaginativeShohag",
+    "location": "Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1952630?v=4",
+    "bio": "Learner, Programmer, Blogger.",
+    "company": "@softzino",
+    "website_url": "https://imaginativeworld.org",
+    "followers": 191,
+    "following": 22,
+    "public_repos": 25,
+    "total_stars": 1548,
+    "top_repos": [
+      {
+        "name": "Why-Not-Compose",
+        "description": "A collection of animations, compositions, UIs using Jetpack Compose. You can say Jetpack Compose cookbook, showcase or play-ground if you want!",
+        "url": "https://github.com/ImaginativeShohag/Why-Not-Compose",
+        "stars": 737,
+        "forks": 46,
+        "language": "Kotlin",
+        "topics": [
+          "jetpack-compose",
+          "android-cookbook",
+          "android",
+          "kotlin",
+          "kotlin-android"
+        ],
+        "pushed_at": "2026-07-23T08:56:21Z"
+      },
+      {
+        "name": "Why-Not-Image-Carousel",
+        "description": "Why Not use Image Carousel if you have lots of images to show!",
+        "url": "https://github.com/ImaginativeShohag/Why-Not-Image-Carousel",
+        "stars": 484,
+        "forks": 66,
+        "language": "Kotlin",
+        "topics": [
+          "android",
+          "image-carousel",
+          "carousel-view",
+          "android-carousel",
+          "carousel"
+        ],
+        "pushed_at": "2026-12-01T10:56:21Z"
+      },
+      {
+        "name": "Oops-No-Internet",
+        "description": "Oops! No Internet! No internet dialog and snackbar for the rescue!",
+        "url": "https://github.com/ImaginativeShohag/Oops-No-Internet",
+        "stars": 204,
+        "forks": 36,
+        "language": "Kotlin",
+        "topics": [
+          "android",
+          "kotlin",
+          "nointernet",
+          "dialog",
+          "snackbar"
+        ],
+        "pushed_at": "2026-12-03T09:33:35Z"
+      },
+      {
+        "name": "Simple-MVVM",
+        "description": "A simple Android MVVM pattern example",
+        "url": "https://github.com/ImaginativeShohag/Simple-MVVM",
+        "stars": 72,
+        "forks": 13,
+        "language": "Kotlin",
+        "topics": [
+          "kotlin-android",
+          "room-persistence-library",
+          "navigation-architecture-component",
+          "retorfit",
+          "kotlin-coroutines"
+        ],
+        "pushed_at": "2024-08-21T23:33:41Z"
+      },
+      {
+        "name": "Why-Not-SwiftUI",
+        "description": "A collection of Swift, SwiftUI and iOS goodies.",
+        "url": "https://github.com/ImaginativeShohag/Why-Not-SwiftUI",
+        "stars": 39,
+        "forks": 4,
+        "language": "Swift",
+        "topics": [
+          "ios",
+          "swift",
+          "swiftui",
+          "ios-app",
+          "swiftui-demo"
+        ],
+        "pushed_at": "2026-09-26T00:23:46Z"
+      },
+      {
+        "name": "ZeroDevCleaner",
+        "description": "A native macOS app to reclaim disk space by cleaning build artifacts and developer caches.",
+        "url": "https://github.com/ImaginativeShohag/ZeroDevCleaner",
+        "stars": 5,
+        "forks": 0,
+        "language": "Swift",
+        "topics": [
+          "cleaner-app",
+          "swiftui",
+          "xcode"
+        ],
+        "pushed_at": "2025-11-28T02:23:28Z"
+      },
+      {
+        "name": "My-Portfolio",
+        "description": "Portfolio of \u2015 Md. Mahmudul Hasan Shohag",
+        "url": "https://github.com/ImaginativeShohag/My-Portfolio",
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2021-07-09T21:41:38Z"
+      },
+      {
+        "name": "Oops-No-Internet-Sample",
+        "description": "Oops! No Internet! Sample (Moved to https://github.com/ImaginativeShohag/Oops-No-Internet/tree/master/sample)",
+        "url": "https://github.com/ImaginativeShohag/Oops-No-Internet-Sample",
+        "stars": 2,
+        "forks": 0,
+        "language": "Kotlin",
+        "topics": [],
+        "pushed_at": "2020-03-01T21:12:54Z"
+      },
+      {
+        "name": "NFPlus",
+        "description": "",
+        "url": "https://github.com/rakib10rr3/NFPlus",
+        "stars": 2,
+        "forks": 0,
+        "language": "Java",
+        "topics": [],
+        "pushed_at": "2019-09-16T18:19:22Z"
+      },
+      {
+        "name": "PlanZen",
+        "description": "",
+        "url": "https://github.com/Fahim-046/PlanZen",
+        "stars": 1,
+        "forks": 0,
+        "language": "Kotlin",
+        "topics": [],
+        "pushed_at": "2023-07-18T17:22:24Z"
+      }
+    ],
+    "top_language": "JavaScript",
+    "all_languages": [
+      "JavaScript",
+      "Kotlin",
+      "Java",
+      "Swift"
+    ],
+    "contributions_last_90d": 745,
+    "prs_last_90d": 4,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 105,
+    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
+    "activity_score": 1.36
   },
   {
     "github_username": "Rakib-Hasan1",
@@ -245716,147 +245716,6 @@
     "activity_score": 1.16
   },
   {
-    "github_username": "darkprinx",
-    "name": "Abdullah Al Masud Tushar",
-    "profile_url": "https://github.com/darkprinx",
-    "location": "Dhaka Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/17289875?u=076a97fcec2e0d9bc2f141d6b9a06d36e7f6ec89&v=4",
-    "bio": "Software Engineer",
-    "company": "Cefalo",
-    "website_url": "",
-    "followers": 357,
-    "following": 5,
-    "public_repos": 15,
-    "total_stars": 3203,
-    "top_repos": [
-      {
-        "name": "break-the-ice-with-python",
-        "description": "100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways",
-        "url": "https://github.com/darkprinx/break-the-ice-with-python",
-        "stars": 3168,
-        "forks": 1497,
-        "language": "Jupyter Notebook",
-        "topics": [
-          "python",
-          "programming",
-          "learning-exercise",
-          "python-programming-exercises",
-          "practice"
-        ],
-        "pushed_at": "2026-11-22T09:07:15Z"
-      },
-      {
-        "name": "ACM-SOLUTION",
-        "description": "This folder contains my solution of Uva , LightOj and Spoj problems i have still solved.",
-        "url": "https://github.com/darkprinx/ACM-SOLUTION",
-        "stars": 9,
-        "forks": 2,
-        "language": "C++",
-        "topics": [
-          "spoj-solutions",
-          "uva-solutions",
-          "lightoj-solutions"
-        ],
-        "pushed_at": "2018-10-31T20:44:15Z"
-      },
-      {
-        "name": "darkprinx",
-        "description": "",
-        "url": "https://github.com/darkprinx/darkprinx",
-        "stars": 7,
-        "forks": 3,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-12-11T13:55:25Z"
-      },
-      {
-        "name": "Student-Academic-Performance-Level-Classification",
-        "description": "Visualization of students academic data & Classification of students level using different machine learning approaches",
-        "url": "https://github.com/darkprinx/Student-Academic-Performance-Level-Classification",
-        "stars": 7,
-        "forks": 8,
-        "language": "Jupyter Notebook",
-        "topics": [],
-        "pushed_at": "2018-08-01T22:26:51Z"
-      },
-      {
-        "name": "Home-device-control-via-IR-remote",
-        "description": "A sample project that controls household devices via an IR remote",
-        "url": "https://github.com/darkprinx/Home-device-control-via-IR-remote",
-        "stars": 4,
-        "forks": 0,
-        "language": "Arduino",
-        "topics": [],
-        "pushed_at": "2017-04-27T17:21:44Z"
-      },
-      {
-        "name": "Go-Back-N-Sliding-Window-Protocol-with-CRC32-error-detection",
-        "description": "Go-Back-N Sliding Window Protocol with CRC32 error detection",
-        "url": "https://github.com/darkprinx/Go-Back-N-Sliding-Window-Protocol-with-CRC32-error-detection",
-        "stars": 3,
-        "forks": 1,
-        "language": "C++",
-        "topics": [],
-        "pushed_at": "2017-08-09T20:29:25Z"
-      },
-      {
-        "name": "unittest_demo",
-        "description": "",
-        "url": "https://github.com/rh-mithu/unittest_demo",
-        "stars": 2,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2021-07-27T10:35:06Z"
-      },
-      {
-        "name": "celery-chat",
-        "description": "",
-        "url": "https://github.com/darkprinx/celery-chat",
-        "stars": 1,
-        "forks": 0,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2022-02-12T18:38:59Z"
-      },
-      {
-        "name": "my-node-app",
-        "description": "REST api developed to discover and improve knowledge of node.js framework, mongodb and other modern software engineering best practices",
-        "url": "https://github.com/darkprinx/my-node-app",
-        "stars": 1,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2020-11-07T15:59:43Z"
-      },
-      {
-        "name": "go-101",
-        "description": "Go-lang experiment",
-        "url": "https://github.com/darkprinx/go-101",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "pushed_at": "2018-04-02T11:34:09Z"
-      }
-    ],
-    "top_language": "Python",
-    "all_languages": [
-      "Python",
-      "Go",
-      "Jupyter Notebook",
-      "C++",
-      "Arduino"
-    ],
-    "contributions_last_90d": 32,
-    "prs_last_90d": 5,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 25,
-    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
-    "activity_score": 1.16
-  },
-  {
     "github_username": "shuaib-code",
     "name": "Mohammad Shuaib",
     "profile_url": "https://github.com/shuaib-code",
@@ -246143,6 +246002,147 @@
     "commits_last_90d": 7,
     "enriched_at": "2026-12-12T13:34:53.111631+00:00",
     "activity_score": 1.16
+  },
+  {
+    "github_username": "darkprinx",
+    "name": "Abdullah Al Masud Tushar",
+    "profile_url": "https://github.com/darkprinx",
+    "location": "Dhaka Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/17289875?u=076a97fcec2e0d9bc2f141d6b9a06d36e7f6ec89&v=4",
+    "bio": "Software Engineer",
+    "company": "Cefalo",
+    "website_url": "",
+    "followers": 357,
+    "following": 5,
+    "public_repos": 15,
+    "total_stars": 3203,
+    "top_repos": [
+      {
+        "name": "break-the-ice-with-python",
+        "description": "100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways",
+        "url": "https://github.com/darkprinx/break-the-ice-with-python",
+        "stars": 3168,
+        "forks": 1497,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "python",
+          "programming",
+          "learning-exercise",
+          "python-programming-exercises",
+          "practice"
+        ],
+        "pushed_at": "2026-11-22T09:07:15Z"
+      },
+      {
+        "name": "ACM-SOLUTION",
+        "description": "This folder contains my solution of Uva , LightOj and Spoj problems i have still solved.",
+        "url": "https://github.com/darkprinx/ACM-SOLUTION",
+        "stars": 9,
+        "forks": 2,
+        "language": "C++",
+        "topics": [
+          "spoj-solutions",
+          "uva-solutions",
+          "lightoj-solutions"
+        ],
+        "pushed_at": "2018-10-31T20:44:15Z"
+      },
+      {
+        "name": "darkprinx",
+        "description": "",
+        "url": "https://github.com/darkprinx/darkprinx",
+        "stars": 7,
+        "forks": 3,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-12-11T13:55:25Z"
+      },
+      {
+        "name": "Student-Academic-Performance-Level-Classification",
+        "description": "Visualization of students academic data & Classification of students level using different machine learning approaches",
+        "url": "https://github.com/darkprinx/Student-Academic-Performance-Level-Classification",
+        "stars": 7,
+        "forks": 8,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "pushed_at": "2018-08-01T22:26:51Z"
+      },
+      {
+        "name": "Home-device-control-via-IR-remote",
+        "description": "A sample project that controls household devices via an IR remote",
+        "url": "https://github.com/darkprinx/Home-device-control-via-IR-remote",
+        "stars": 4,
+        "forks": 0,
+        "language": "Arduino",
+        "topics": [],
+        "pushed_at": "2017-04-27T17:21:44Z"
+      },
+      {
+        "name": "Go-Back-N-Sliding-Window-Protocol-with-CRC32-error-detection",
+        "description": "Go-Back-N Sliding Window Protocol with CRC32 error detection",
+        "url": "https://github.com/darkprinx/Go-Back-N-Sliding-Window-Protocol-with-CRC32-error-detection",
+        "stars": 3,
+        "forks": 1,
+        "language": "C++",
+        "topics": [],
+        "pushed_at": "2017-08-09T20:29:25Z"
+      },
+      {
+        "name": "unittest_demo",
+        "description": "",
+        "url": "https://github.com/rh-mithu/unittest_demo",
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2021-07-27T10:35:06Z"
+      },
+      {
+        "name": "celery-chat",
+        "description": "",
+        "url": "https://github.com/darkprinx/celery-chat",
+        "stars": 1,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2022-02-12T18:38:59Z"
+      },
+      {
+        "name": "my-node-app",
+        "description": "REST api developed to discover and improve knowledge of node.js framework, mongodb and other modern software engineering best practices",
+        "url": "https://github.com/darkprinx/my-node-app",
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2020-11-07T15:59:43Z"
+      },
+      {
+        "name": "go-101",
+        "description": "Go-lang experiment",
+        "url": "https://github.com/darkprinx/go-101",
+        "stars": 1,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "pushed_at": "2018-04-02T11:34:09Z"
+      }
+    ],
+    "top_language": "Python",
+    "all_languages": [
+      "Python",
+      "Go",
+      "Jupyter Notebook",
+      "C++",
+      "Arduino"
+    ],
+    "contributions_last_90d": 32,
+    "prs_last_90d": 5,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 25,
+    "enriched_at": "2026-12-12T13:34:53.111631+00:00",
+    "activity_score": 1.15
   },
   {
     "github_username": "mazhar75",
