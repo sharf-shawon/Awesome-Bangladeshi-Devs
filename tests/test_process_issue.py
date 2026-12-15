@@ -197,3 +197,13 @@ def test_remove_developer_self_removal_unchecked_needs_review(mock_env, capsys):
 
         users = json.loads((mock_env / "data/users.json").read_text())
         assert len(users) == 1
+
+
+def test_add_developer_blocked_dict_format_removed_users(mock_env, capsys):
+    removed = {"testuser": {"github_username": "testuser"}}
+    (mock_env / "data" / "removed_users.json").write_text(json.dumps(removed))
+    issue_body = "github_username: testuser\nlocation: Dhaka, Bangladesh\n"
+    with patch.dict(os.environ, {"ISSUE_BODY": issue_body, "ISSUE_LABELS": "add-developer", "ISSUE_TITLE": "[ADD] @testuser"}):
+        main()
+    out = capsys.readouterr().out
+    assert "BLOCKED" in out
