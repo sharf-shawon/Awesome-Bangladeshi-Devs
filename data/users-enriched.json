@@ -683,7 +683,7 @@
     "followers": 620,
     "following": 1,
     "public_repos": 30,
-    "total_stars": 432,
+    "total_stars": 433,
     "top_repos": [
       {
         "name": "Fueling-Ambitions-Via-Book-Discoveries",
@@ -737,7 +737,7 @@
         "name": "ARES",
         "description": "The world's most advanced AI-powered research paper creation framework \u2014 built for the top 0.0001%",
         "url": "https://github.com/AdilShamim8/ARES",
-        "stars": 11,
+        "stars": 12,
         "forks": 0,
         "language": "HTML",
         "topics": [
@@ -747,7 +747,7 @@
           "research-paper",
           "research-project"
         ],
-        "pushed_at": "2026-12-16T07:21:12Z"
+        "pushed_at": "2026-12-17T12:09:33Z"
       },
       {
         "name": "Artificial-Intelligence-Research-and-Development-Projects",
@@ -828,11 +828,11 @@
         "pushed_at": "2026-06-07T22:34:50Z"
       }
     ],
-    "top_language": "Java",
+    "top_language": "Python",
     "all_languages": [
-      "Java",
-      "HTML",
       "Python",
+      "HTML",
+      "Java",
       "Jupyter Notebook"
     ],
     "contributions_last_90d": 40237,
@@ -840,7 +840,7 @@
     "issues_last_90d": 2,
     "reviews_last_90d": 0,
     "commits_last_90d": 27553,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
     "activity_score": 28.99
   },
   {
@@ -1904,7 +1904,7 @@
         "forks": 0,
         "language": "Python",
         "topics": [],
-        "pushed_at": "2026-12-14T07:00:30Z"
+        "pushed_at": "2026-12-17T12:28:43Z"
       },
       {
         "name": "business-brain-web",
@@ -1987,22 +1987,22 @@
         "pushed_at": "2023-07-20T18:43:27Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "HTML",
     "all_languages": [
-      "TypeScript",
-      "Python",
       "HTML",
-      "JavaScript",
+      "Python",
+      "TypeScript",
       "MDX",
+      "JavaScript",
       "PHP"
     ],
-    "contributions_last_90d": 27857,
+    "contributions_last_90d": 27809,
     "prs_last_90d": 94,
     "issues_last_90d": 277,
     "reviews_last_90d": 0,
     "commits_last_90d": 393,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 16.75
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 16.73
   },
   {
     "github_username": "santoshakil",
@@ -2189,7 +2189,7 @@
           "wordpress-plugin",
           "wordpress-development"
         ],
-        "pushed_at": "2026-12-15T08:51:07Z"
+        "pushed_at": "2026-12-17T13:35:04Z"
       },
       {
         "name": "JARVIS-Mission-Control-OpenClaw",
@@ -2235,7 +2235,7 @@
         "forks": 11,
         "language": "PHP",
         "topics": [],
-        "pushed_at": "2026-12-15T14:02:30Z"
+        "pushed_at": "2026-12-17T13:44:27Z"
       },
       {
         "name": "xCloud-Docker-Deploy-Skill",
@@ -2279,20 +2279,20 @@
         "pushed_at": "2023-03-06T17:22:44Z"
       }
     ],
-    "top_language": "Python",
+    "top_language": "Dockerfile",
     "all_languages": [
-      "Python",
-      "PHP",
+      "Dockerfile",
       "JavaScript",
-      "Dockerfile"
+      "Python",
+      "PHP"
     ],
-    "contributions_last_90d": 16592,
+    "contributions_last_90d": 16632,
     "prs_last_90d": 209,
     "issues_last_90d": 5189,
     "reviews_last_90d": 2,
     "commits_last_90d": 609,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 16.41
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 16.43
   },
   {
     "github_username": "developerjillur",
@@ -3184,21 +3184,21 @@
         "pushed_at": "2024-09-16T18:23:38Z"
       }
     ],
-    "top_language": "Dockerfile",
+    "top_language": "HTML",
     "all_languages": [
+      "HTML",
       "Dockerfile",
       "TypeScript",
-      "HTML",
-      "JavaScript",
-      "Swift"
+      "Swift",
+      "JavaScript"
     ],
-    "contributions_last_90d": 23395,
+    "contributions_last_90d": 23518,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 166,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 14.8
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 14.87
   },
   {
     "github_username": "noruzzamans",
@@ -3219,7 +3219,7 @@
         "description": "Modern WordPress Gutenberg slider & carousel blocks with Swiper.js & Headless API. \ud83c\udfa8 Storybook: https://noruzzamans.github.io/gslider-blocks/",
         "url": "https://github.com/noruzzamans/gslider-blocks",
         "stars": 14,
-        "forks": 31,
+        "forks": 30,
         "language": "JavaScript",
         "topics": [
           "carousel",
@@ -3285,7 +3285,7 @@
           "jamstack",
           "laravel"
         ],
-        "pushed_at": "2026-11-30T16:01:08Z"
+        "pushed_at": "2026-12-17T04:16:06Z"
       },
       {
         "name": "post-grid-block",
@@ -3338,19 +3338,19 @@
         "pushed_at": "2022-12-15T03:52:51Z"
       }
     ],
-    "top_language": "JavaScript",
+    "top_language": "Shell",
     "all_languages": [
-      "JavaScript",
       "Shell",
+      "JavaScript",
       "PHP"
     ],
-    "contributions_last_90d": 8603,
-    "prs_last_90d": 1010,
+    "contributions_last_90d": 8646,
+    "prs_last_90d": 1013,
     "issues_last_90d": 600,
-    "reviews_last_90d": 313,
-    "commits_last_90d": 3626,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 14.78
+    "reviews_last_90d": 321,
+    "commits_last_90d": 3635,
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 14.85
   },
   {
     "github_username": "mdrifat05",
@@ -3490,17 +3490,17 @@
     "bio": "Software Developer",
     "company": "codewithsadee",
     "website_url": "",
-    "followers": 7080,
+    "followers": 7083,
     "following": 28,
     "public_repos": 133,
-    "total_stars": 12595,
+    "total_stars": 12600,
     "top_repos": [
       {
         "name": "vcard-personal-portfolio",
         "description": "vCard is a fully responsive personal portfolio website, responsive for all devices.",
         "url": "https://github.com/codewithsadee/vcard-personal-portfolio",
-        "stars": 8188,
-        "forks": 4508,
+        "stars": 8193,
+        "forks": 4506,
         "language": "HTML",
         "topics": [
           "personal-website",
@@ -3629,18 +3629,18 @@
         "pushed_at": "2023-11-05T22:40:30Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "CSS",
     "all_languages": [
-      "HTML",
-      "CSS"
+      "CSS",
+      "HTML"
     ],
     "contributions_last_90d": 420,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 4,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 14.7
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 14.71
   },
   {
     "github_username": "learnwithsumit",
@@ -3651,10 +3651,10 @@
     "bio": "\"Learn with Sumit\" is all about teaching web development skills and techniques in an efficient and practical manner.",
     "company": "Learn with Sumit",
     "website_url": "https://sumitsaha.me",
-    "followers": 7600,
+    "followers": 7601,
     "following": 2,
     "public_repos": 93,
-    "total_stars": 1920,
+    "total_stars": 1919,
     "top_repos": [
       {
         "name": "think-in-a-react-way",
@@ -3680,7 +3680,7 @@
         "name": "nodejs-basic-bangla",
         "description": "This repository contains necessary codes and resources that I discuss in my Node.js Tutorial series at Youtube. Playlist link: https://www.youtube.com/watch?v=WC-g0JtEIwM&list=PLHiZ4m8vCp9PHnOIT7gd30PCBoYCpGoQM",
         "url": "https://github.com/learnwithsumit/nodejs-basic-bangla",
-        "stars": 324,
+        "stars": 323,
         "forks": 200,
         "language": "JavaScript",
         "topics": [],
@@ -3763,17 +3763,17 @@
         "pushed_at": "2021-05-14T15:06:33Z"
       }
     ],
-    "top_language": "HTML",
+    "top_language": "JavaScript",
     "all_languages": [
-      "HTML",
-      "JavaScript"
+      "JavaScript",
+      "HTML"
     ],
     "contributions_last_90d": 802,
     "prs_last_90d": 0,
     "issues_last_90d": 0,
     "reviews_last_90d": 0,
     "commits_last_90d": 34,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
     "activity_score": 14.06
   },
   {
@@ -3785,16 +3785,16 @@
     "bio": "Full Stack Tech Lead | I build products and help engineers ship them. TypeScript, Go, Node.js, Python, PostgreSQL. 10+ years.",
     "company": "",
     "website_url": "https://nadimtuhin.com",
-    "followers": 176,
+    "followers": 177,
     "following": 68,
     "public_repos": 142,
-    "total_stars": 1225,
+    "total_stars": 1227,
     "top_repos": [
       {
         "name": "claude-token-optimizer",
         "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small.",
         "url": "https://github.com/nadimtuhin/claude-token-optimizer",
-        "stars": 684,
+        "stars": 686,
         "forks": 93,
         "language": "JavaScript",
         "topics": [
@@ -3827,7 +3827,7 @@
         "description": "Database schema designer for Laravel & Lumen",
         "url": "https://github.com/Agontuk/schema-designer",
         "stars": 122,
-        "forks": 52,
+        "forks": 51,
         "language": "JavaScript",
         "topics": [
           "database",
@@ -3941,19 +3941,19 @@
         "pushed_at": "2026-11-24T17:48:16Z"
       }
     ],
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
+      "JavaScript",
       "TypeScript",
-      "JavaScript"
+      "PHP"
     ],
-    "contributions_last_90d": 16146,
-    "prs_last_90d": 227,
+    "contributions_last_90d": 16283,
+    "prs_last_90d": 228,
     "issues_last_90d": 168,
     "reviews_last_90d": 2,
     "commits_last_90d": 2145,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 13.98
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 14.06
   },
   {
     "github_username": "sadekur",
@@ -7078,6 +7078,173 @@
     "activity_score": 9.84
   },
   {
+    "github_username": "anisAronno",
+    "name": "Anichur Rahaman",
+    "profile_url": "https://github.com/anisAronno",
+    "location": "Dhaka",
+    "avatar_url": "https://avatars.githubusercontent.com/u/38912435?v=4",
+    "bio": "Senior Software Engineer at Brain Station 23",
+    "company": "Brain Station 23",
+    "website_url": "https://anichur.com",
+    "followers": 44,
+    "following": 55,
+    "public_repos": 131,
+    "total_stars": 61,
+    "top_repos": [
+      {
+        "name": "multipurpose-admin-panel-boilerplate",
+        "description": "A modern monolithic PWA admin panel boilerplate using Laravel, Vue.js, Vite, Inertia.js, Tailwind CSS, and TypeScript with SSR support.",
+        "url": "https://github.com/anisAronno/multipurpose-admin-panel-boilerplate",
+        "stars": 31,
+        "forks": 5,
+        "language": "PHP",
+        "topics": [
+          "laravel",
+          "inertia",
+          "tailwind",
+          "typescript",
+          "vite"
+        ],
+        "pushed_at": "2024-01-30T05:49:10Z"
+      },
+      {
+        "name": "laravel-starter",
+        "description": " The Laravel 11 Starter Project offers a streamlined setup with essential packages, role-based CRUD, API authentication, media management, and Docker support for rapid application development and deployment.",
+        "url": "https://github.com/anisAronno/laravel-starter",
+        "stars": 16,
+        "forks": 6,
+        "language": "Blade",
+        "topics": [
+          "admin-panel",
+          "laravel",
+          "php8",
+          "starter-kit",
+          "tailwindcss"
+        ],
+        "pushed_at": "2024-10-17T11:28:49Z"
+      },
+      {
+        "name": "Laravel-Media-Helper",
+        "description": "Laravel Media  Helper Package",
+        "url": "https://github.com/anisAronno/Laravel-Media-Helper",
+        "stars": 4,
+        "forks": 0,
+        "language": "PHP",
+        "topics": [
+          "file",
+          "filesystem",
+          "gallery",
+          "laravel",
+          "media"
+        ],
+        "pushed_at": "2024-04-18T05:26:46Z"
+      },
+      {
+        "name": "easy-up-seba",
+        "description": "",
+        "url": "https://github.com/md-nobir-hasan/easy-up-seba",
+        "stars": 3,
+        "forks": 0,
+        "language": "Vue",
+        "topics": [],
+        "pushed_at": "2023-06-11T15:49:23Z"
+      },
+      {
+        "name": "admintoolkit-laravel",
+        "description": "Laravel admin panel with admintoolkit-html ",
+        "url": "https://github.com/anisAronno/admintoolkit-laravel",
+        "stars": 2,
+        "forks": 4,
+        "language": "Blade",
+        "topics": [
+          "admin-dashboard",
+          "admin-panel",
+          "blade",
+          "boilerplates",
+          "dashboard"
+        ],
+        "pushed_at": "2024-01-06T21:10:39Z"
+      },
+      {
+        "name": "bd-tax-calculator",
+        "description": "\ud83c\udde7\ud83c\udde9 A simple, responsive income tax calculator for individuals in Bangladesh \u2014 built with Vue 3, Tailwind CSS, and Vite. Calculates tax, savings, and rebates based on the latest NBR rules.",
+        "url": "https://github.com/anisAronno/bd-tax-calculator",
+        "stars": 1,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "tax-calculator",
+          "calculator",
+          "financial-tools",
+          "income-tax",
+          "income-tax-calculator"
+        ],
+        "pushed_at": "2025-06-19T06:58:23Z"
+      },
+      {
+        "name": "node-and-vue-fullstack-boilerplate",
+        "description": "A Node.js and Vue.js fullstack framework featuring Vite and Tailwind CSS for modern web development. Streamlined setup for efficient frontend and backend integration.",
+        "url": "https://github.com/anisAronno/node-and-vue-fullstack-boilerplate",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "node",
+          "vite",
+          "vuejs",
+          "express",
+          "pinia"
+        ],
+        "pushed_at": "2023-03-14T08:43:26Z"
+      },
+      {
+        "name": "web-design-batch-2021",
+        "description": "",
+        "url": "https://github.com/anisAronno/web-design-batch-2021",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2021-11-28T16:41:13Z"
+      },
+      {
+        "name": "web-design-batch-2015",
+        "description": "",
+        "url": "https://github.com/anisAronno/web-design-batch-2015",
+        "stars": 1,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [],
+        "pushed_at": "2021-06-19T15:51:00Z"
+      },
+      {
+        "name": "ecom",
+        "description": "Single Ecommerce",
+        "url": "https://github.com/anisAronno/ecom",
+        "stars": 1,
+        "forks": 0,
+        "language": "Blade",
+        "topics": [],
+        "pushed_at": "2021-01-30T12:26:02Z"
+      }
+    ],
+    "top_language": "HTML",
+    "all_languages": [
+      "HTML",
+      "Vue",
+      "Blade",
+      "JavaScript",
+      "PHP"
+    ],
+    "contributions_last_90d": 12699,
+    "prs_last_90d": 0,
+    "issues_last_90d": 0,
+    "reviews_last_90d": 0,
+    "commits_last_90d": 30,
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 9.7
+  },
+  {
     "github_username": "imranhsayed",
     "name": "Imran Sayed",
     "profile_url": "https://github.com/imranhsayed",
@@ -7390,6 +7557,163 @@
     "activity_score": 9.32
   },
   {
+    "github_username": "TriptoAfsin",
+    "name": "Afshin Nahian Tripto",
+    "profile_url": "https://github.com/TriptoAfsin",
+    "location": "Dhaka, Bangladesh",
+    "avatar_url": "https://avatars.githubusercontent.com/u/10533912?u=edc35b1d510c1c7ed2dd0c5994692811ee967def&v=4",
+    "bio": "Enthusiast | Learner | Optimistic ",
+    "company": "REDQ",
+    "website_url": "https://triptex.me/",
+    "followers": 95,
+    "following": 117,
+    "public_repos": 113,
+    "total_stars": 193,
+    "top_repos": [
+      {
+        "name": "plugged",
+        "description": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A fast, native hardware inspector in Rust + GPUI: USB, PCIe, NVMe, RAM, Bluetooth, displays.",
+        "url": "https://github.com/TriptoAfsin/plugged",
+        "stars": 108,
+        "forks": 2,
+        "language": "Rust",
+        "topics": [
+          "bluetooth",
+          "cross-platform",
+          "desktop-app",
+          "device-manager",
+          "diagnostics"
+        ],
+        "pushed_at": "2026-12-07T05:54:39Z"
+      },
+      {
+        "name": "md-viewer-pwa",
+        "description": "A sleek, lightweight Progressive Web App for viewing Markdown files on any device",
+        "url": "https://github.com/TriptoAfsin/md-viewer-pwa",
+        "stars": 23,
+        "forks": 3,
+        "language": "TypeScript",
+        "topics": [
+          "markdown",
+          "offline",
+          "pwa",
+          "react",
+          "vite"
+        ],
+        "pushed_at": "2026-11-13T20:12:45Z"
+      },
+      {
+        "name": "notebot-engine-v1",
+        "description": "This is a messenger chatbot made for BUTEX(Bangladesh University of Textiles) to deliver study materials 24x7",
+        "url": "https://github.com/TriptoAfsin/notebot-engine-v1",
+        "stars": 23,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "nodejs",
+          "bot",
+          "mesenger"
+        ],
+        "pushed_at": "2026-12-17T17:33:44Z"
+      },
+      {
+        "name": "shape-shifter",
+        "description": "Shape Shifting Softwares",
+        "url": "https://github.com/TriptoAfsin/shape-shifter",
+        "stars": 12,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "pushed_at": "2026-10-10T10:05:01Z"
+      },
+      {
+        "name": "dev-cleaner",
+        "description": "Reclaim disk and memory from developer caches, build folders, AI models, processes and ports.",
+        "url": "https://github.com/TriptoAfsin/dev-cleaner",
+        "stars": 6,
+        "forks": 1,
+        "language": "Rust",
+        "topics": [
+          "cleaner",
+          "developer-tools",
+          "linux",
+          "macos",
+          "utilities"
+        ],
+        "pushed_at": "2026-12-07T05:54:41Z"
+      },
+      {
+        "name": "ts-stats",
+        "description": "Helpful utility functions for basic statistical operations",
+        "url": "https://github.com/TriptoAfsin/ts-stats",
+        "stars": 6,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "pushed_at": "2024-02-24T09:01:12Z"
+      },
+      {
+        "name": "simple-messenger-blocks",
+        "description": "This npm package generates common messenger chatbot blocks(buttons, texts, images, cards, grouped button containers) for Node JS",
+        "url": "https://github.com/TriptoAfsin/simple-messenger-blocks",
+        "stars": 6,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "messenger-platform",
+          "nodejs",
+          "chatbot",
+          "messenger-chatbots"
+        ],
+        "pushed_at": "2023-07-13T10:59:29Z"
+      },
+      {
+        "name": "chonkie-pdf",
+        "description": "A powerful Python cli tool for splitting large PDF files into smaller chunks",
+        "url": "https://github.com/TriptoAfsin/chonkie-pdf",
+        "stars": 3,
+        "forks": 1,
+        "language": "Python",
+        "topics": [],
+        "pushed_at": "2026-11-13T20:13:00Z"
+      },
+      {
+        "name": "is-it-dash",
+        "description": "",
+        "url": "https://github.com/TriptoAfsin/is-it-dash",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2021-08-21T10:06:27Z"
+      },
+      {
+        "name": "simple-random-stuff",
+        "description": "",
+        "url": "https://github.com/TriptoAfsin/simple-random-stuff",
+        "stars": 3,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "pushed_at": "2021-08-21T10:23:18Z"
+      }
+    ],
+    "top_language": "Rust",
+    "all_languages": [
+      "Rust",
+      "JavaScript",
+      "Python",
+      "TypeScript"
+    ],
+    "contributions_last_90d": 10139,
+    "prs_last_90d": 167,
+    "issues_last_90d": 10,
+    "reviews_last_90d": 3,
+    "commits_last_90d": 1771,
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 9.3
+  },
+  {
     "github_username": "swadhinbiswas",
     "name": "Swadhin Biswas",
     "profile_url": "https://github.com/swadhinbiswas",
@@ -7569,163 +7893,6 @@
     "activity_score": 9.27
   },
   {
-    "github_username": "TriptoAfsin",
-    "name": "Afshin Nahian Tripto",
-    "profile_url": "https://github.com/TriptoAfsin",
-    "location": "Dhaka, Bangladesh",
-    "avatar_url": "https://avatars.githubusercontent.com/u/10533912?u=edc35b1d510c1c7ed2dd0c5994692811ee967def&v=4",
-    "bio": "Enthusiast | Learner | Optimistic ",
-    "company": "REDQ",
-    "website_url": "https://triptex.me/",
-    "followers": 96,
-    "following": 117,
-    "public_repos": 113,
-    "total_stars": 192,
-    "top_repos": [
-      {
-        "name": "plugged",
-        "description": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A fast, native hardware inspector in Rust + GPUI: USB, PCIe, NVMe, RAM, Bluetooth, displays.",
-        "url": "https://github.com/TriptoAfsin/plugged",
-        "stars": 107,
-        "forks": 1,
-        "language": "Rust",
-        "topics": [
-          "bluetooth",
-          "cross-platform",
-          "desktop-app",
-          "device-manager",
-          "diagnostics"
-        ],
-        "pushed_at": "2026-12-07T05:54:39Z"
-      },
-      {
-        "name": "md-viewer-pwa",
-        "description": "A sleek, lightweight Progressive Web App for viewing Markdown files on any device",
-        "url": "https://github.com/TriptoAfsin/md-viewer-pwa",
-        "stars": 23,
-        "forks": 3,
-        "language": "TypeScript",
-        "topics": [
-          "markdown",
-          "offline",
-          "pwa",
-          "react",
-          "vite"
-        ],
-        "pushed_at": "2026-11-13T20:12:45Z"
-      },
-      {
-        "name": "notebot-engine-v1",
-        "description": "This is a messenger chatbot made for BUTEX(Bangladesh University of Textiles) to deliver study materials 24x7",
-        "url": "https://github.com/TriptoAfsin/notebot-engine-v1",
-        "stars": 23,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "nodejs",
-          "bot",
-          "mesenger"
-        ],
-        "pushed_at": "2026-12-15T05:12:12Z"
-      },
-      {
-        "name": "shape-shifter",
-        "description": "Shape Shifting Softwares",
-        "url": "https://github.com/TriptoAfsin/shape-shifter",
-        "stars": 12,
-        "forks": 0,
-        "language": null,
-        "topics": [],
-        "pushed_at": "2026-10-10T10:05:01Z"
-      },
-      {
-        "name": "dev-cleaner",
-        "description": "Reclaim disk and memory from developer caches, build folders, AI models, processes and ports.",
-        "url": "https://github.com/TriptoAfsin/dev-cleaner",
-        "stars": 6,
-        "forks": 0,
-        "language": "Rust",
-        "topics": [
-          "cleaner",
-          "developer-tools",
-          "linux",
-          "macos",
-          "utilities"
-        ],
-        "pushed_at": "2026-12-07T05:54:41Z"
-      },
-      {
-        "name": "ts-stats",
-        "description": "Helpful utility functions for basic statistical operations",
-        "url": "https://github.com/TriptoAfsin/ts-stats",
-        "stars": 6,
-        "forks": 0,
-        "language": "TypeScript",
-        "topics": [],
-        "pushed_at": "2024-02-24T09:01:12Z"
-      },
-      {
-        "name": "simple-messenger-blocks",
-        "description": "This npm package generates common messenger chatbot blocks(buttons, texts, images, cards, grouped button containers) for Node JS",
-        "url": "https://github.com/TriptoAfsin/simple-messenger-blocks",
-        "stars": 6,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "messenger-platform",
-          "nodejs",
-          "chatbot",
-          "messenger-chatbots"
-        ],
-        "pushed_at": "2023-07-13T10:59:29Z"
-      },
-      {
-        "name": "chonkie-pdf",
-        "description": "A powerful Python cli tool for splitting large PDF files into smaller chunks",
-        "url": "https://github.com/TriptoAfsin/chonkie-pdf",
-        "stars": 3,
-        "forks": 1,
-        "language": "Python",
-        "topics": [],
-        "pushed_at": "2026-11-13T20:13:00Z"
-      },
-      {
-        "name": "is-it-dash",
-        "description": "",
-        "url": "https://github.com/TriptoAfsin/is-it-dash",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2021-08-21T10:06:27Z"
-      },
-      {
-        "name": "simple-random-stuff",
-        "description": "",
-        "url": "https://github.com/TriptoAfsin/simple-random-stuff",
-        "stars": 3,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "pushed_at": "2021-08-21T10:23:18Z"
-      }
-    ],
-    "top_language": "Rust",
-    "all_languages": [
-      "Rust",
-      "TypeScript",
-      "JavaScript",
-      "Python"
-    ],
-    "contributions_last_90d": 10055,
-    "prs_last_90d": 166,
-    "issues_last_90d": 10,
-    "reviews_last_90d": 3,
-    "commits_last_90d": 1757,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 9.25
-  },
-  {
     "github_username": "beyourahi",
     "name": "Rahi Khan",
     "profile_url": "https://github.com/beyourahi",
@@ -7875,18 +8042,18 @@
     "top_language": "HTML",
     "all_languages": [
       "HTML",
-      "TypeScript",
       "Svelte",
-      "JavaScript",
-      "Shell"
+      "Shell",
+      "TypeScript",
+      "JavaScript"
     ],
-    "contributions_last_90d": 12491,
+    "contributions_last_90d": 12521,
     "prs_last_90d": 225,
     "issues_last_90d": 4,
     "reviews_last_90d": 0,
     "commits_last_90d": 1709,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 9.21
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 9.23
   },
   {
     "github_username": "pronob1010",
@@ -8024,19 +8191,19 @@
         "pushed_at": "2026-08-10T05:36:50Z"
       }
     ],
-    "top_language": "Python",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Python",
       "JavaScript",
+      "Python",
       "CSS"
     ],
-    "contributions_last_90d": 13013,
+    "contributions_last_90d": 13098,
     "prs_last_90d": 78,
     "issues_last_90d": 0,
     "reviews_last_90d": 13,
-    "commits_last_90d": 684,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 9.16
+    "commits_last_90d": 685,
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 9.21
   },
   {
     "github_username": "wasi-master",
@@ -8047,17 +8214,17 @@
     "bio": "Passionate Python developer and open source contributor from Bangladesh. I also indulge in Web Development and love the Terminal",
     "company": "Student",
     "website_url": "https://wasi-master.github.io",
-    "followers": 262,
+    "followers": 264,
     "following": 17,
     "public_repos": 62,
-    "total_stars": 6608,
+    "total_stars": 6636,
     "top_repos": [
       {
         "name": "13ft",
         "description": "My own custom 12ft.io replacement",
         "url": "https://github.com/wasi-master/13ft",
-        "stars": 4789,
-        "forks": 262,
+        "stars": 4793,
+        "forks": 263,
         "language": "Python",
         "topics": [
           "paywall-blocker",
@@ -8072,8 +8239,8 @@
         "name": "wmkeyboard",
         "description": "A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.",
         "url": "https://github.com/wasi-master/wmkeyboard",
-        "stars": 1304,
-        "forks": 91,
+        "stars": 1327,
+        "forks": 95,
         "language": "Kotlin",
         "topics": [
           "android",
@@ -8082,7 +8249,7 @@
           "input-method",
           "jetpack-compose"
         ],
-        "pushed_at": "2026-12-15T05:16:23Z"
+        "pushed_at": "2026-12-17T16:29:57Z"
       },
       {
         "name": "fastero",
@@ -8130,8 +8297,8 @@
         "name": "wmkeyboard-addon-repository",
         "description": "Sample addon repository for WM Keyboard \u2014 themes, layouts, dictionaries, snippets, stickers, icon packs, fonts and key sounds. Fork it to make your own.",
         "url": "https://github.com/wasi-master/wmkeyboard-addon-repository",
-        "stars": 29,
-        "forks": 5,
+        "stars": 30,
+        "forks": 6,
         "language": "Python",
         "topics": [],
         "pushed_at": "2026-12-07T15:13:58Z"
@@ -8198,186 +8365,19 @@
         "pushed_at": "2024-01-27T06:29:35Z"
       }
     ],
-    "top_language": "Python",
+    "top_language": "Kotlin",
     "all_languages": [
-      "Python",
       "Kotlin",
+      "Python",
       "CSS"
     ],
-    "contributions_last_90d": 9250,
+    "contributions_last_90d": 9298,
     "prs_last_90d": 8,
     "issues_last_90d": 63,
     "reviews_last_90d": 3,
-    "commits_last_90d": 8809,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 9.02
-  },
-  {
-    "github_username": "anisAronno",
-    "name": "Anichur Rahaman",
-    "profile_url": "https://github.com/anisAronno",
-    "location": "Dhaka",
-    "avatar_url": "https://avatars.githubusercontent.com/u/38912435?v=4",
-    "bio": "Senior Software Engineer at Brain Station 23",
-    "company": "Brain Station 23",
-    "website_url": "https://anichur.com",
-    "followers": 44,
-    "following": 55,
-    "public_repos": 131,
-    "total_stars": 61,
-    "top_repos": [
-      {
-        "name": "multipurpose-admin-panel-boilerplate",
-        "description": "A modern monolithic PWA admin panel boilerplate using Laravel, Vue.js, Vite, Inertia.js, Tailwind CSS, and TypeScript with SSR support.",
-        "url": "https://github.com/anisAronno/multipurpose-admin-panel-boilerplate",
-        "stars": 31,
-        "forks": 5,
-        "language": "PHP",
-        "topics": [
-          "laravel",
-          "inertia",
-          "tailwind",
-          "typescript",
-          "vite"
-        ],
-        "pushed_at": "2024-01-30T05:49:10Z"
-      },
-      {
-        "name": "laravel-starter",
-        "description": " The Laravel 11 Starter Project offers a streamlined setup with essential packages, role-based CRUD, API authentication, media management, and Docker support for rapid application development and deployment.",
-        "url": "https://github.com/anisAronno/laravel-starter",
-        "stars": 16,
-        "forks": 6,
-        "language": "Blade",
-        "topics": [
-          "admin-panel",
-          "laravel",
-          "php8",
-          "starter-kit",
-          "tailwindcss"
-        ],
-        "pushed_at": "2024-10-17T11:28:49Z"
-      },
-      {
-        "name": "Laravel-Media-Helper",
-        "description": "Laravel Media  Helper Package",
-        "url": "https://github.com/anisAronno/Laravel-Media-Helper",
-        "stars": 4,
-        "forks": 0,
-        "language": "PHP",
-        "topics": [
-          "file",
-          "filesystem",
-          "gallery",
-          "laravel",
-          "media"
-        ],
-        "pushed_at": "2024-04-18T05:26:46Z"
-      },
-      {
-        "name": "easy-up-seba",
-        "description": "",
-        "url": "https://github.com/md-nobir-hasan/easy-up-seba",
-        "stars": 3,
-        "forks": 0,
-        "language": "Vue",
-        "topics": [],
-        "pushed_at": "2023-06-11T15:49:23Z"
-      },
-      {
-        "name": "admintoolkit-laravel",
-        "description": "Laravel admin panel with admintoolkit-html ",
-        "url": "https://github.com/anisAronno/admintoolkit-laravel",
-        "stars": 2,
-        "forks": 4,
-        "language": "Blade",
-        "topics": [
-          "admin-dashboard",
-          "admin-panel",
-          "blade",
-          "boilerplates",
-          "dashboard"
-        ],
-        "pushed_at": "2024-01-06T21:10:39Z"
-      },
-      {
-        "name": "bd-tax-calculator",
-        "description": "\ud83c\udde7\ud83c\udde9 A simple, responsive income tax calculator for individuals in Bangladesh \u2014 built with Vue 3, Tailwind CSS, and Vite. Calculates tax, savings, and rebates based on the latest NBR rules.",
-        "url": "https://github.com/anisAronno/bd-tax-calculator",
-        "stars": 1,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [
-          "tax-calculator",
-          "calculator",
-          "financial-tools",
-          "income-tax",
-          "income-tax-calculator"
-        ],
-        "pushed_at": "2025-06-19T06:58:23Z"
-      },
-      {
-        "name": "node-and-vue-fullstack-boilerplate",
-        "description": "A Node.js and Vue.js fullstack framework featuring Vite and Tailwind CSS for modern web development. Streamlined setup for efficient frontend and backend integration.",
-        "url": "https://github.com/anisAronno/node-and-vue-fullstack-boilerplate",
-        "stars": 1,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "node",
-          "vite",
-          "vuejs",
-          "express",
-          "pinia"
-        ],
-        "pushed_at": "2023-03-14T08:43:26Z"
-      },
-      {
-        "name": "web-design-batch-2021",
-        "description": "",
-        "url": "https://github.com/anisAronno/web-design-batch-2021",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2021-11-28T16:41:13Z"
-      },
-      {
-        "name": "web-design-batch-2015",
-        "description": "",
-        "url": "https://github.com/anisAronno/web-design-batch-2015",
-        "stars": 1,
-        "forks": 0,
-        "language": "HTML",
-        "topics": [],
-        "pushed_at": "2021-06-19T15:51:00Z"
-      },
-      {
-        "name": "ecom",
-        "description": "Single Ecommerce",
-        "url": "https://github.com/anisAronno/ecom",
-        "stars": 1,
-        "forks": 0,
-        "language": "Blade",
-        "topics": [],
-        "pushed_at": "2021-01-30T12:26:02Z"
-      }
-    ],
-    "top_language": "HTML",
-    "all_languages": [
-      "HTML",
-      "JavaScript",
-      "Vue",
-      "PHP",
-      "Blade"
-    ],
-    "contributions_last_90d": 11350,
-    "prs_last_90d": 0,
-    "issues_last_90d": 0,
-    "reviews_last_90d": 0,
-    "commits_last_90d": 30,
-    "enriched_at": "2026-12-15T18:10:42.922329+00:00",
-    "activity_score": 8.95
+    "commits_last_90d": 8857,
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 9.06
   },
   {
     "github_username": "Ekram70",
@@ -219205,7 +219205,7 @@
     "bio": "",
     "company": "@ruqyahbd aka ruqyahbd.org",
     "website_url": "https://thealmahmud.blogspot.com/",
-    "followers": 36,
+    "followers": 35,
     "following": 32,
     "public_repos": 27,
     "total_stars": 58,
@@ -219218,7 +219218,7 @@
         "forks": 4,
         "language": null,
         "topics": [],
-        "pushed_at": "2026-07-07T13:43:23Z"
+        "pushed_at": "2026-12-16T12:34:21Z"
       },
       {
         "name": "bpresent",
@@ -219228,7 +219228,7 @@
         "forks": 2,
         "language": "TypeScript",
         "topics": [],
-        "pushed_at": "2026-08-10T06:02:24Z"
+        "pushed_at": "2026-12-16T12:34:30Z"
       },
       {
         "name": "steadfast-easy-booking",
@@ -219242,7 +219242,7 @@
           "ecommerce",
           "parcel"
         ],
-        "pushed_at": "2026-01-24T17:43:00Z"
+        "pushed_at": "2026-12-16T14:54:33Z"
       },
       {
         "name": "qBittorrentBackup",
@@ -219321,21 +219321,21 @@
         "pushed_at": "2023-09-13T11:19:30Z"
       }
     ],
-    "top_language": "TypeScript",
+    "top_language": "HTML",
     "all_languages": [
-      "TypeScript",
-      "Batchfile",
       "HTML",
+      "Batchfile",
+      "TypeScript",
       "JavaScript",
       "PHP"
     ],
-    "contributions_last_90d": 1174,
+    "contributions_last_90d": 1178,
     "prs_last_90d": 3,
     "issues_last_90d": 11,
     "reviews_last_90d": 0,
     "commits_last_90d": 311,
-    "enriched_at": "2026-12-16T10:56:39.740250+00:00",
-    "activity_score": 1.32
+    "enriched_at": "2026-12-18T03:50:57.788703+00:00",
+    "activity_score": 1.33
   },
   {
     "github_username": "TanvirApon",
