@@ -124,10 +124,10 @@ def fetch_with_recursion(batch, token_manager, session):
         d1 = fetch_with_recursion(batch[:mid], token_manager, session)
         d2 = fetch_with_recursion(batch[mid:], token_manager, session)
         
-        combined = {}
-        if d1: combined.update(d1)
-        if d2: combined.update(d2)
-        return combined
+        # Each request numbers its aliases from user0, so both halves return the
+        # same keys. Renumber them so the second half can't overwrite the first.
+        combined = [*(d1 or {}).values(), *(d2 or {}).values()]
+        return {f"user{i}": raw_user for i, raw_user in enumerate(combined)}
     return None
 
 def compute_activity_score(user, config, stats_min_max):
